@@ -1,0 +1,133 @@
+Loading "core.m"
+Loading "data.m"
+Loading "reference.m"
+Loading "hesselink.m"
+Loading "subgroups.m"
+A1G2 p=3: dim centraliser of Lie(G2) = 3
+A1G2 p=3: 8 nonzero nilpotent elements in the centraliser over F_p
+A1G2 p=3: G-classes of nilpotent elements of the centraliser: { tA2 }
+FUSION F4 A1.G2 p=3 dimLieX=17
+ROW F4 A1.G2 p=3 | [ 0, tA1 ] | A1+tA1
+ROW F4 A1.G2 p=3 | [ 0, A1 ] | A1
+ROW F4 A1.G2 p=3 | [ 0, (tA1)3 ] | A1+tA1
+ROW F4 A1.G2 p=3 | [ 0, G2(a1) ] | A2
+ROW F4 A1.G2 p=3 | [ 0, G2 ] | B3
+ROW F4 A1.G2 p=3 | [ [2], 0 ] | tA2
+ROW F4 A1.G2 p=3 | [ [2], tA1 ] | tA2
+ROW F4 A1.G2 p=3 | [ [2], A1 ] | tA2+A1
+ROW F4 A1.G2 p=3 | [ [2], (tA1)3 ] | tA2+A1
+ROW F4 A1.G2 p=3 | [ [2], G2(a1) ] | tA2+A1
+ROW F4 A1.G2 p=3 | [ [2], G2 ] | F4(a2)
+A1G2 p=5: dim centraliser of Lie(G2) = 3
+A1G2 p=5: 24 nonzero nilpotent elements in the centraliser over F_p
+A1G2 p=5: G-classes of nilpotent elements of the centraliser: { tA2 }
+FUSION F4 A1.G2 p=5 dimLieX=17
+ROW F4 A1.G2 p=5 | [ 0, tA1 ] | A1+tA1
+ROW F4 A1.G2 p=5 | [ 0, A1 ] | A1
+ROW F4 A1.G2 p=5 | [ 0, G2(a1) ] | A2
+ROW F4 A1.G2 p=5 | [ 0, G2 ] | B3
+ROW F4 A1.G2 p=5 | [ [2], 0 ] | tA2
+ROW F4 A1.G2 p=5 | [ [2], tA1 ] | C3(a1)
+ROW F4 A1.G2 p=5 | [ [2], A1 ] | tA2+A1
+ROW F4 A1.G2 p=5 | [ [2], G2(a1) ] | F4(a3)
+ROW F4 A1.G2 p=5 | [ [2], G2 ] | F4(a2)
+A1G2 p=7: dim centraliser of Lie(G2) = 3
+A1G2 p=7: 48 nonzero nilpotent elements in the centraliser over F_p
+A1G2 p=7: G-classes of nilpotent elements of the centraliser: { tA2 }
+FUSION F4 A1.G2 p=7 dimLieX=17
+ROW F4 A1.G2 p=7 | [ 0, tA1 ] | A1+tA1
+ROW F4 A1.G2 p=7 | [ 0, A1 ] | A1
+ROW F4 A1.G2 p=7 | [ 0, G2(a1) ] | A2
+ROW F4 A1.G2 p=7 | [ 0, G2 ] | B3
+ROW F4 A1.G2 p=7 | [ [2], 0 ] | tA2
+ROW F4 A1.G2 p=7 | [ [2], tA1 ] | C3(a1)
+ROW F4 A1.G2 p=7 | [ [2], A1 ] | tA2+A1
+ROW F4 A1.G2 p=7 | [ [2], G2(a1) ] | F4(a3)
+ROW F4 A1.G2 p=7 | [ [2], G2 ] | F4(a2)
+A1G2 p=11: dim centraliser of Lie(G2) = 3
+A1G2 p=11: 120 nonzero nilpotent elements in the centraliser over F_p
+A1G2 p=11: G-classes of nilpotent elements of the centraliser: { tA2 }
+FUSION F4 A1.G2 p=11 dimLieX=17
+ROW F4 A1.G2 p=11 | [ 0, tA1 ] | A1+tA1
+ROW F4 A1.G2 p=11 | [ 0, A1 ] | A1
+ROW F4 A1.G2 p=11 | [ 0, G2(a1) ] | A2
+ROW F4 A1.G2 p=11 | [ 0, G2 ] | B3
+ROW F4 A1.G2 p=11 | [ [2], 0 ] | tA2
+ROW F4 A1.G2 p=11 | [ [2], tA1 ] | C3(a1)
+ROW F4 A1.G2 p=11 | [ [2], A1 ] | tA2+A1
+ROW F4 A1.G2 p=11 | [ [2], G2(a1) ] | F4(a3)
+ROW F4 A1.G2 p=11 | [ [2], G2 ] | F4(a2)
+A1G2 p=13: dim centraliser of Lie(G2) = 3
+A1G2 p=13: 168 nonzero nilpotent elements in the centraliser over F_p
+A1G2 p=13: G-classes of nilpotent elements of the centraliser: { tA2 }
+FUSION F4 A1.G2 p=13 dimLieX=17
+ROW F4 A1.G2 p=13 | [ 0, tA1 ] | A1+tA1
+ROW F4 A1.G2 p=13 | [ 0, A1 ] | A1
+ROW F4 A1.G2 p=13 | [ 0, G2(a1) ] | A2
+ROW F4 A1.G2 p=13 | [ 0, G2 ] | B3
+ROW F4 A1.G2 p=13 | [ [2], 0 ] | tA2
+ROW F4 A1.G2 p=13 | [ [2], tA1 ] | C3(a1)
+ROW F4 A1.G2 p=13 | [ [2], A1 ] | tA2+A1
+ROW F4 A1.G2 p=13 | [ [2], G2(a1) ] | F4(a3)
+ROW F4 A1.G2 p=13 | [ [2], G2 ] | F4(a2)
+A1G2 p=17: dim centraliser of Lie(G2) = 3
+A1G2 p=17: 288 nonzero nilpotent elements in the centraliser over F_p
+A1G2 p=17: G-classes of nilpotent elements of the centraliser: { tA2 }
+FUSION F4 A1.G2 p=17 dimLieX=17
+ROW F4 A1.G2 p=17 | [ 0, tA1 ] | A1+tA1
+ROW F4 A1.G2 p=17 | [ 0, A1 ] | A1
+ROW F4 A1.G2 p=17 | [ 0, G2(a1) ] | A2
+ROW F4 A1.G2 p=17 | [ 0, G2 ] | B3
+ROW F4 A1.G2 p=17 | [ [2], 0 ] | tA2
+ROW F4 A1.G2 p=17 | [ [2], tA1 ] | C3(a1)
+ROW F4 A1.G2 p=17 | [ [2], A1 ] | tA2+A1
+ROW F4 A1.G2 p=17 | [ [2], G2(a1) ] | F4(a3)
+ROW F4 A1.G2 p=17 | [ [2], G2 ] | F4(a2)
+A1G2 p=19: dim centraliser of Lie(G2) = 3
+A1G2 p=19: 360 nonzero nilpotent elements in the centraliser over F_p
+A1G2 p=19: G-classes of nilpotent elements of the centraliser: { tA2 }
+FUSION F4 A1.G2 p=19 dimLieX=17
+ROW F4 A1.G2 p=19 | [ 0, tA1 ] | A1+tA1
+ROW F4 A1.G2 p=19 | [ 0, A1 ] | A1
+ROW F4 A1.G2 p=19 | [ 0, G2(a1) ] | A2
+ROW F4 A1.G2 p=19 | [ 0, G2 ] | B3
+ROW F4 A1.G2 p=19 | [ [2], 0 ] | tA2
+ROW F4 A1.G2 p=19 | [ [2], tA1 ] | C3(a1)
+ROW F4 A1.G2 p=19 | [ [2], A1 ] | tA2+A1
+ROW F4 A1.G2 p=19 | [ [2], G2(a1) ] | F4(a3)
+ROW F4 A1.G2 p=19 | [ [2], G2 ] | F4(a2)
+G2max: 1152 torus embeddings found (one orbit of W(F4) x W(G2) has 1152 
+elements)
+G2max: roots of F4 of weight a: [
+[ 1, 0, 0, 0 ],
+[ 0, 0, 1, 0 ],
+[ 0, 0, 0, 1 ]
+], weight b: [
+[ 1, 1, 0, 0 ],
+[ 0, 1, 1, 0 ]
+]
+G2max: coroot 1 of G2 = [ 1, 0, 2, 2 ] in simple coroots of F4
+G2max: coroot 2 of G2 = [ 1, 3, 1, 0 ] in simple coroots of F4
+G2max: Groebner basis of the Serre relations after normalisation:
+[
+v + 3,
+U1 + 5,
+U2 + 5,
+U3 + 6,
+V1 + 6,
+V2 + 5
+]
+G2max: dimension of the solution scheme 0, number of solutions over the closure:
+1
+G2max: solutions over F_7: [ <4, 2, 2, 1, 1, 2> ]
+G2max: generated subalgebra has dimension 14
+G2max: V26 restricted to the subalgebra irreducible: true
+FUSION F4 G2 p=7 dimLieX=14
+ROW F4 G2 p=7 | [ tA1 ] | tA2+A1
+ROW F4 G2 p=7 | [ A1 ] | A1+tA1
+ROW F4 G2 p=7 | [ G2(a1) ] | F4(a3)
+ROW F4 G2 p=7 | [ G2 ] | C3
+G2max: class tA1: V26 blocks 5,4^2,3^3,2^2, e^[7] = 0 on V26: true
+G2max: class A1: V26 blocks 3^3,2^6,1^5, e^[7] = 0 on V26: true
+G2max: class G2(a1): V26 blocks 5^3,3^3,1^2, e^[7] = 0 on V26: true
+G2max: class G2: V26 blocks 7^2,6^2, e^[7] = 0 on V26: true

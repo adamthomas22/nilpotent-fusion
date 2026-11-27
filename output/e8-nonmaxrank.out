@@ -1,0 +1,2552 @@
+G2.F4 < E8: 48 torus embeddings (48 before the checks), 497.630 s
+  first embedding r = [
+[ 0, 0, 0, -1, 2, -1 ],
+[ -1, 1, 0, 1, -1, -1 ],
+[ 2, -1, 0, 1, -2, 1 ],
+[ -1, 0, -1, 0, 1, 0 ],
+[ 1, 0, 1, -1, 1, -1 ],
+[ -2, 1, 0, 0, -1, 2 ],
+[ 1, -1, 1, 0, 0, -1 ],
+[ 1, 0, -1, 0, 0, 1 ]
+]
+G2.F4 < E8 in characteristic 0 (6.220 s): weight spaces of the simple roots have
+dimensions [ 3, 1, 1, 1, 2, 2 ]; 10 of 10 coordinates forced nonzero; normalised
+on a set of index 1; roots of X needing their own unknowns: []; 4 variables; 
+solution scheme of dimension 0, 1 points over the closure, 1 over the field of 
+Infinity elements
+G2.F4 < E8 p=2: 1 integral models (52.280 s)
+   solution 1, prime 1 of 1 over 2, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+G2.F4 < E8 p=2: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 G2.F4 p=2 | [ 0, F4 ] | E6
+ROW E8 G2.F4 p=2 | [ 0, F4(a1) ] | D5
+ROW E8 G2.F4 p=2 | [ 0, F4(a2) ] | E6(a3)
+ROW E8 G2.F4 p=2 | [ 0, (C3)2 ] | A5
+ROW E8 G2.F4 p=2 | [ 0, C3 ] | A5
+ROW E8 G2.F4 p=2 | [ 0, B3 ] | D4
+ROW E8 G2.F4 p=2 | [ 0, F4(a3) ] | D4(a1)
+ROW E8 G2.F4 p=2 | [ 0, (C3(a1))2 ] | A3+A1
+ROW E8 G2.F4 p=2 | [ 0, C3(a1) ] | A3+A1
+ROW E8 G2.F4 p=2 | [ 0, (tA2+A1)2 ] | 2A2+A1
+ROW E8 G2.F4 p=2 | [ 0, tA2+A1 ] | 2A2+A1
+ROW E8 G2.F4 p=2 | [ 0, (B2)2 ] | A3
+ROW E8 G2.F4 p=2 | [ 0, B2 ] | A3
+ROW E8 G2.F4 p=2 | [ 0, A2+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=2 | [ 0, tA2 ] | 2A2
+ROW E8 G2.F4 p=2 | [ 0, (tA2)2 ] | 2A2
+ROW E8 G2.F4 p=2 | [ 0, A2 ] | A2
+ROW E8 G2.F4 p=2 | [ 0, A1+tA1 ] | 3A1
+ROW E8 G2.F4 p=2 | [ 0, (tA1)2 ] | 2A1
+ROW E8 G2.F4 p=2 | [ 0, tA1 ] | 2A1
+ROW E8 G2.F4 p=2 | [ 0, A1 ] | A1
+ROW E8 G2.F4 p=2 | [ G2, 0 ] | D4
+ROW E8 G2.F4 p=2 | [ G2, F4 ] | E8(a5)
+ROW E8 G2.F4 p=2 | [ G2, F4(a1) ] | D5+A2
+ROW E8 G2.F4 p=2 | [ G2, F4(a2) ] | D5+A2
+ROW E8 G2.F4 p=2 | [ G2, (C3)2 ] | D5+A1
+ROW E8 G2.F4 p=2 | [ G2, C3 ] | D5+A1
+ROW E8 G2.F4 p=2 | [ G2, B3 ] | D4+A2
+ROW E8 G2.F4 p=2 | [ G2, F4(a3) ] | D4+A2
+ROW E8 G2.F4 p=2 | [ G2, (C3(a1))2 ] | D4+A2
+ROW E8 G2.F4 p=2 | [ G2, C3(a1) ] | D4+A1
+ROW E8 G2.F4 p=2 | [ G2, (tA2+A1)2 ] | D4+A2
+ROW E8 G2.F4 p=2 | [ G2, tA2+A1 ] | D4+A1
+ROW E8 G2.F4 p=2 | [ G2, (B2)2 ] | D4+A2
+ROW E8 G2.F4 p=2 | [ G2, B2 ] | D4+A1
+ROW E8 G2.F4 p=2 | [ G2, A2+tA1 ] | D4+A2
+ROW E8 G2.F4 p=2 | [ G2, tA2 ] | D4
+ROW E8 G2.F4 p=2 | [ G2, (tA2)2 ] | D4+A1
+ROW E8 G2.F4 p=2 | [ G2, A2 ] | D4+A2
+ROW E8 G2.F4 p=2 | [ G2, A1+tA1 ] | D4+A1
+ROW E8 G2.F4 p=2 | [ G2, (tA1)2 ] | D4+A1
+ROW E8 G2.F4 p=2 | [ G2, tA1 ] | D4
+ROW E8 G2.F4 p=2 | [ G2, A1 ] | D4+A1
+ROW E8 G2.F4 p=2 | [ G2(a1), 0 ] | A2
+ROW E8 G2.F4 p=2 | [ G2(a1), F4 ] | E8(b5)
+ROW E8 G2.F4 p=2 | [ G2(a1), F4(a1) ] | D5+A2
+ROW E8 G2.F4 p=2 | [ G2(a1), F4(a2) ] | E8(a7)
+ROW E8 G2.F4 p=2 | [ G2(a1), (C3)2 ] | E7(a5)
+ROW E8 G2.F4 p=2 | [ G2(a1), C3 ] | E7(a5)
+ROW E8 G2.F4 p=2 | [ G2(a1), B3 ] | D4+A2
+ROW E8 G2.F4 p=2 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+ROW E8 G2.F4 p=2 | [ G2(a1), (C3(a1))2 ] | A3+A2+A1
+ROW E8 G2.F4 p=2 | [ G2(a1), C3(a1) ] | A3+A2+A1
+ROW E8 G2.F4 p=2 | [ G2(a1), (tA2+A1)2 ] | D4(a1)+A1
+ROW E8 G2.F4 p=2 | [ G2(a1), tA2+A1 ] | D4(a1)+A1
+ROW E8 G2.F4 p=2 | [ G2(a1), (B2)2 ] | A3+A2
+ROW E8 G2.F4 p=2 | [ G2(a1), B2 ] | A3+A2
+ROW E8 G2.F4 p=2 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+ROW E8 G2.F4 p=2 | [ G2(a1), tA2 ] | D4(a1)
+ROW E8 G2.F4 p=2 | [ G2(a1), (tA2)2 ] | D4(a1)
+ROW E8 G2.F4 p=2 | [ G2(a1), A2 ] | 2A2
+ROW E8 G2.F4 p=2 | [ G2(a1), A1+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=2 | [ G2(a1), (tA1)2 ] | A2+2A1
+ROW E8 G2.F4 p=2 | [ G2(a1), tA1 ] | A2+2A1
+ROW E8 G2.F4 p=2 | [ G2(a1), A1 ] | A2+A1
+ROW E8 G2.F4 p=2 | [ tA1, 0 ] | 3A1
+ROW E8 G2.F4 p=2 | [ tA1, F4 ] | E7(a2)
+ROW E8 G2.F4 p=2 | [ tA1, F4(a1) ] | D5+A1
+ROW E8 G2.F4 p=2 | [ tA1, F4(a2) ] | E7(a5)
+ROW E8 G2.F4 p=2 | [ tA1, (C3)2 ] | D6(a2)
+ROW E8 G2.F4 p=2 | [ tA1, C3 ] | D6(a2)
+ROW E8 G2.F4 p=2 | [ tA1, B3 ] | D4+A1
+ROW E8 G2.F4 p=2 | [ tA1, F4(a3) ] | A3+A2+A1
+ROW E8 G2.F4 p=2 | [ tA1, (C3(a1))2 ] | A3+2A1
+ROW E8 G2.F4 p=2 | [ tA1, C3(a1) ] | A3+2A1
+ROW E8 G2.F4 p=2 | [ tA1, (tA2+A1)2 ] | A3+2A1
+ROW E8 G2.F4 p=2 | [ tA1, tA2+A1 ] | A3+2A1
+ROW E8 G2.F4 p=2 | [ tA1, (B2)2 ] | A3+2A1
+ROW E8 G2.F4 p=2 | [ tA1, B2 ] | A3+A1
+ROW E8 G2.F4 p=2 | [ tA1, A2+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=2 | [ tA1, tA2 ] | A3+A1
+ROW E8 G2.F4 p=2 | [ tA1, (tA2)2 ] | A3+A1
+ROW E8 G2.F4 p=2 | [ tA1, A2 ] | A2+3A1
+ROW E8 G2.F4 p=2 | [ tA1, A1+tA1 ] | 4A1
+ROW E8 G2.F4 p=2 | [ tA1, (tA1)2 ] | 4A1
+ROW E8 G2.F4 p=2 | [ tA1, tA1 ] | 3A1
+ROW E8 G2.F4 p=2 | [ tA1, A1 ] | 4A1
+ROW E8 G2.F4 p=2 | [ A1, 0 ] | A1
+ROW E8 G2.F4 p=2 | [ A1, F4 ] | E6+A1
+ROW E8 G2.F4 p=2 | [ A1, F4(a1) ] | D5+A1
+ROW E8 G2.F4 p=2 | [ A1, F4(a2) ] | E6(a3)+A1
+ROW E8 G2.F4 p=2 | [ A1, (C3)2 ] | A5+A1
+ROW E8 G2.F4 p=2 | [ A1, C3 ] | A5+A1
+ROW E8 G2.F4 p=2 | [ A1, B3 ] | D4+A1
+ROW E8 G2.F4 p=2 | [ A1, F4(a3) ] | D4(a1)+A1
+ROW E8 G2.F4 p=2 | [ A1, (C3(a1))2 ] | A3+2A1
+ROW E8 G2.F4 p=2 | [ A1, C3(a1) ] | A3+2A1
+ROW E8 G2.F4 p=2 | [ A1, (tA2+A1)2 ] | 2A2+2A1
+ROW E8 G2.F4 p=2 | [ A1, tA2+A1 ] | 2A2+2A1
+ROW E8 G2.F4 p=2 | [ A1, (B2)2 ] | A3+A1
+ROW E8 G2.F4 p=2 | [ A1, B2 ] | A3+A1
+ROW E8 G2.F4 p=2 | [ A1, A2+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=2 | [ A1, tA2 ] | 2A2+A1
+ROW E8 G2.F4 p=2 | [ A1, (tA2)2 ] | 2A2+A1
+ROW E8 G2.F4 p=2 | [ A1, A2 ] | A2+A1
+ROW E8 G2.F4 p=2 | [ A1, A1+tA1 ] | 4A1
+ROW E8 G2.F4 p=2 | [ A1, (tA1)2 ] | 3A1
+ROW E8 G2.F4 p=2 | [ A1, tA1 ] | 3A1
+ROW E8 G2.F4 p=2 | [ A1, A1 ] | 2A1
+UROW E8 G2.F4 p=2 | [ 0, F4 ] | E6
+UROW E8 G2.F4 p=2 | [ 0, F4(a1) ] | D5
+UROW E8 G2.F4 p=2 | [ 0, F4(a2) ] | E6(a3)
+UROW E8 G2.F4 p=2 | [ 0, C3 ] | A5
+UROW E8 G2.F4 p=2 | [ 0, B3 ] | D4
+UROW E8 G2.F4 p=2 | [ 0, F4(a3) ] | D4(a1)
+UROW E8 G2.F4 p=2 | [ 0, (C3(a1))2 ] | A3+A1
+UROW E8 G2.F4 p=2 | [ 0, C3(a1) ] | A3+A1
+UROW E8 G2.F4 p=2 | [ 0, (tA2+A1)2 ] | 2A2+A1
+UROW E8 G2.F4 p=2 | [ 0, tA2+A1 ] | 2A2+A1
+UROW E8 G2.F4 p=2 | [ 0, (B2)2 ] | A3
+UROW E8 G2.F4 p=2 | [ 0, B2 ] | A3
+UROW E8 G2.F4 p=2 | [ 0, A2+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=2 | [ 0, tA2 ] | 2A2
+UROW E8 G2.F4 p=2 | [ 0, A2 ] | A2
+UROW E8 G2.F4 p=2 | [ 0, A1+tA1 ] | 3A1
+UROW E8 G2.F4 p=2 | [ 0, (tA1)2 ] | 2A1
+UROW E8 G2.F4 p=2 | [ 0, tA1 ] | 2A1
+UROW E8 G2.F4 p=2 | [ 0, A1 ] | A1
+UROW E8 G2.F4 p=2 | [ G2, 0 ] | D4
+UROW E8 G2.F4 p=2 | [ G2, F4 ] | E8(a5)
+UROW E8 G2.F4 p=2 | [ G2, F4(a1) ] | D7(a2)
+UROW E8 G2.F4 p=2 | [ G2, F4(a2) ] | D5+A2
+UROW E8 G2.F4 p=2 | [ G2, C3 ] | D5+A1
+UROW E8 G2.F4 p=2 | [ G2, B3 ] | D6(a2)
+UROW E8 G2.F4 p=2 | [ G2, F4(a3) ] | D5(a1)+A2
+UROW E8 G2.F4 p=2 | [ G2, (C3(a1))2 ] | (D4+A2)2
+UROW E8 G2.F4 p=2 | [ G2, C3(a1) ] | D5(a1)+A1
+UROW E8 G2.F4 p=2 | [ G2, (tA2+A1)2 ] | (D4+A2)2
+UROW E8 G2.F4 p=2 | [ G2, tA2+A1 ] | D5(a1)+A1
+UROW E8 G2.F4 p=2 | [ G2, (B2)2 ] | (D4+A2)2
+UROW E8 G2.F4 p=2 | [ G2, B2 ] | D5(a1)
+UROW E8 G2.F4 p=2 | [ G2, A2+tA1 ] | D4+A2
+UROW E8 G2.F4 p=2 | [ G2, tA2 ] | D5(a1)
+UROW E8 G2.F4 p=2 | [ G2, A2 ] | D4+A2
+UROW E8 G2.F4 p=2 | [ G2, A1+tA1 ] | D4+A1
+UROW E8 G2.F4 p=2 | [ G2, (tA1)2 ] | D4+A1
+UROW E8 G2.F4 p=2 | [ G2, tA1 ] | D4
+UROW E8 G2.F4 p=2 | [ G2, A1 ] | D4+A1
+UROW E8 G2.F4 p=2 | [ G2(a1), 0 ] | A2
+UROW E8 G2.F4 p=2 | [ G2(a1), F4 ] | E8(b5)
+UROW E8 G2.F4 p=2 | [ G2(a1), F4(a1) ] | D5+A2
+UROW E8 G2.F4 p=2 | [ G2(a1), F4(a2) ] | E8(a7)
+UROW E8 G2.F4 p=2 | [ G2(a1), C3 ] | E7(a5)
+UROW E8 G2.F4 p=2 | [ G2(a1), B3 ] | D4+A2
+UROW E8 G2.F4 p=2 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+UROW E8 G2.F4 p=2 | [ G2(a1), (C3(a1))2 ] | A3+A2+A1
+UROW E8 G2.F4 p=2 | [ G2(a1), C3(a1) ] | A3+A2+A1
+UROW E8 G2.F4 p=2 | [ G2(a1), (tA2+A1)2 ] | D4(a1)+A1
+UROW E8 G2.F4 p=2 | [ G2(a1), tA2+A1 ] | D4(a1)+A1
+UROW E8 G2.F4 p=2 | [ G2(a1), (B2)2 ] | A3+A2
+UROW E8 G2.F4 p=2 | [ G2(a1), B2 ] | A3+A2
+UROW E8 G2.F4 p=2 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+UROW E8 G2.F4 p=2 | [ G2(a1), tA2 ] | D4(a1)
+UROW E8 G2.F4 p=2 | [ G2(a1), A2 ] | 2A2
+UROW E8 G2.F4 p=2 | [ G2(a1), A1+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=2 | [ G2(a1), (tA1)2 ] | A2+2A1
+UROW E8 G2.F4 p=2 | [ G2(a1), tA1 ] | A2+2A1
+UROW E8 G2.F4 p=2 | [ G2(a1), A1 ] | A2+A1
+UROW E8 G2.F4 p=2 | [ tA1, 0 ] | 3A1
+UROW E8 G2.F4 p=2 | [ tA1, F4 ] | E7(a2)
+UROW E8 G2.F4 p=2 | [ tA1, F4(a1) ] | D5+A1
+UROW E8 G2.F4 p=2 | [ tA1, F4(a2) ] | E7(a5)
+UROW E8 G2.F4 p=2 | [ tA1, C3 ] | D6(a2)
+UROW E8 G2.F4 p=2 | [ tA1, B3 ] | D4+A1
+UROW E8 G2.F4 p=2 | [ tA1, F4(a3) ] | A3+A2+A1
+UROW E8 G2.F4 p=2 | [ tA1, (C3(a1))2 ] | A3+2A1
+UROW E8 G2.F4 p=2 | [ tA1, C3(a1) ] | A3+2A1
+UROW E8 G2.F4 p=2 | [ tA1, (tA2+A1)2 ] | A3+2A1
+UROW E8 G2.F4 p=2 | [ tA1, tA2+A1 ] | A3+2A1
+UROW E8 G2.F4 p=2 | [ tA1, (B2)2 ] | A3+2A1
+UROW E8 G2.F4 p=2 | [ tA1, B2 ] | A3+A1
+UROW E8 G2.F4 p=2 | [ tA1, A2+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=2 | [ tA1, tA2 ] | A3+A1
+UROW E8 G2.F4 p=2 | [ tA1, A2 ] | A2+3A1
+UROW E8 G2.F4 p=2 | [ tA1, A1+tA1 ] | 4A1
+UROW E8 G2.F4 p=2 | [ tA1, (tA1)2 ] | 4A1
+UROW E8 G2.F4 p=2 | [ tA1, tA1 ] | 3A1
+UROW E8 G2.F4 p=2 | [ tA1, A1 ] | 4A1
+UROW E8 G2.F4 p=2 | [ A1, 0 ] | A1
+UROW E8 G2.F4 p=2 | [ A1, F4 ] | E6+A1
+UROW E8 G2.F4 p=2 | [ A1, F4(a1) ] | D5+A1
+UROW E8 G2.F4 p=2 | [ A1, F4(a2) ] | E6(a3)+A1
+UROW E8 G2.F4 p=2 | [ A1, C3 ] | A5+A1
+UROW E8 G2.F4 p=2 | [ A1, B3 ] | D4+A1
+UROW E8 G2.F4 p=2 | [ A1, F4(a3) ] | D4(a1)+A1
+UROW E8 G2.F4 p=2 | [ A1, (C3(a1))2 ] | A3+2A1
+UROW E8 G2.F4 p=2 | [ A1, C3(a1) ] | A3+2A1
+UROW E8 G2.F4 p=2 | [ A1, (tA2+A1)2 ] | 2A2+2A1
+UROW E8 G2.F4 p=2 | [ A1, tA2+A1 ] | 2A2+2A1
+UROW E8 G2.F4 p=2 | [ A1, (B2)2 ] | A3+A1
+UROW E8 G2.F4 p=2 | [ A1, B2 ] | A3+A1
+UROW E8 G2.F4 p=2 | [ A1, A2+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=2 | [ A1, tA2 ] | 2A2+A1
+UROW E8 G2.F4 p=2 | [ A1, A2 ] | A2+A1
+UROW E8 G2.F4 p=2 | [ A1, A1+tA1 ] | 4A1
+UROW E8 G2.F4 p=2 | [ A1, (tA1)2 ] | 3A1
+UROW E8 G2.F4 p=2 | [ A1, tA1 ] | 3A1
+UROW E8 G2.F4 p=2 | [ A1, A1 ] | 2A1
+
+G2.F4 < E8: 48 torus embeddings (48 before the checks), 498.220 s
+  first embedding r = [
+[ 0, 0, 0, -1, 2, -1 ],
+[ -1, 1, 0, 1, -1, -1 ],
+[ 2, -1, 0, 1, -2, 1 ],
+[ -1, 0, -1, 0, 1, 0 ],
+[ 1, 0, 1, -1, 1, -1 ],
+[ -2, 1, 0, 0, -1, 2 ],
+[ 1, -1, 1, 0, 0, -1 ],
+[ 1, 0, -1, 0, 0, 1 ]
+]
+G2.F4 < E8 in characteristic 0 (6.070 s): weight spaces of the simple roots have
+dimensions [ 3, 1, 1, 1, 2, 2 ]; 10 of 10 coordinates forced nonzero; normalised
+on a set of index 1; roots of X needing their own unknowns: []; 4 variables; 
+solution scheme of dimension 0, 1 points over the closure, 1 over the field of 
+Infinity elements
+G2.F4 < E8 p=3: 1 integral models (20.700 s)
+   solution 1, prime 1 of 1 over 3, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+G2.F4 < E8 p=3: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 G2.F4 p=3 | [ 0, F4 ] | E6
+ROW E8 G2.F4 p=3 | [ 0, F4(a1) ] | D5
+ROW E8 G2.F4 p=3 | [ 0, F4(a2) ] | E6(a3)
+ROW E8 G2.F4 p=3 | [ 0, C3 ] | A5
+ROW E8 G2.F4 p=3 | [ 0, B3 ] | D4
+ROW E8 G2.F4 p=3 | [ 0, F4(a3) ] | D4(a1)
+ROW E8 G2.F4 p=3 | [ 0, C3(a1) ] | A3+A1
+ROW E8 G2.F4 p=3 | [ 0, tA2+A1 ] | 2A2+A1
+ROW E8 G2.F4 p=3 | [ 0, B2 ] | A3
+ROW E8 G2.F4 p=3 | [ 0, A2+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=3 | [ 0, tA2 ] | 2A2
+ROW E8 G2.F4 p=3 | [ 0, A2 ] | A2
+ROW E8 G2.F4 p=3 | [ 0, A1+tA1 ] | 3A1
+ROW E8 G2.F4 p=3 | [ 0, tA1 ] | 2A1
+ROW E8 G2.F4 p=3 | [ 0, A1 ] | A1
+ROW E8 G2.F4 p=3 | [ G2, 0 ] | D4
+ROW E8 G2.F4 p=3 | [ G2, F4 ] | E6+A1
+ROW E8 G2.F4 p=3 | [ G2, F4(a1) ] | E8(b6)
+ROW E8 G2.F4 p=3 | [ G2, F4(a2) ] | D5+A2
+ROW E8 G2.F4 p=3 | [ G2, C3 ] | E7(a4)
+ROW E8 G2.F4 p=3 | [ G2, B3 ] | A6
+ROW E8 G2.F4 p=3 | [ G2, F4(a3) ] | E8(a7)
+ROW E8 G2.F4 p=3 | [ G2, C3(a1) ] | E7(a5)
+ROW E8 G2.F4 p=3 | [ G2, tA2+A1 ] | E6(a3)+A1
+ROW E8 G2.F4 p=3 | [ G2, B2 ] | D6(a2)
+ROW E8 G2.F4 p=3 | [ G2, A2+tA1 ] | D5(a1)+A2
+ROW E8 G2.F4 p=3 | [ G2, tA2 ] | E6(a3)
+ROW E8 G2.F4 p=3 | [ G2, A2 ] | D4+A2
+ROW E8 G2.F4 p=3 | [ G2, A1+tA1 ] | D5(a1)+A1
+ROW E8 G2.F4 p=3 | [ G2, tA1 ] | D5(a1)
+ROW E8 G2.F4 p=3 | [ G2, A1 ] | D4+A1
+ROW E8 G2.F4 p=3 | [ G2(a1), 0 ] | A2
+ROW E8 G2.F4 p=3 | [ G2(a1), F4 ] | E6+A1
+ROW E8 G2.F4 p=3 | [ G2(a1), F4(a1) ] | D5+A2
+ROW E8 G2.F4 p=3 | [ G2(a1), F4(a2) ] | E6(a3)+A1
+ROW E8 G2.F4 p=3 | [ G2(a1), C3 ] | A5+A1
+ROW E8 G2.F4 p=3 | [ G2(a1), B3 ] | D4+A2
+ROW E8 G2.F4 p=3 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+ROW E8 G2.F4 p=3 | [ G2(a1), C3(a1) ] | A3+A2+A1
+ROW E8 G2.F4 p=3 | [ G2(a1), tA2+A1 ] | 2A2+2A1
+ROW E8 G2.F4 p=3 | [ G2(a1), B2 ] | A3+A2
+ROW E8 G2.F4 p=3 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+ROW E8 G2.F4 p=3 | [ G2(a1), tA2 ] | 2A2+A1
+ROW E8 G2.F4 p=3 | [ G2(a1), A2 ] | 2A2
+ROW E8 G2.F4 p=3 | [ G2(a1), A1+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=3 | [ G2(a1), tA1 ] | A2+2A1
+ROW E8 G2.F4 p=3 | [ G2(a1), A1 ] | A2+A1
+ROW E8 G2.F4 p=3 | [ (tA1)3, 0 ] | 3A1
+ROW E8 G2.F4 p=3 | [ (tA1)3, F4 ] | E6+A1
+ROW E8 G2.F4 p=3 | [ (tA1)3, F4(a1) ] | E7(a4)
+ROW E8 G2.F4 p=3 | [ (tA1)3, F4(a2) ] | E6(a3)+A1
+ROW E8 G2.F4 p=3 | [ (tA1)3, C3 ] | A5+A1
+ROW E8 G2.F4 p=3 | [ (tA1)3, B3 ] | D5(a1)+A1
+ROW E8 G2.F4 p=3 | [ (tA1)3, F4(a3) ] | A3+A2+A1
+ROW E8 G2.F4 p=3 | [ (tA1)3, C3(a1) ] | A3+A2
+ROW E8 G2.F4 p=3 | [ (tA1)3, tA2+A1 ] | 2A2+2A1
+ROW E8 G2.F4 p=3 | [ (tA1)3, B2 ] | D4(a1)+A1
+ROW E8 G2.F4 p=3 | [ (tA1)3, A2+tA1 ] | 2A2+A1
+ROW E8 G2.F4 p=3 | [ (tA1)3, tA2 ] | 2A2+A1
+ROW E8 G2.F4 p=3 | [ (tA1)3, A2 ] | A2+3A1
+ROW E8 G2.F4 p=3 | [ (tA1)3, A1+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=3 | [ (tA1)3, tA1 ] | A2+A1
+ROW E8 G2.F4 p=3 | [ (tA1)3, A1 ] | 4A1
+ROW E8 G2.F4 p=3 | [ tA1, 0 ] | 3A1
+ROW E8 G2.F4 p=3 | [ tA1, F4 ] | E6
+ROW E8 G2.F4 p=3 | [ tA1, F4(a1) ] | E7(a4)
+ROW E8 G2.F4 p=3 | [ tA1, F4(a2) ] | E6(a3)
+ROW E8 G2.F4 p=3 | [ tA1, C3 ] | A5
+ROW E8 G2.F4 p=3 | [ tA1, B3 ] | D5(a1)+A1
+ROW E8 G2.F4 p=3 | [ tA1, F4(a3) ] | A3+A2+A1
+ROW E8 G2.F4 p=3 | [ tA1, C3(a1) ] | A3+A2
+ROW E8 G2.F4 p=3 | [ tA1, tA2+A1 ] | 2A2+A1
+ROW E8 G2.F4 p=3 | [ tA1, B2 ] | D4(a1)+A1
+ROW E8 G2.F4 p=3 | [ tA1, A2+tA1 ] | 2A2+A1
+ROW E8 G2.F4 p=3 | [ tA1, tA2 ] | 2A2
+ROW E8 G2.F4 p=3 | [ tA1, A2 ] | A2+3A1
+ROW E8 G2.F4 p=3 | [ tA1, A1+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=3 | [ tA1, tA1 ] | A2+A1
+ROW E8 G2.F4 p=3 | [ tA1, A1 ] | 4A1
+ROW E8 G2.F4 p=3 | [ A1, 0 ] | A1
+ROW E8 G2.F4 p=3 | [ A1, F4 ] | E6+A1
+ROW E8 G2.F4 p=3 | [ A1, F4(a1) ] | D5+A1
+ROW E8 G2.F4 p=3 | [ A1, F4(a2) ] | E6(a3)+A1
+ROW E8 G2.F4 p=3 | [ A1, C3 ] | A5+A1
+ROW E8 G2.F4 p=3 | [ A1, B3 ] | D4+A1
+ROW E8 G2.F4 p=3 | [ A1, F4(a3) ] | D4(a1)+A1
+ROW E8 G2.F4 p=3 | [ A1, C3(a1) ] | A3+2A1
+ROW E8 G2.F4 p=3 | [ A1, tA2+A1 ] | 2A2+2A1
+ROW E8 G2.F4 p=3 | [ A1, B2 ] | A3+A1
+ROW E8 G2.F4 p=3 | [ A1, A2+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=3 | [ A1, tA2 ] | 2A2+A1
+ROW E8 G2.F4 p=3 | [ A1, A2 ] | A2+A1
+ROW E8 G2.F4 p=3 | [ A1, A1+tA1 ] | 4A1
+ROW E8 G2.F4 p=3 | [ A1, tA1 ] | 3A1
+ROW E8 G2.F4 p=3 | [ A1, A1 ] | 2A1
+UROW E8 G2.F4 p=3 | [ 0, F4 ] | E6
+UROW E8 G2.F4 p=3 | [ 0, F4(a1) ] | D5
+UROW E8 G2.F4 p=3 | [ 0, F4(a2) ] | E6(a3)
+UROW E8 G2.F4 p=3 | [ 0, C3 ] | A5
+UROW E8 G2.F4 p=3 | [ 0, B3 ] | D4
+UROW E8 G2.F4 p=3 | [ 0, F4(a3) ] | D4(a1)
+UROW E8 G2.F4 p=3 | [ 0, C3(a1) ] | A3+A1
+UROW E8 G2.F4 p=3 | [ 0, tA2+A1 ] | 2A2+A1
+UROW E8 G2.F4 p=3 | [ 0, B2 ] | A3
+UROW E8 G2.F4 p=3 | [ 0, A2+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=3 | [ 0, tA2 ] | 2A2
+UROW E8 G2.F4 p=3 | [ 0, A2 ] | A2
+UROW E8 G2.F4 p=3 | [ 0, A1+tA1 ] | 3A1
+UROW E8 G2.F4 p=3 | [ 0, tA1 ] | 2A1
+UROW E8 G2.F4 p=3 | [ 0, A1 ] | A1
+UROW E8 G2.F4 p=3 | [ G2, 0 ] | D4
+UROW E8 G2.F4 p=3 | [ G2, F4 ] | E8(b5)
+UROW E8 G2.F4 p=3 | [ G2, F4(a1) ] | E8(b6)
+UROW E8 G2.F4 p=3 | [ G2, F4(a2) ] | D5+A2
+UROW E8 G2.F4 p=3 | [ G2, C3 ] | E7(a4)
+UROW E8 G2.F4 p=3 | [ G2, B3 ] | A6
+UROW E8 G2.F4 p=3 | [ G2, F4(a3) ] | E8(a7)
+UROW E8 G2.F4 p=3 | [ G2, C3(a1) ] | E7(a5)
+UROW E8 G2.F4 p=3 | [ G2, tA2+A1 ] | E6(a3)+A1
+UROW E8 G2.F4 p=3 | [ G2, B2 ] | D6(a2)
+UROW E8 G2.F4 p=3 | [ G2, A2+tA1 ] | D5(a1)+A2
+UROW E8 G2.F4 p=3 | [ G2, tA2 ] | E6(a3)
+UROW E8 G2.F4 p=3 | [ G2, A2 ] | D4+A2
+UROW E8 G2.F4 p=3 | [ G2, A1+tA1 ] | D5(a1)+A1
+UROW E8 G2.F4 p=3 | [ G2, tA1 ] | D5(a1)
+UROW E8 G2.F4 p=3 | [ G2, A1 ] | D4+A1
+UROW E8 G2.F4 p=3 | [ G2(a1), 0 ] | A2
+UROW E8 G2.F4 p=3 | [ G2(a1), F4 ] | E6+A1
+UROW E8 G2.F4 p=3 | [ G2(a1), F4(a1) ] | D5+A2
+UROW E8 G2.F4 p=3 | [ G2(a1), F4(a2) ] | E6(a3)+A1
+UROW E8 G2.F4 p=3 | [ G2(a1), C3 ] | A5+A1
+UROW E8 G2.F4 p=3 | [ G2(a1), B3 ] | D4+A2
+UROW E8 G2.F4 p=3 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+UROW E8 G2.F4 p=3 | [ G2(a1), C3(a1) ] | A3+A2+A1
+UROW E8 G2.F4 p=3 | [ G2(a1), tA2+A1 ] | 2A2+2A1
+UROW E8 G2.F4 p=3 | [ G2(a1), B2 ] | A3+A2
+UROW E8 G2.F4 p=3 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+UROW E8 G2.F4 p=3 | [ G2(a1), tA2 ] | 2A2+A1
+UROW E8 G2.F4 p=3 | [ G2(a1), A2 ] | 2A2
+UROW E8 G2.F4 p=3 | [ G2(a1), A1+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=3 | [ G2(a1), tA1 ] | A2+2A1
+UROW E8 G2.F4 p=3 | [ G2(a1), A1 ] | A2+A1
+UROW E8 G2.F4 p=3 | [ (tA1)3, 0 ] | 3A1
+UROW E8 G2.F4 p=3 | [ (tA1)3, F4 ] | E6+A1
+UROW E8 G2.F4 p=3 | [ (tA1)3, F4(a1) ] | E7(a4)
+UROW E8 G2.F4 p=3 | [ (tA1)3, F4(a2) ] | E6(a3)+A1
+UROW E8 G2.F4 p=3 | [ (tA1)3, C3 ] | A5+A1
+UROW E8 G2.F4 p=3 | [ (tA1)3, B3 ] | D5(a1)+A1
+UROW E8 G2.F4 p=3 | [ (tA1)3, F4(a3) ] | A3+A2+A1
+UROW E8 G2.F4 p=3 | [ (tA1)3, C3(a1) ] | A3+A2
+UROW E8 G2.F4 p=3 | [ (tA1)3, tA2+A1 ] | 2A2+2A1
+UROW E8 G2.F4 p=3 | [ (tA1)3, B2 ] | D4(a1)+A1
+UROW E8 G2.F4 p=3 | [ (tA1)3, A2+tA1 ] | 2A2+A1
+UROW E8 G2.F4 p=3 | [ (tA1)3, tA2 ] | 2A2+A1
+UROW E8 G2.F4 p=3 | [ (tA1)3, A2 ] | A2+3A1
+UROW E8 G2.F4 p=3 | [ (tA1)3, A1+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=3 | [ (tA1)3, tA1 ] | A2+A1
+UROW E8 G2.F4 p=3 | [ (tA1)3, A1 ] | 4A1
+UROW E8 G2.F4 p=3 | [ tA1, 0 ] | 3A1
+UROW E8 G2.F4 p=3 | [ tA1, F4 ] | E6
+UROW E8 G2.F4 p=3 | [ tA1, F4(a1) ] | E7(a4)
+UROW E8 G2.F4 p=3 | [ tA1, F4(a2) ] | E6(a3)
+UROW E8 G2.F4 p=3 | [ tA1, C3 ] | A5
+UROW E8 G2.F4 p=3 | [ tA1, B3 ] | D5(a1)+A1
+UROW E8 G2.F4 p=3 | [ tA1, F4(a3) ] | A3+A2+A1
+UROW E8 G2.F4 p=3 | [ tA1, C3(a1) ] | A3+A2
+UROW E8 G2.F4 p=3 | [ tA1, tA2+A1 ] | 2A2+A1
+UROW E8 G2.F4 p=3 | [ tA1, B2 ] | D4(a1)+A1
+UROW E8 G2.F4 p=3 | [ tA1, A2+tA1 ] | 2A2+A1
+UROW E8 G2.F4 p=3 | [ tA1, tA2 ] | 2A2
+UROW E8 G2.F4 p=3 | [ tA1, A2 ] | A2+3A1
+UROW E8 G2.F4 p=3 | [ tA1, A1+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=3 | [ tA1, tA1 ] | A2+A1
+UROW E8 G2.F4 p=3 | [ tA1, A1 ] | 4A1
+UROW E8 G2.F4 p=3 | [ A1, 0 ] | A1
+UROW E8 G2.F4 p=3 | [ A1, F4 ] | E6+A1
+UROW E8 G2.F4 p=3 | [ A1, F4(a1) ] | D5+A1
+UROW E8 G2.F4 p=3 | [ A1, F4(a2) ] | E6(a3)+A1
+UROW E8 G2.F4 p=3 | [ A1, C3 ] | A5+A1
+UROW E8 G2.F4 p=3 | [ A1, B3 ] | D4+A1
+UROW E8 G2.F4 p=3 | [ A1, F4(a3) ] | D4(a1)+A1
+UROW E8 G2.F4 p=3 | [ A1, C3(a1) ] | A3+2A1
+UROW E8 G2.F4 p=3 | [ A1, tA2+A1 ] | 2A2+2A1
+UROW E8 G2.F4 p=3 | [ A1, B2 ] | A3+A1
+UROW E8 G2.F4 p=3 | [ A1, A2+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=3 | [ A1, tA2 ] | 2A2+A1
+UROW E8 G2.F4 p=3 | [ A1, A2 ] | A2+A1
+UROW E8 G2.F4 p=3 | [ A1, A1+tA1 ] | 4A1
+UROW E8 G2.F4 p=3 | [ A1, tA1 ] | 3A1
+UROW E8 G2.F4 p=3 | [ A1, A1 ] | 2A1
+
+G2.F4 < E8: 48 torus embeddings (48 before the checks), 497.890 s
+  first embedding r = [
+[ 0, 0, 0, -1, 2, -1 ],
+[ -1, 1, 0, 1, -1, -1 ],
+[ 2, -1, 0, 1, -2, 1 ],
+[ -1, 0, -1, 0, 1, 0 ],
+[ 1, 0, 1, -1, 1, -1 ],
+[ -2, 1, 0, 0, -1, 2 ],
+[ 1, -1, 1, 0, 0, -1 ],
+[ 1, 0, -1, 0, 0, 1 ]
+]
+G2.F4 < E8 in characteristic 0 (5.940 s): weight spaces of the simple roots have
+dimensions [ 3, 1, 1, 1, 2, 2 ]; 10 of 10 coordinates forced nonzero; normalised
+on a set of index 1; roots of X needing their own unknowns: []; 4 variables; 
+solution scheme of dimension 0, 1 points over the closure, 1 over the field of 
+Infinity elements
+G2.F4 < E8 p=5: 1 integral models (11.650 s)
+   solution 1, prime 1 of 1 over 5, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+G2.F4 < E8 p=5: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 G2.F4 p=5 | [ 0, F4 ] | E6
+ROW E8 G2.F4 p=5 | [ 0, F4(a1) ] | D5
+ROW E8 G2.F4 p=5 | [ 0, F4(a2) ] | E6(a3)
+ROW E8 G2.F4 p=5 | [ 0, C3 ] | A5
+ROW E8 G2.F4 p=5 | [ 0, B3 ] | D4
+ROW E8 G2.F4 p=5 | [ 0, F4(a3) ] | D4(a1)
+ROW E8 G2.F4 p=5 | [ 0, C3(a1) ] | A3+A1
+ROW E8 G2.F4 p=5 | [ 0, tA2+A1 ] | 2A2+A1
+ROW E8 G2.F4 p=5 | [ 0, B2 ] | A3
+ROW E8 G2.F4 p=5 | [ 0, A2+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=5 | [ 0, tA2 ] | 2A2
+ROW E8 G2.F4 p=5 | [ 0, A2 ] | A2
+ROW E8 G2.F4 p=5 | [ 0, A1+tA1 ] | 3A1
+ROW E8 G2.F4 p=5 | [ 0, tA1 ] | 2A1
+ROW E8 G2.F4 p=5 | [ 0, A1 ] | A1
+ROW E8 G2.F4 p=5 | [ G2, 0 ] | D4
+ROW E8 G2.F4 p=5 | [ G2, F4 ] | E8(a5)
+ROW E8 G2.F4 p=5 | [ G2, F4(a1) ] | E8(b6)
+ROW E8 G2.F4 p=5 | [ G2, F4(a2) ] | D5+A2
+ROW E8 G2.F4 p=5 | [ G2, C3 ] | E7(a4)
+ROW E8 G2.F4 p=5 | [ G2, B3 ] | A6
+ROW E8 G2.F4 p=5 | [ G2, F4(a3) ] | E8(a7)
+ROW E8 G2.F4 p=5 | [ G2, C3(a1) ] | E7(a5)
+ROW E8 G2.F4 p=5 | [ G2, tA2+A1 ] | E6(a3)+A1
+ROW E8 G2.F4 p=5 | [ G2, B2 ] | D6(a2)
+ROW E8 G2.F4 p=5 | [ G2, A2+tA1 ] | D5(a1)+A2
+ROW E8 G2.F4 p=5 | [ G2, tA2 ] | E6(a3)
+ROW E8 G2.F4 p=5 | [ G2, A2 ] | D4+A2
+ROW E8 G2.F4 p=5 | [ G2, A1+tA1 ] | D5(a1)+A1
+ROW E8 G2.F4 p=5 | [ G2, tA1 ] | D5(a1)
+ROW E8 G2.F4 p=5 | [ G2, A1 ] | D4+A1
+ROW E8 G2.F4 p=5 | [ G2(a1), 0 ] | A2
+ROW E8 G2.F4 p=5 | [ G2(a1), F4 ] | E8(b5)
+ROW E8 G2.F4 p=5 | [ G2(a1), F4(a1) ] | D5+A2
+ROW E8 G2.F4 p=5 | [ G2(a1), F4(a2) ] | E8(a7)
+ROW E8 G2.F4 p=5 | [ G2(a1), C3 ] | E7(a5)
+ROW E8 G2.F4 p=5 | [ G2(a1), B3 ] | D4+A2
+ROW E8 G2.F4 p=5 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+ROW E8 G2.F4 p=5 | [ G2(a1), C3(a1) ] | A3+A2+A1
+ROW E8 G2.F4 p=5 | [ G2(a1), tA2+A1 ] | D4(a1)+A1
+ROW E8 G2.F4 p=5 | [ G2(a1), B2 ] | A3+A2
+ROW E8 G2.F4 p=5 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+ROW E8 G2.F4 p=5 | [ G2(a1), tA2 ] | D4(a1)
+ROW E8 G2.F4 p=5 | [ G2(a1), A2 ] | 2A2
+ROW E8 G2.F4 p=5 | [ G2(a1), A1+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=5 | [ G2(a1), tA1 ] | A2+2A1
+ROW E8 G2.F4 p=5 | [ G2(a1), A1 ] | A2+A1
+ROW E8 G2.F4 p=5 | [ tA1, 0 ] | 3A1
+ROW E8 G2.F4 p=5 | [ tA1, F4 ] | E7(a2)
+ROW E8 G2.F4 p=5 | [ tA1, F4(a1) ] | E7(a4)
+ROW E8 G2.F4 p=5 | [ tA1, F4(a2) ] | E7(a5)
+ROW E8 G2.F4 p=5 | [ tA1, C3 ] | D6(a2)
+ROW E8 G2.F4 p=5 | [ tA1, B3 ] | D5(a1)+A1
+ROW E8 G2.F4 p=5 | [ tA1, F4(a3) ] | A3+A2+A1
+ROW E8 G2.F4 p=5 | [ tA1, C3(a1) ] | A3+A2
+ROW E8 G2.F4 p=5 | [ tA1, tA2+A1 ] | A3+2A1
+ROW E8 G2.F4 p=5 | [ tA1, B2 ] | D4(a1)+A1
+ROW E8 G2.F4 p=5 | [ tA1, A2+tA1 ] | 2A2+A1
+ROW E8 G2.F4 p=5 | [ tA1, tA2 ] | A3+A1
+ROW E8 G2.F4 p=5 | [ tA1, A2 ] | A2+3A1
+ROW E8 G2.F4 p=5 | [ tA1, A1+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=5 | [ tA1, tA1 ] | A2+A1
+ROW E8 G2.F4 p=5 | [ tA1, A1 ] | 4A1
+ROW E8 G2.F4 p=5 | [ A1, 0 ] | A1
+ROW E8 G2.F4 p=5 | [ A1, F4 ] | E6+A1
+ROW E8 G2.F4 p=5 | [ A1, F4(a1) ] | D5+A1
+ROW E8 G2.F4 p=5 | [ A1, F4(a2) ] | E6(a3)+A1
+ROW E8 G2.F4 p=5 | [ A1, C3 ] | A5+A1
+ROW E8 G2.F4 p=5 | [ A1, B3 ] | D4+A1
+ROW E8 G2.F4 p=5 | [ A1, F4(a3) ] | D4(a1)+A1
+ROW E8 G2.F4 p=5 | [ A1, C3(a1) ] | A3+2A1
+ROW E8 G2.F4 p=5 | [ A1, tA2+A1 ] | 2A2+2A1
+ROW E8 G2.F4 p=5 | [ A1, B2 ] | A3+A1
+ROW E8 G2.F4 p=5 | [ A1, A2+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=5 | [ A1, tA2 ] | 2A2+A1
+ROW E8 G2.F4 p=5 | [ A1, A2 ] | A2+A1
+ROW E8 G2.F4 p=5 | [ A1, A1+tA1 ] | 4A1
+ROW E8 G2.F4 p=5 | [ A1, tA1 ] | 3A1
+ROW E8 G2.F4 p=5 | [ A1, A1 ] | 2A1
+UROW E8 G2.F4 p=5 | [ 0, F4 ] | E6
+UROW E8 G2.F4 p=5 | [ 0, F4(a1) ] | D5
+UROW E8 G2.F4 p=5 | [ 0, F4(a2) ] | E6(a3)
+UROW E8 G2.F4 p=5 | [ 0, C3 ] | A5
+UROW E8 G2.F4 p=5 | [ 0, B3 ] | D4
+UROW E8 G2.F4 p=5 | [ 0, F4(a3) ] | D4(a1)
+UROW E8 G2.F4 p=5 | [ 0, C3(a1) ] | A3+A1
+UROW E8 G2.F4 p=5 | [ 0, tA2+A1 ] | 2A2+A1
+UROW E8 G2.F4 p=5 | [ 0, B2 ] | A3
+UROW E8 G2.F4 p=5 | [ 0, A2+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=5 | [ 0, tA2 ] | 2A2
+UROW E8 G2.F4 p=5 | [ 0, A2 ] | A2
+UROW E8 G2.F4 p=5 | [ 0, A1+tA1 ] | 3A1
+UROW E8 G2.F4 p=5 | [ 0, tA1 ] | 2A1
+UROW E8 G2.F4 p=5 | [ 0, A1 ] | A1
+UROW E8 G2.F4 p=5 | [ G2, 0 ] | D4
+UROW E8 G2.F4 p=5 | [ G2, F4 ] | E8(a5)
+UROW E8 G2.F4 p=5 | [ G2, F4(a1) ] | E8(b6)
+UROW E8 G2.F4 p=5 | [ G2, F4(a2) ] | D5+A2
+UROW E8 G2.F4 p=5 | [ G2, C3 ] | E7(a4)
+UROW E8 G2.F4 p=5 | [ G2, B3 ] | A6
+UROW E8 G2.F4 p=5 | [ G2, F4(a3) ] | E8(a7)
+UROW E8 G2.F4 p=5 | [ G2, C3(a1) ] | E7(a5)
+UROW E8 G2.F4 p=5 | [ G2, tA2+A1 ] | E6(a3)+A1
+UROW E8 G2.F4 p=5 | [ G2, B2 ] | D6(a2)
+UROW E8 G2.F4 p=5 | [ G2, A2+tA1 ] | D5(a1)+A2
+UROW E8 G2.F4 p=5 | [ G2, tA2 ] | E6(a3)
+UROW E8 G2.F4 p=5 | [ G2, A2 ] | D4+A2
+UROW E8 G2.F4 p=5 | [ G2, A1+tA1 ] | D5(a1)+A1
+UROW E8 G2.F4 p=5 | [ G2, tA1 ] | D5(a1)
+UROW E8 G2.F4 p=5 | [ G2, A1 ] | D4+A1
+UROW E8 G2.F4 p=5 | [ G2(a1), 0 ] | A2
+UROW E8 G2.F4 p=5 | [ G2(a1), F4 ] | E8(b5)
+UROW E8 G2.F4 p=5 | [ G2(a1), F4(a1) ] | D5+A2
+UROW E8 G2.F4 p=5 | [ G2(a1), F4(a2) ] | E8(a7)
+UROW E8 G2.F4 p=5 | [ G2(a1), C3 ] | E7(a5)
+UROW E8 G2.F4 p=5 | [ G2(a1), B3 ] | D4+A2
+UROW E8 G2.F4 p=5 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+UROW E8 G2.F4 p=5 | [ G2(a1), C3(a1) ] | A3+A2+A1
+UROW E8 G2.F4 p=5 | [ G2(a1), tA2+A1 ] | D4(a1)+A1
+UROW E8 G2.F4 p=5 | [ G2(a1), B2 ] | A3+A2
+UROW E8 G2.F4 p=5 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+UROW E8 G2.F4 p=5 | [ G2(a1), tA2 ] | D4(a1)
+UROW E8 G2.F4 p=5 | [ G2(a1), A2 ] | 2A2
+UROW E8 G2.F4 p=5 | [ G2(a1), A1+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=5 | [ G2(a1), tA1 ] | A2+2A1
+UROW E8 G2.F4 p=5 | [ G2(a1), A1 ] | A2+A1
+UROW E8 G2.F4 p=5 | [ tA1, 0 ] | 3A1
+UROW E8 G2.F4 p=5 | [ tA1, F4 ] | E7(a2)
+UROW E8 G2.F4 p=5 | [ tA1, F4(a1) ] | E7(a4)
+UROW E8 G2.F4 p=5 | [ tA1, F4(a2) ] | E7(a5)
+UROW E8 G2.F4 p=5 | [ tA1, C3 ] | D6(a2)
+UROW E8 G2.F4 p=5 | [ tA1, B3 ] | D5(a1)+A1
+UROW E8 G2.F4 p=5 | [ tA1, F4(a3) ] | A3+A2+A1
+UROW E8 G2.F4 p=5 | [ tA1, C3(a1) ] | A3+A2
+UROW E8 G2.F4 p=5 | [ tA1, tA2+A1 ] | A3+2A1
+UROW E8 G2.F4 p=5 | [ tA1, B2 ] | D4(a1)+A1
+UROW E8 G2.F4 p=5 | [ tA1, A2+tA1 ] | 2A2+A1
+UROW E8 G2.F4 p=5 | [ tA1, tA2 ] | A3+A1
+UROW E8 G2.F4 p=5 | [ tA1, A2 ] | A2+3A1
+UROW E8 G2.F4 p=5 | [ tA1, A1+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=5 | [ tA1, tA1 ] | A2+A1
+UROW E8 G2.F4 p=5 | [ tA1, A1 ] | 4A1
+UROW E8 G2.F4 p=5 | [ A1, 0 ] | A1
+UROW E8 G2.F4 p=5 | [ A1, F4 ] | E6+A1
+UROW E8 G2.F4 p=5 | [ A1, F4(a1) ] | D5+A1
+UROW E8 G2.F4 p=5 | [ A1, F4(a2) ] | E6(a3)+A1
+UROW E8 G2.F4 p=5 | [ A1, C3 ] | A5+A1
+UROW E8 G2.F4 p=5 | [ A1, B3 ] | D4+A1
+UROW E8 G2.F4 p=5 | [ A1, F4(a3) ] | D4(a1)+A1
+UROW E8 G2.F4 p=5 | [ A1, C3(a1) ] | A3+2A1
+UROW E8 G2.F4 p=5 | [ A1, tA2+A1 ] | 2A2+2A1
+UROW E8 G2.F4 p=5 | [ A1, B2 ] | A3+A1
+UROW E8 G2.F4 p=5 | [ A1, A2+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=5 | [ A1, tA2 ] | 2A2+A1
+UROW E8 G2.F4 p=5 | [ A1, A2 ] | A2+A1
+UROW E8 G2.F4 p=5 | [ A1, A1+tA1 ] | 4A1
+UROW E8 G2.F4 p=5 | [ A1, tA1 ] | 3A1
+UROW E8 G2.F4 p=5 | [ A1, A1 ] | 2A1
+
+G2.F4 < E8: 48 torus embeddings (48 before the checks), 499.120 s
+  first embedding r = [
+[ 0, 0, 0, -1, 2, -1 ],
+[ -1, 1, 0, 1, -1, -1 ],
+[ 2, -1, 0, 1, -2, 1 ],
+[ -1, 0, -1, 0, 1, 0 ],
+[ 1, 0, 1, -1, 1, -1 ],
+[ -2, 1, 0, 0, -1, 2 ],
+[ 1, -1, 1, 0, 0, -1 ],
+[ 1, 0, -1, 0, 0, 1 ]
+]
+G2.F4 < E8 in characteristic 0 (6.020 s): weight spaces of the simple roots have
+dimensions [ 3, 1, 1, 1, 2, 2 ]; 10 of 10 coordinates forced nonzero; normalised
+on a set of index 1; roots of X needing their own unknowns: []; 4 variables; 
+solution scheme of dimension 0, 1 points over the closure, 1 over the field of 
+Infinity elements
+G2.F4 < E8 p=7: 1 integral models (12.670 s)
+   solution 1, prime 1 of 1 over 7, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+G2.F4 < E8 p=7: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 G2.F4 p=7 | [ 0, F4 ] | E6
+ROW E8 G2.F4 p=7 | [ 0, F4(a1) ] | D5
+ROW E8 G2.F4 p=7 | [ 0, F4(a2) ] | E6(a3)
+ROW E8 G2.F4 p=7 | [ 0, C3 ] | A5
+ROW E8 G2.F4 p=7 | [ 0, B3 ] | D4
+ROW E8 G2.F4 p=7 | [ 0, F4(a3) ] | D4(a1)
+ROW E8 G2.F4 p=7 | [ 0, C3(a1) ] | A3+A1
+ROW E8 G2.F4 p=7 | [ 0, tA2+A1 ] | 2A2+A1
+ROW E8 G2.F4 p=7 | [ 0, B2 ] | A3
+ROW E8 G2.F4 p=7 | [ 0, A2+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=7 | [ 0, tA2 ] | 2A2
+ROW E8 G2.F4 p=7 | [ 0, A2 ] | A2
+ROW E8 G2.F4 p=7 | [ 0, A1+tA1 ] | 3A1
+ROW E8 G2.F4 p=7 | [ 0, tA1 ] | 2A1
+ROW E8 G2.F4 p=7 | [ 0, A1 ] | A1
+ROW E8 G2.F4 p=7 | [ G2, 0 ] | D4
+ROW E8 G2.F4 p=7 | [ G2, F4 ] | E8(a5)
+ROW E8 G2.F4 p=7 | [ G2, F4(a1) ] | E8(b6)
+ROW E8 G2.F4 p=7 | [ G2, F4(a2) ] | A6+A1
+ROW E8 G2.F4 p=7 | [ G2, C3 ] | A6
+ROW E8 G2.F4 p=7 | [ G2, B3 ] | A6
+ROW E8 G2.F4 p=7 | [ G2, F4(a3) ] | E8(a7)
+ROW E8 G2.F4 p=7 | [ G2, C3(a1) ] | E7(a5)
+ROW E8 G2.F4 p=7 | [ G2, tA2+A1 ] | E6(a3)+A1
+ROW E8 G2.F4 p=7 | [ G2, B2 ] | D6(a2)
+ROW E8 G2.F4 p=7 | [ G2, A2+tA1 ] | D5(a1)+A2
+ROW E8 G2.F4 p=7 | [ G2, tA2 ] | E6(a3)
+ROW E8 G2.F4 p=7 | [ G2, A2 ] | D4+A2
+ROW E8 G2.F4 p=7 | [ G2, A1+tA1 ] | D5(a1)+A1
+ROW E8 G2.F4 p=7 | [ G2, tA1 ] | D5(a1)
+ROW E8 G2.F4 p=7 | [ G2, A1 ] | D4+A1
+ROW E8 G2.F4 p=7 | [ G2(a1), 0 ] | A2
+ROW E8 G2.F4 p=7 | [ G2(a1), F4 ] | E8(b5)
+ROW E8 G2.F4 p=7 | [ G2(a1), F4(a1) ] | D5+A2
+ROW E8 G2.F4 p=7 | [ G2(a1), F4(a2) ] | E8(a7)
+ROW E8 G2.F4 p=7 | [ G2(a1), C3 ] | E7(a5)
+ROW E8 G2.F4 p=7 | [ G2(a1), B3 ] | D4+A2
+ROW E8 G2.F4 p=7 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+ROW E8 G2.F4 p=7 | [ G2(a1), C3(a1) ] | A3+A2+A1
+ROW E8 G2.F4 p=7 | [ G2(a1), tA2+A1 ] | D4(a1)+A1
+ROW E8 G2.F4 p=7 | [ G2(a1), B2 ] | A3+A2
+ROW E8 G2.F4 p=7 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+ROW E8 G2.F4 p=7 | [ G2(a1), tA2 ] | D4(a1)
+ROW E8 G2.F4 p=7 | [ G2(a1), A2 ] | 2A2
+ROW E8 G2.F4 p=7 | [ G2(a1), A1+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=7 | [ G2(a1), tA1 ] | A2+2A1
+ROW E8 G2.F4 p=7 | [ G2(a1), A1 ] | A2+A1
+ROW E8 G2.F4 p=7 | [ tA1, 0 ] | 3A1
+ROW E8 G2.F4 p=7 | [ tA1, F4 ] | E7(a2)
+ROW E8 G2.F4 p=7 | [ tA1, F4(a1) ] | E7(a4)
+ROW E8 G2.F4 p=7 | [ tA1, F4(a2) ] | E7(a5)
+ROW E8 G2.F4 p=7 | [ tA1, C3 ] | D6(a2)
+ROW E8 G2.F4 p=7 | [ tA1, B3 ] | D5(a1)+A1
+ROW E8 G2.F4 p=7 | [ tA1, F4(a3) ] | A3+A2+A1
+ROW E8 G2.F4 p=7 | [ tA1, C3(a1) ] | A3+A2
+ROW E8 G2.F4 p=7 | [ tA1, tA2+A1 ] | A3+2A1
+ROW E8 G2.F4 p=7 | [ tA1, B2 ] | D4(a1)+A1
+ROW E8 G2.F4 p=7 | [ tA1, A2+tA1 ] | 2A2+A1
+ROW E8 G2.F4 p=7 | [ tA1, tA2 ] | A3+A1
+ROW E8 G2.F4 p=7 | [ tA1, A2 ] | A2+3A1
+ROW E8 G2.F4 p=7 | [ tA1, A1+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=7 | [ tA1, tA1 ] | A2+A1
+ROW E8 G2.F4 p=7 | [ tA1, A1 ] | 4A1
+ROW E8 G2.F4 p=7 | [ A1, 0 ] | A1
+ROW E8 G2.F4 p=7 | [ A1, F4 ] | E6+A1
+ROW E8 G2.F4 p=7 | [ A1, F4(a1) ] | D5+A1
+ROW E8 G2.F4 p=7 | [ A1, F4(a2) ] | E6(a3)+A1
+ROW E8 G2.F4 p=7 | [ A1, C3 ] | A5+A1
+ROW E8 G2.F4 p=7 | [ A1, B3 ] | D4+A1
+ROW E8 G2.F4 p=7 | [ A1, F4(a3) ] | D4(a1)+A1
+ROW E8 G2.F4 p=7 | [ A1, C3(a1) ] | A3+2A1
+ROW E8 G2.F4 p=7 | [ A1, tA2+A1 ] | 2A2+2A1
+ROW E8 G2.F4 p=7 | [ A1, B2 ] | A3+A1
+ROW E8 G2.F4 p=7 | [ A1, A2+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=7 | [ A1, tA2 ] | 2A2+A1
+ROW E8 G2.F4 p=7 | [ A1, A2 ] | A2+A1
+ROW E8 G2.F4 p=7 | [ A1, A1+tA1 ] | 4A1
+ROW E8 G2.F4 p=7 | [ A1, tA1 ] | 3A1
+ROW E8 G2.F4 p=7 | [ A1, A1 ] | 2A1
+UROW E8 G2.F4 p=7 | [ 0, F4 ] | E6
+UROW E8 G2.F4 p=7 | [ 0, F4(a1) ] | D5
+UROW E8 G2.F4 p=7 | [ 0, F4(a2) ] | E6(a3)
+UROW E8 G2.F4 p=7 | [ 0, C3 ] | A5
+UROW E8 G2.F4 p=7 | [ 0, B3 ] | D4
+UROW E8 G2.F4 p=7 | [ 0, F4(a3) ] | D4(a1)
+UROW E8 G2.F4 p=7 | [ 0, C3(a1) ] | A3+A1
+UROW E8 G2.F4 p=7 | [ 0, tA2+A1 ] | 2A2+A1
+UROW E8 G2.F4 p=7 | [ 0, B2 ] | A3
+UROW E8 G2.F4 p=7 | [ 0, A2+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=7 | [ 0, tA2 ] | 2A2
+UROW E8 G2.F4 p=7 | [ 0, A2 ] | A2
+UROW E8 G2.F4 p=7 | [ 0, A1+tA1 ] | 3A1
+UROW E8 G2.F4 p=7 | [ 0, tA1 ] | 2A1
+UROW E8 G2.F4 p=7 | [ 0, A1 ] | A1
+UROW E8 G2.F4 p=7 | [ G2, 0 ] | D4
+UROW E8 G2.F4 p=7 | [ G2, F4 ] | E8(a5)
+UROW E8 G2.F4 p=7 | [ G2, F4(a1) ] | E8(b6)
+UROW E8 G2.F4 p=7 | [ G2, F4(a2) ] | A6+A1
+UROW E8 G2.F4 p=7 | [ G2, C3 ] | A6
+UROW E8 G2.F4 p=7 | [ G2, B3 ] | A6
+UROW E8 G2.F4 p=7 | [ G2, F4(a3) ] | E8(a7)
+UROW E8 G2.F4 p=7 | [ G2, C3(a1) ] | E7(a5)
+UROW E8 G2.F4 p=7 | [ G2, tA2+A1 ] | E6(a3)+A1
+UROW E8 G2.F4 p=7 | [ G2, B2 ] | D6(a2)
+UROW E8 G2.F4 p=7 | [ G2, A2+tA1 ] | D5(a1)+A2
+UROW E8 G2.F4 p=7 | [ G2, tA2 ] | E6(a3)
+UROW E8 G2.F4 p=7 | [ G2, A2 ] | D4+A2
+UROW E8 G2.F4 p=7 | [ G2, A1+tA1 ] | D5(a1)+A1
+UROW E8 G2.F4 p=7 | [ G2, tA1 ] | D5(a1)
+UROW E8 G2.F4 p=7 | [ G2, A1 ] | D4+A1
+UROW E8 G2.F4 p=7 | [ G2(a1), 0 ] | A2
+UROW E8 G2.F4 p=7 | [ G2(a1), F4 ] | E8(b5)
+UROW E8 G2.F4 p=7 | [ G2(a1), F4(a1) ] | D5+A2
+UROW E8 G2.F4 p=7 | [ G2(a1), F4(a2) ] | E8(a7)
+UROW E8 G2.F4 p=7 | [ G2(a1), C3 ] | E7(a5)
+UROW E8 G2.F4 p=7 | [ G2(a1), B3 ] | D4+A2
+UROW E8 G2.F4 p=7 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+UROW E8 G2.F4 p=7 | [ G2(a1), C3(a1) ] | A3+A2+A1
+UROW E8 G2.F4 p=7 | [ G2(a1), tA2+A1 ] | D4(a1)+A1
+UROW E8 G2.F4 p=7 | [ G2(a1), B2 ] | A3+A2
+UROW E8 G2.F4 p=7 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+UROW E8 G2.F4 p=7 | [ G2(a1), tA2 ] | D4(a1)
+UROW E8 G2.F4 p=7 | [ G2(a1), A2 ] | 2A2
+UROW E8 G2.F4 p=7 | [ G2(a1), A1+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=7 | [ G2(a1), tA1 ] | A2+2A1
+UROW E8 G2.F4 p=7 | [ G2(a1), A1 ] | A2+A1
+UROW E8 G2.F4 p=7 | [ tA1, 0 ] | 3A1
+UROW E8 G2.F4 p=7 | [ tA1, F4 ] | E7(a2)
+UROW E8 G2.F4 p=7 | [ tA1, F4(a1) ] | E7(a4)
+UROW E8 G2.F4 p=7 | [ tA1, F4(a2) ] | E7(a5)
+UROW E8 G2.F4 p=7 | [ tA1, C3 ] | D6(a2)
+UROW E8 G2.F4 p=7 | [ tA1, B3 ] | D5(a1)+A1
+UROW E8 G2.F4 p=7 | [ tA1, F4(a3) ] | A3+A2+A1
+UROW E8 G2.F4 p=7 | [ tA1, C3(a1) ] | A3+A2
+UROW E8 G2.F4 p=7 | [ tA1, tA2+A1 ] | A3+2A1
+UROW E8 G2.F4 p=7 | [ tA1, B2 ] | D4(a1)+A1
+UROW E8 G2.F4 p=7 | [ tA1, A2+tA1 ] | 2A2+A1
+UROW E8 G2.F4 p=7 | [ tA1, tA2 ] | A3+A1
+UROW E8 G2.F4 p=7 | [ tA1, A2 ] | A2+3A1
+UROW E8 G2.F4 p=7 | [ tA1, A1+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=7 | [ tA1, tA1 ] | A2+A1
+UROW E8 G2.F4 p=7 | [ tA1, A1 ] | 4A1
+UROW E8 G2.F4 p=7 | [ A1, 0 ] | A1
+UROW E8 G2.F4 p=7 | [ A1, F4 ] | E6+A1
+UROW E8 G2.F4 p=7 | [ A1, F4(a1) ] | D5+A1
+UROW E8 G2.F4 p=7 | [ A1, F4(a2) ] | E6(a3)+A1
+UROW E8 G2.F4 p=7 | [ A1, C3 ] | A5+A1
+UROW E8 G2.F4 p=7 | [ A1, B3 ] | D4+A1
+UROW E8 G2.F4 p=7 | [ A1, F4(a3) ] | D4(a1)+A1
+UROW E8 G2.F4 p=7 | [ A1, C3(a1) ] | A3+2A1
+UROW E8 G2.F4 p=7 | [ A1, tA2+A1 ] | 2A2+2A1
+UROW E8 G2.F4 p=7 | [ A1, B2 ] | A3+A1
+UROW E8 G2.F4 p=7 | [ A1, A2+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=7 | [ A1, tA2 ] | 2A2+A1
+UROW E8 G2.F4 p=7 | [ A1, A2 ] | A2+A1
+UROW E8 G2.F4 p=7 | [ A1, A1+tA1 ] | 4A1
+UROW E8 G2.F4 p=7 | [ A1, tA1 ] | 3A1
+UROW E8 G2.F4 p=7 | [ A1, A1 ] | 2A1
+
+G2.F4 < E8: 48 torus embeddings (48 before the checks), 498.860 s
+  first embedding r = [
+[ 0, 0, 0, -1, 2, -1 ],
+[ -1, 1, 0, 1, -1, -1 ],
+[ 2, -1, 0, 1, -2, 1 ],
+[ -1, 0, -1, 0, 1, 0 ],
+[ 1, 0, 1, -1, 1, -1 ],
+[ -2, 1, 0, 0, -1, 2 ],
+[ 1, -1, 1, 0, 0, -1 ],
+[ 1, 0, -1, 0, 0, 1 ]
+]
+G2.F4 < E8 in characteristic 0 (6.090 s): weight spaces of the simple roots have
+dimensions [ 3, 1, 1, 1, 2, 2 ]; 10 of 10 coordinates forced nonzero; normalised
+on a set of index 1; roots of X needing their own unknowns: []; 4 variables; 
+solution scheme of dimension 0, 1 points over the closure, 1 over the field of 
+Infinity elements
+G2.F4 < E8 p=11: 1 integral models (25.560 s)
+   solution 1, prime 1 of 1 over 11, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+G2.F4 < E8 p=11: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 G2.F4 p=11 | [ 0, F4 ] | E6
+ROW E8 G2.F4 p=11 | [ 0, F4(a1) ] | D5
+ROW E8 G2.F4 p=11 | [ 0, F4(a2) ] | E6(a3)
+ROW E8 G2.F4 p=11 | [ 0, C3 ] | A5
+ROW E8 G2.F4 p=11 | [ 0, B3 ] | D4
+ROW E8 G2.F4 p=11 | [ 0, F4(a3) ] | D4(a1)
+ROW E8 G2.F4 p=11 | [ 0, C3(a1) ] | A3+A1
+ROW E8 G2.F4 p=11 | [ 0, tA2+A1 ] | 2A2+A1
+ROW E8 G2.F4 p=11 | [ 0, B2 ] | A3
+ROW E8 G2.F4 p=11 | [ 0, A2+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=11 | [ 0, tA2 ] | 2A2
+ROW E8 G2.F4 p=11 | [ 0, A2 ] | A2
+ROW E8 G2.F4 p=11 | [ 0, A1+tA1 ] | 3A1
+ROW E8 G2.F4 p=11 | [ 0, tA1 ] | 2A1
+ROW E8 G2.F4 p=11 | [ 0, A1 ] | A1
+ROW E8 G2.F4 p=11 | [ G2, 0 ] | D4
+ROW E8 G2.F4 p=11 | [ G2, F4 ] | E8(a5)
+ROW E8 G2.F4 p=11 | [ G2, F4(a1) ] | E8(b6)
+ROW E8 G2.F4 p=11 | [ G2, F4(a2) ] | D5+A2
+ROW E8 G2.F4 p=11 | [ G2, C3 ] | E7(a4)
+ROW E8 G2.F4 p=11 | [ G2, B3 ] | A6
+ROW E8 G2.F4 p=11 | [ G2, F4(a3) ] | E8(a7)
+ROW E8 G2.F4 p=11 | [ G2, C3(a1) ] | E7(a5)
+ROW E8 G2.F4 p=11 | [ G2, tA2+A1 ] | E6(a3)+A1
+ROW E8 G2.F4 p=11 | [ G2, B2 ] | D6(a2)
+ROW E8 G2.F4 p=11 | [ G2, A2+tA1 ] | D5(a1)+A2
+ROW E8 G2.F4 p=11 | [ G2, tA2 ] | E6(a3)
+ROW E8 G2.F4 p=11 | [ G2, A2 ] | D4+A2
+ROW E8 G2.F4 p=11 | [ G2, A1+tA1 ] | D5(a1)+A1
+ROW E8 G2.F4 p=11 | [ G2, tA1 ] | D5(a1)
+ROW E8 G2.F4 p=11 | [ G2, A1 ] | D4+A1
+ROW E8 G2.F4 p=11 | [ G2(a1), 0 ] | A2
+ROW E8 G2.F4 p=11 | [ G2(a1), F4 ] | E8(b5)
+ROW E8 G2.F4 p=11 | [ G2(a1), F4(a1) ] | D5+A2
+ROW E8 G2.F4 p=11 | [ G2(a1), F4(a2) ] | E8(a7)
+ROW E8 G2.F4 p=11 | [ G2(a1), C3 ] | E7(a5)
+ROW E8 G2.F4 p=11 | [ G2(a1), B3 ] | D4+A2
+ROW E8 G2.F4 p=11 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+ROW E8 G2.F4 p=11 | [ G2(a1), C3(a1) ] | A3+A2+A1
+ROW E8 G2.F4 p=11 | [ G2(a1), tA2+A1 ] | D4(a1)+A1
+ROW E8 G2.F4 p=11 | [ G2(a1), B2 ] | A3+A2
+ROW E8 G2.F4 p=11 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+ROW E8 G2.F4 p=11 | [ G2(a1), tA2 ] | D4(a1)
+ROW E8 G2.F4 p=11 | [ G2(a1), A2 ] | 2A2
+ROW E8 G2.F4 p=11 | [ G2(a1), A1+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=11 | [ G2(a1), tA1 ] | A2+2A1
+ROW E8 G2.F4 p=11 | [ G2(a1), A1 ] | A2+A1
+ROW E8 G2.F4 p=11 | [ tA1, 0 ] | 3A1
+ROW E8 G2.F4 p=11 | [ tA1, F4 ] | E7(a2)
+ROW E8 G2.F4 p=11 | [ tA1, F4(a1) ] | E7(a4)
+ROW E8 G2.F4 p=11 | [ tA1, F4(a2) ] | E7(a5)
+ROW E8 G2.F4 p=11 | [ tA1, C3 ] | D6(a2)
+ROW E8 G2.F4 p=11 | [ tA1, B3 ] | D5(a1)+A1
+ROW E8 G2.F4 p=11 | [ tA1, F4(a3) ] | A3+A2+A1
+ROW E8 G2.F4 p=11 | [ tA1, C3(a1) ] | A3+A2
+ROW E8 G2.F4 p=11 | [ tA1, tA2+A1 ] | A3+2A1
+ROW E8 G2.F4 p=11 | [ tA1, B2 ] | D4(a1)+A1
+ROW E8 G2.F4 p=11 | [ tA1, A2+tA1 ] | 2A2+A1
+ROW E8 G2.F4 p=11 | [ tA1, tA2 ] | A3+A1
+ROW E8 G2.F4 p=11 | [ tA1, A2 ] | A2+3A1
+ROW E8 G2.F4 p=11 | [ tA1, A1+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=11 | [ tA1, tA1 ] | A2+A1
+ROW E8 G2.F4 p=11 | [ tA1, A1 ] | 4A1
+ROW E8 G2.F4 p=11 | [ A1, 0 ] | A1
+ROW E8 G2.F4 p=11 | [ A1, F4 ] | E6+A1
+ROW E8 G2.F4 p=11 | [ A1, F4(a1) ] | D5+A1
+ROW E8 G2.F4 p=11 | [ A1, F4(a2) ] | E6(a3)+A1
+ROW E8 G2.F4 p=11 | [ A1, C3 ] | A5+A1
+ROW E8 G2.F4 p=11 | [ A1, B3 ] | D4+A1
+ROW E8 G2.F4 p=11 | [ A1, F4(a3) ] | D4(a1)+A1
+ROW E8 G2.F4 p=11 | [ A1, C3(a1) ] | A3+2A1
+ROW E8 G2.F4 p=11 | [ A1, tA2+A1 ] | 2A2+2A1
+ROW E8 G2.F4 p=11 | [ A1, B2 ] | A3+A1
+ROW E8 G2.F4 p=11 | [ A1, A2+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=11 | [ A1, tA2 ] | 2A2+A1
+ROW E8 G2.F4 p=11 | [ A1, A2 ] | A2+A1
+ROW E8 G2.F4 p=11 | [ A1, A1+tA1 ] | 4A1
+ROW E8 G2.F4 p=11 | [ A1, tA1 ] | 3A1
+ROW E8 G2.F4 p=11 | [ A1, A1 ] | 2A1
+UROW E8 G2.F4 p=11 | [ 0, F4 ] | E6
+UROW E8 G2.F4 p=11 | [ 0, F4(a1) ] | D5
+UROW E8 G2.F4 p=11 | [ 0, F4(a2) ] | E6(a3)
+UROW E8 G2.F4 p=11 | [ 0, C3 ] | A5
+UROW E8 G2.F4 p=11 | [ 0, B3 ] | D4
+UROW E8 G2.F4 p=11 | [ 0, F4(a3) ] | D4(a1)
+UROW E8 G2.F4 p=11 | [ 0, C3(a1) ] | A3+A1
+UROW E8 G2.F4 p=11 | [ 0, tA2+A1 ] | 2A2+A1
+UROW E8 G2.F4 p=11 | [ 0, B2 ] | A3
+UROW E8 G2.F4 p=11 | [ 0, A2+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=11 | [ 0, tA2 ] | 2A2
+UROW E8 G2.F4 p=11 | [ 0, A2 ] | A2
+UROW E8 G2.F4 p=11 | [ 0, A1+tA1 ] | 3A1
+UROW E8 G2.F4 p=11 | [ 0, tA1 ] | 2A1
+UROW E8 G2.F4 p=11 | [ 0, A1 ] | A1
+UROW E8 G2.F4 p=11 | [ G2, 0 ] | D4
+UROW E8 G2.F4 p=11 | [ G2, F4 ] | E8(a5)
+UROW E8 G2.F4 p=11 | [ G2, F4(a1) ] | E8(b6)
+UROW E8 G2.F4 p=11 | [ G2, F4(a2) ] | D5+A2
+UROW E8 G2.F4 p=11 | [ G2, C3 ] | E7(a4)
+UROW E8 G2.F4 p=11 | [ G2, B3 ] | A6
+UROW E8 G2.F4 p=11 | [ G2, F4(a3) ] | E8(a7)
+UROW E8 G2.F4 p=11 | [ G2, C3(a1) ] | E7(a5)
+UROW E8 G2.F4 p=11 | [ G2, tA2+A1 ] | E6(a3)+A1
+UROW E8 G2.F4 p=11 | [ G2, B2 ] | D6(a2)
+UROW E8 G2.F4 p=11 | [ G2, A2+tA1 ] | D5(a1)+A2
+UROW E8 G2.F4 p=11 | [ G2, tA2 ] | E6(a3)
+UROW E8 G2.F4 p=11 | [ G2, A2 ] | D4+A2
+UROW E8 G2.F4 p=11 | [ G2, A1+tA1 ] | D5(a1)+A1
+UROW E8 G2.F4 p=11 | [ G2, tA1 ] | D5(a1)
+UROW E8 G2.F4 p=11 | [ G2, A1 ] | D4+A1
+UROW E8 G2.F4 p=11 | [ G2(a1), 0 ] | A2
+UROW E8 G2.F4 p=11 | [ G2(a1), F4 ] | E8(b5)
+UROW E8 G2.F4 p=11 | [ G2(a1), F4(a1) ] | D5+A2
+UROW E8 G2.F4 p=11 | [ G2(a1), F4(a2) ] | E8(a7)
+UROW E8 G2.F4 p=11 | [ G2(a1), C3 ] | E7(a5)
+UROW E8 G2.F4 p=11 | [ G2(a1), B3 ] | D4+A2
+UROW E8 G2.F4 p=11 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+UROW E8 G2.F4 p=11 | [ G2(a1), C3(a1) ] | A3+A2+A1
+UROW E8 G2.F4 p=11 | [ G2(a1), tA2+A1 ] | D4(a1)+A1
+UROW E8 G2.F4 p=11 | [ G2(a1), B2 ] | A3+A2
+UROW E8 G2.F4 p=11 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+UROW E8 G2.F4 p=11 | [ G2(a1), tA2 ] | D4(a1)
+UROW E8 G2.F4 p=11 | [ G2(a1), A2 ] | 2A2
+UROW E8 G2.F4 p=11 | [ G2(a1), A1+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=11 | [ G2(a1), tA1 ] | A2+2A1
+UROW E8 G2.F4 p=11 | [ G2(a1), A1 ] | A2+A1
+UROW E8 G2.F4 p=11 | [ tA1, 0 ] | 3A1
+UROW E8 G2.F4 p=11 | [ tA1, F4 ] | E7(a2)
+UROW E8 G2.F4 p=11 | [ tA1, F4(a1) ] | E7(a4)
+UROW E8 G2.F4 p=11 | [ tA1, F4(a2) ] | E7(a5)
+UROW E8 G2.F4 p=11 | [ tA1, C3 ] | D6(a2)
+UROW E8 G2.F4 p=11 | [ tA1, B3 ] | D5(a1)+A1
+UROW E8 G2.F4 p=11 | [ tA1, F4(a3) ] | A3+A2+A1
+UROW E8 G2.F4 p=11 | [ tA1, C3(a1) ] | A3+A2
+UROW E8 G2.F4 p=11 | [ tA1, tA2+A1 ] | A3+2A1
+UROW E8 G2.F4 p=11 | [ tA1, B2 ] | D4(a1)+A1
+UROW E8 G2.F4 p=11 | [ tA1, A2+tA1 ] | 2A2+A1
+UROW E8 G2.F4 p=11 | [ tA1, tA2 ] | A3+A1
+UROW E8 G2.F4 p=11 | [ tA1, A2 ] | A2+3A1
+UROW E8 G2.F4 p=11 | [ tA1, A1+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=11 | [ tA1, tA1 ] | A2+A1
+UROW E8 G2.F4 p=11 | [ tA1, A1 ] | 4A1
+UROW E8 G2.F4 p=11 | [ A1, 0 ] | A1
+UROW E8 G2.F4 p=11 | [ A1, F4 ] | E6+A1
+UROW E8 G2.F4 p=11 | [ A1, F4(a1) ] | D5+A1
+UROW E8 G2.F4 p=11 | [ A1, F4(a2) ] | E6(a3)+A1
+UROW E8 G2.F4 p=11 | [ A1, C3 ] | A5+A1
+UROW E8 G2.F4 p=11 | [ A1, B3 ] | D4+A1
+UROW E8 G2.F4 p=11 | [ A1, F4(a3) ] | D4(a1)+A1
+UROW E8 G2.F4 p=11 | [ A1, C3(a1) ] | A3+2A1
+UROW E8 G2.F4 p=11 | [ A1, tA2+A1 ] | 2A2+2A1
+UROW E8 G2.F4 p=11 | [ A1, B2 ] | A3+A1
+UROW E8 G2.F4 p=11 | [ A1, A2+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=11 | [ A1, tA2 ] | 2A2+A1
+UROW E8 G2.F4 p=11 | [ A1, A2 ] | A2+A1
+UROW E8 G2.F4 p=11 | [ A1, A1+tA1 ] | 4A1
+UROW E8 G2.F4 p=11 | [ A1, tA1 ] | 3A1
+UROW E8 G2.F4 p=11 | [ A1, A1 ] | 2A1
+
+G2.F4 < E8: 48 torus embeddings (48 before the checks), 497.400 s
+  first embedding r = [
+[ 0, 0, 0, -1, 2, -1 ],
+[ -1, 1, 0, 1, -1, -1 ],
+[ 2, -1, 0, 1, -2, 1 ],
+[ -1, 0, -1, 0, 1, 0 ],
+[ 1, 0, 1, -1, 1, -1 ],
+[ -2, 1, 0, 0, -1, 2 ],
+[ 1, -1, 1, 0, 0, -1 ],
+[ 1, 0, -1, 0, 0, 1 ]
+]
+G2.F4 < E8 in characteristic 0 (5.960 s): weight spaces of the simple roots have
+dimensions [ 3, 1, 1, 1, 2, 2 ]; 10 of 10 coordinates forced nonzero; normalised
+on a set of index 1; roots of X needing their own unknowns: []; 4 variables; 
+solution scheme of dimension 0, 1 points over the closure, 1 over the field of 
+Infinity elements
+G2.F4 < E8 p=13: 1 integral models (25.680 s)
+   solution 1, prime 1 of 1 over 13, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+G2.F4 < E8 p=13: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 G2.F4 p=13 | [ 0, F4 ] | E6
+ROW E8 G2.F4 p=13 | [ 0, F4(a1) ] | D5
+ROW E8 G2.F4 p=13 | [ 0, F4(a2) ] | E6(a3)
+ROW E8 G2.F4 p=13 | [ 0, C3 ] | A5
+ROW E8 G2.F4 p=13 | [ 0, B3 ] | D4
+ROW E8 G2.F4 p=13 | [ 0, F4(a3) ] | D4(a1)
+ROW E8 G2.F4 p=13 | [ 0, C3(a1) ] | A3+A1
+ROW E8 G2.F4 p=13 | [ 0, tA2+A1 ] | 2A2+A1
+ROW E8 G2.F4 p=13 | [ 0, B2 ] | A3
+ROW E8 G2.F4 p=13 | [ 0, A2+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=13 | [ 0, tA2 ] | 2A2
+ROW E8 G2.F4 p=13 | [ 0, A2 ] | A2
+ROW E8 G2.F4 p=13 | [ 0, A1+tA1 ] | 3A1
+ROW E8 G2.F4 p=13 | [ 0, tA1 ] | 2A1
+ROW E8 G2.F4 p=13 | [ 0, A1 ] | A1
+ROW E8 G2.F4 p=13 | [ G2, 0 ] | D4
+ROW E8 G2.F4 p=13 | [ G2, F4 ] | E8(a5)
+ROW E8 G2.F4 p=13 | [ G2, F4(a1) ] | E8(b6)
+ROW E8 G2.F4 p=13 | [ G2, F4(a2) ] | D5+A2
+ROW E8 G2.F4 p=13 | [ G2, C3 ] | E7(a4)
+ROW E8 G2.F4 p=13 | [ G2, B3 ] | A6
+ROW E8 G2.F4 p=13 | [ G2, F4(a3) ] | E8(a7)
+ROW E8 G2.F4 p=13 | [ G2, C3(a1) ] | E7(a5)
+ROW E8 G2.F4 p=13 | [ G2, tA2+A1 ] | E6(a3)+A1
+ROW E8 G2.F4 p=13 | [ G2, B2 ] | D6(a2)
+ROW E8 G2.F4 p=13 | [ G2, A2+tA1 ] | D5(a1)+A2
+ROW E8 G2.F4 p=13 | [ G2, tA2 ] | E6(a3)
+ROW E8 G2.F4 p=13 | [ G2, A2 ] | D4+A2
+ROW E8 G2.F4 p=13 | [ G2, A1+tA1 ] | D5(a1)+A1
+ROW E8 G2.F4 p=13 | [ G2, tA1 ] | D5(a1)
+ROW E8 G2.F4 p=13 | [ G2, A1 ] | D4+A1
+ROW E8 G2.F4 p=13 | [ G2(a1), 0 ] | A2
+ROW E8 G2.F4 p=13 | [ G2(a1), F4 ] | E8(b5)
+ROW E8 G2.F4 p=13 | [ G2(a1), F4(a1) ] | D5+A2
+ROW E8 G2.F4 p=13 | [ G2(a1), F4(a2) ] | E8(a7)
+ROW E8 G2.F4 p=13 | [ G2(a1), C3 ] | E7(a5)
+ROW E8 G2.F4 p=13 | [ G2(a1), B3 ] | D4+A2
+ROW E8 G2.F4 p=13 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+ROW E8 G2.F4 p=13 | [ G2(a1), C3(a1) ] | A3+A2+A1
+ROW E8 G2.F4 p=13 | [ G2(a1), tA2+A1 ] | D4(a1)+A1
+ROW E8 G2.F4 p=13 | [ G2(a1), B2 ] | A3+A2
+ROW E8 G2.F4 p=13 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+ROW E8 G2.F4 p=13 | [ G2(a1), tA2 ] | D4(a1)
+ROW E8 G2.F4 p=13 | [ G2(a1), A2 ] | 2A2
+ROW E8 G2.F4 p=13 | [ G2(a1), A1+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=13 | [ G2(a1), tA1 ] | A2+2A1
+ROW E8 G2.F4 p=13 | [ G2(a1), A1 ] | A2+A1
+ROW E8 G2.F4 p=13 | [ tA1, 0 ] | 3A1
+ROW E8 G2.F4 p=13 | [ tA1, F4 ] | E7(a2)
+ROW E8 G2.F4 p=13 | [ tA1, F4(a1) ] | E7(a4)
+ROW E8 G2.F4 p=13 | [ tA1, F4(a2) ] | E7(a5)
+ROW E8 G2.F4 p=13 | [ tA1, C3 ] | D6(a2)
+ROW E8 G2.F4 p=13 | [ tA1, B3 ] | D5(a1)+A1
+ROW E8 G2.F4 p=13 | [ tA1, F4(a3) ] | A3+A2+A1
+ROW E8 G2.F4 p=13 | [ tA1, C3(a1) ] | A3+A2
+ROW E8 G2.F4 p=13 | [ tA1, tA2+A1 ] | A3+2A1
+ROW E8 G2.F4 p=13 | [ tA1, B2 ] | D4(a1)+A1
+ROW E8 G2.F4 p=13 | [ tA1, A2+tA1 ] | 2A2+A1
+ROW E8 G2.F4 p=13 | [ tA1, tA2 ] | A3+A1
+ROW E8 G2.F4 p=13 | [ tA1, A2 ] | A2+3A1
+ROW E8 G2.F4 p=13 | [ tA1, A1+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=13 | [ tA1, tA1 ] | A2+A1
+ROW E8 G2.F4 p=13 | [ tA1, A1 ] | 4A1
+ROW E8 G2.F4 p=13 | [ A1, 0 ] | A1
+ROW E8 G2.F4 p=13 | [ A1, F4 ] | E6+A1
+ROW E8 G2.F4 p=13 | [ A1, F4(a1) ] | D5+A1
+ROW E8 G2.F4 p=13 | [ A1, F4(a2) ] | E6(a3)+A1
+ROW E8 G2.F4 p=13 | [ A1, C3 ] | A5+A1
+ROW E8 G2.F4 p=13 | [ A1, B3 ] | D4+A1
+ROW E8 G2.F4 p=13 | [ A1, F4(a3) ] | D4(a1)+A1
+ROW E8 G2.F4 p=13 | [ A1, C3(a1) ] | A3+2A1
+ROW E8 G2.F4 p=13 | [ A1, tA2+A1 ] | 2A2+2A1
+ROW E8 G2.F4 p=13 | [ A1, B2 ] | A3+A1
+ROW E8 G2.F4 p=13 | [ A1, A2+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=13 | [ A1, tA2 ] | 2A2+A1
+ROW E8 G2.F4 p=13 | [ A1, A2 ] | A2+A1
+ROW E8 G2.F4 p=13 | [ A1, A1+tA1 ] | 4A1
+ROW E8 G2.F4 p=13 | [ A1, tA1 ] | 3A1
+ROW E8 G2.F4 p=13 | [ A1, A1 ] | 2A1
+UROW E8 G2.F4 p=13 | [ 0, F4 ] | E6
+UROW E8 G2.F4 p=13 | [ 0, F4(a1) ] | D5
+UROW E8 G2.F4 p=13 | [ 0, F4(a2) ] | E6(a3)
+UROW E8 G2.F4 p=13 | [ 0, C3 ] | A5
+UROW E8 G2.F4 p=13 | [ 0, B3 ] | D4
+UROW E8 G2.F4 p=13 | [ 0, F4(a3) ] | D4(a1)
+UROW E8 G2.F4 p=13 | [ 0, C3(a1) ] | A3+A1
+UROW E8 G2.F4 p=13 | [ 0, tA2+A1 ] | 2A2+A1
+UROW E8 G2.F4 p=13 | [ 0, B2 ] | A3
+UROW E8 G2.F4 p=13 | [ 0, A2+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=13 | [ 0, tA2 ] | 2A2
+UROW E8 G2.F4 p=13 | [ 0, A2 ] | A2
+UROW E8 G2.F4 p=13 | [ 0, A1+tA1 ] | 3A1
+UROW E8 G2.F4 p=13 | [ 0, tA1 ] | 2A1
+UROW E8 G2.F4 p=13 | [ 0, A1 ] | A1
+UROW E8 G2.F4 p=13 | [ G2, 0 ] | D4
+UROW E8 G2.F4 p=13 | [ G2, F4 ] | E8(a5)
+UROW E8 G2.F4 p=13 | [ G2, F4(a1) ] | E8(b6)
+UROW E8 G2.F4 p=13 | [ G2, F4(a2) ] | D5+A2
+UROW E8 G2.F4 p=13 | [ G2, C3 ] | E7(a4)
+UROW E8 G2.F4 p=13 | [ G2, B3 ] | A6
+UROW E8 G2.F4 p=13 | [ G2, F4(a3) ] | E8(a7)
+UROW E8 G2.F4 p=13 | [ G2, C3(a1) ] | E7(a5)
+UROW E8 G2.F4 p=13 | [ G2, tA2+A1 ] | E6(a3)+A1
+UROW E8 G2.F4 p=13 | [ G2, B2 ] | D6(a2)
+UROW E8 G2.F4 p=13 | [ G2, A2+tA1 ] | D5(a1)+A2
+UROW E8 G2.F4 p=13 | [ G2, tA2 ] | E6(a3)
+UROW E8 G2.F4 p=13 | [ G2, A2 ] | D4+A2
+UROW E8 G2.F4 p=13 | [ G2, A1+tA1 ] | D5(a1)+A1
+UROW E8 G2.F4 p=13 | [ G2, tA1 ] | D5(a1)
+UROW E8 G2.F4 p=13 | [ G2, A1 ] | D4+A1
+UROW E8 G2.F4 p=13 | [ G2(a1), 0 ] | A2
+UROW E8 G2.F4 p=13 | [ G2(a1), F4 ] | E8(b5)
+UROW E8 G2.F4 p=13 | [ G2(a1), F4(a1) ] | D5+A2
+UROW E8 G2.F4 p=13 | [ G2(a1), F4(a2) ] | E8(a7)
+UROW E8 G2.F4 p=13 | [ G2(a1), C3 ] | E7(a5)
+UROW E8 G2.F4 p=13 | [ G2(a1), B3 ] | D4+A2
+UROW E8 G2.F4 p=13 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+UROW E8 G2.F4 p=13 | [ G2(a1), C3(a1) ] | A3+A2+A1
+UROW E8 G2.F4 p=13 | [ G2(a1), tA2+A1 ] | D4(a1)+A1
+UROW E8 G2.F4 p=13 | [ G2(a1), B2 ] | A3+A2
+UROW E8 G2.F4 p=13 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+UROW E8 G2.F4 p=13 | [ G2(a1), tA2 ] | D4(a1)
+UROW E8 G2.F4 p=13 | [ G2(a1), A2 ] | 2A2
+UROW E8 G2.F4 p=13 | [ G2(a1), A1+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=13 | [ G2(a1), tA1 ] | A2+2A1
+UROW E8 G2.F4 p=13 | [ G2(a1), A1 ] | A2+A1
+UROW E8 G2.F4 p=13 | [ tA1, 0 ] | 3A1
+UROW E8 G2.F4 p=13 | [ tA1, F4 ] | E7(a2)
+UROW E8 G2.F4 p=13 | [ tA1, F4(a1) ] | E7(a4)
+UROW E8 G2.F4 p=13 | [ tA1, F4(a2) ] | E7(a5)
+UROW E8 G2.F4 p=13 | [ tA1, C3 ] | D6(a2)
+UROW E8 G2.F4 p=13 | [ tA1, B3 ] | D5(a1)+A1
+UROW E8 G2.F4 p=13 | [ tA1, F4(a3) ] | A3+A2+A1
+UROW E8 G2.F4 p=13 | [ tA1, C3(a1) ] | A3+A2
+UROW E8 G2.F4 p=13 | [ tA1, tA2+A1 ] | A3+2A1
+UROW E8 G2.F4 p=13 | [ tA1, B2 ] | D4(a1)+A1
+UROW E8 G2.F4 p=13 | [ tA1, A2+tA1 ] | 2A2+A1
+UROW E8 G2.F4 p=13 | [ tA1, tA2 ] | A3+A1
+UROW E8 G2.F4 p=13 | [ tA1, A2 ] | A2+3A1
+UROW E8 G2.F4 p=13 | [ tA1, A1+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=13 | [ tA1, tA1 ] | A2+A1
+UROW E8 G2.F4 p=13 | [ tA1, A1 ] | 4A1
+UROW E8 G2.F4 p=13 | [ A1, 0 ] | A1
+UROW E8 G2.F4 p=13 | [ A1, F4 ] | E6+A1
+UROW E8 G2.F4 p=13 | [ A1, F4(a1) ] | D5+A1
+UROW E8 G2.F4 p=13 | [ A1, F4(a2) ] | E6(a3)+A1
+UROW E8 G2.F4 p=13 | [ A1, C3 ] | A5+A1
+UROW E8 G2.F4 p=13 | [ A1, B3 ] | D4+A1
+UROW E8 G2.F4 p=13 | [ A1, F4(a3) ] | D4(a1)+A1
+UROW E8 G2.F4 p=13 | [ A1, C3(a1) ] | A3+2A1
+UROW E8 G2.F4 p=13 | [ A1, tA2+A1 ] | 2A2+2A1
+UROW E8 G2.F4 p=13 | [ A1, B2 ] | A3+A1
+UROW E8 G2.F4 p=13 | [ A1, A2+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=13 | [ A1, tA2 ] | 2A2+A1
+UROW E8 G2.F4 p=13 | [ A1, A2 ] | A2+A1
+UROW E8 G2.F4 p=13 | [ A1, A1+tA1 ] | 4A1
+UROW E8 G2.F4 p=13 | [ A1, tA1 ] | 3A1
+UROW E8 G2.F4 p=13 | [ A1, A1 ] | 2A1
+
+G2.F4 < E8: 48 torus embeddings (48 before the checks), 496.120 s
+  first embedding r = [
+[ 0, 0, 0, -1, 2, -1 ],
+[ -1, 1, 0, 1, -1, -1 ],
+[ 2, -1, 0, 1, -2, 1 ],
+[ -1, 0, -1, 0, 1, 0 ],
+[ 1, 0, 1, -1, 1, -1 ],
+[ -2, 1, 0, 0, -1, 2 ],
+[ 1, -1, 1, 0, 0, -1 ],
+[ 1, 0, -1, 0, 0, 1 ]
+]
+G2.F4 < E8 in characteristic 0 (5.990 s): weight spaces of the simple roots have
+dimensions [ 3, 1, 1, 1, 2, 2 ]; 10 of 10 coordinates forced nonzero; normalised
+on a set of index 1; roots of X needing their own unknowns: []; 4 variables; 
+solution scheme of dimension 0, 1 points over the closure, 1 over the field of 
+Infinity elements
+G2.F4 < E8 p=17: 1 integral models (20.970 s)
+   solution 1, prime 1 of 1 over 17, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+G2.F4 < E8 p=17: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 G2.F4 p=17 | [ 0, F4 ] | E6
+ROW E8 G2.F4 p=17 | [ 0, F4(a1) ] | D5
+ROW E8 G2.F4 p=17 | [ 0, F4(a2) ] | E6(a3)
+ROW E8 G2.F4 p=17 | [ 0, C3 ] | A5
+ROW E8 G2.F4 p=17 | [ 0, B3 ] | D4
+ROW E8 G2.F4 p=17 | [ 0, F4(a3) ] | D4(a1)
+ROW E8 G2.F4 p=17 | [ 0, C3(a1) ] | A3+A1
+ROW E8 G2.F4 p=17 | [ 0, tA2+A1 ] | 2A2+A1
+ROW E8 G2.F4 p=17 | [ 0, B2 ] | A3
+ROW E8 G2.F4 p=17 | [ 0, A2+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=17 | [ 0, tA2 ] | 2A2
+ROW E8 G2.F4 p=17 | [ 0, A2 ] | A2
+ROW E8 G2.F4 p=17 | [ 0, A1+tA1 ] | 3A1
+ROW E8 G2.F4 p=17 | [ 0, tA1 ] | 2A1
+ROW E8 G2.F4 p=17 | [ 0, A1 ] | A1
+ROW E8 G2.F4 p=17 | [ G2, 0 ] | D4
+ROW E8 G2.F4 p=17 | [ G2, F4 ] | E8(a5)
+ROW E8 G2.F4 p=17 | [ G2, F4(a1) ] | E8(b6)
+ROW E8 G2.F4 p=17 | [ G2, F4(a2) ] | D5+A2
+ROW E8 G2.F4 p=17 | [ G2, C3 ] | E7(a4)
+ROW E8 G2.F4 p=17 | [ G2, B3 ] | A6
+ROW E8 G2.F4 p=17 | [ G2, F4(a3) ] | E8(a7)
+ROW E8 G2.F4 p=17 | [ G2, C3(a1) ] | E7(a5)
+ROW E8 G2.F4 p=17 | [ G2, tA2+A1 ] | E6(a3)+A1
+ROW E8 G2.F4 p=17 | [ G2, B2 ] | D6(a2)
+ROW E8 G2.F4 p=17 | [ G2, A2+tA1 ] | D5(a1)+A2
+ROW E8 G2.F4 p=17 | [ G2, tA2 ] | E6(a3)
+ROW E8 G2.F4 p=17 | [ G2, A2 ] | D4+A2
+ROW E8 G2.F4 p=17 | [ G2, A1+tA1 ] | D5(a1)+A1
+ROW E8 G2.F4 p=17 | [ G2, tA1 ] | D5(a1)
+ROW E8 G2.F4 p=17 | [ G2, A1 ] | D4+A1
+ROW E8 G2.F4 p=17 | [ G2(a1), 0 ] | A2
+ROW E8 G2.F4 p=17 | [ G2(a1), F4 ] | E8(b5)
+ROW E8 G2.F4 p=17 | [ G2(a1), F4(a1) ] | D5+A2
+ROW E8 G2.F4 p=17 | [ G2(a1), F4(a2) ] | E8(a7)
+ROW E8 G2.F4 p=17 | [ G2(a1), C3 ] | E7(a5)
+ROW E8 G2.F4 p=17 | [ G2(a1), B3 ] | D4+A2
+ROW E8 G2.F4 p=17 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+ROW E8 G2.F4 p=17 | [ G2(a1), C3(a1) ] | A3+A2+A1
+ROW E8 G2.F4 p=17 | [ G2(a1), tA2+A1 ] | D4(a1)+A1
+ROW E8 G2.F4 p=17 | [ G2(a1), B2 ] | A3+A2
+ROW E8 G2.F4 p=17 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+ROW E8 G2.F4 p=17 | [ G2(a1), tA2 ] | D4(a1)
+ROW E8 G2.F4 p=17 | [ G2(a1), A2 ] | 2A2
+ROW E8 G2.F4 p=17 | [ G2(a1), A1+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=17 | [ G2(a1), tA1 ] | A2+2A1
+ROW E8 G2.F4 p=17 | [ G2(a1), A1 ] | A2+A1
+ROW E8 G2.F4 p=17 | [ tA1, 0 ] | 3A1
+ROW E8 G2.F4 p=17 | [ tA1, F4 ] | E7(a2)
+ROW E8 G2.F4 p=17 | [ tA1, F4(a1) ] | E7(a4)
+ROW E8 G2.F4 p=17 | [ tA1, F4(a2) ] | E7(a5)
+ROW E8 G2.F4 p=17 | [ tA1, C3 ] | D6(a2)
+ROW E8 G2.F4 p=17 | [ tA1, B3 ] | D5(a1)+A1
+ROW E8 G2.F4 p=17 | [ tA1, F4(a3) ] | A3+A2+A1
+ROW E8 G2.F4 p=17 | [ tA1, C3(a1) ] | A3+A2
+ROW E8 G2.F4 p=17 | [ tA1, tA2+A1 ] | A3+2A1
+ROW E8 G2.F4 p=17 | [ tA1, B2 ] | D4(a1)+A1
+ROW E8 G2.F4 p=17 | [ tA1, A2+tA1 ] | 2A2+A1
+ROW E8 G2.F4 p=17 | [ tA1, tA2 ] | A3+A1
+ROW E8 G2.F4 p=17 | [ tA1, A2 ] | A2+3A1
+ROW E8 G2.F4 p=17 | [ tA1, A1+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=17 | [ tA1, tA1 ] | A2+A1
+ROW E8 G2.F4 p=17 | [ tA1, A1 ] | 4A1
+ROW E8 G2.F4 p=17 | [ A1, 0 ] | A1
+ROW E8 G2.F4 p=17 | [ A1, F4 ] | E6+A1
+ROW E8 G2.F4 p=17 | [ A1, F4(a1) ] | D5+A1
+ROW E8 G2.F4 p=17 | [ A1, F4(a2) ] | E6(a3)+A1
+ROW E8 G2.F4 p=17 | [ A1, C3 ] | A5+A1
+ROW E8 G2.F4 p=17 | [ A1, B3 ] | D4+A1
+ROW E8 G2.F4 p=17 | [ A1, F4(a3) ] | D4(a1)+A1
+ROW E8 G2.F4 p=17 | [ A1, C3(a1) ] | A3+2A1
+ROW E8 G2.F4 p=17 | [ A1, tA2+A1 ] | 2A2+2A1
+ROW E8 G2.F4 p=17 | [ A1, B2 ] | A3+A1
+ROW E8 G2.F4 p=17 | [ A1, A2+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=17 | [ A1, tA2 ] | 2A2+A1
+ROW E8 G2.F4 p=17 | [ A1, A2 ] | A2+A1
+ROW E8 G2.F4 p=17 | [ A1, A1+tA1 ] | 4A1
+ROW E8 G2.F4 p=17 | [ A1, tA1 ] | 3A1
+ROW E8 G2.F4 p=17 | [ A1, A1 ] | 2A1
+UROW E8 G2.F4 p=17 | [ 0, F4 ] | E6
+UROW E8 G2.F4 p=17 | [ 0, F4(a1) ] | D5
+UROW E8 G2.F4 p=17 | [ 0, F4(a2) ] | E6(a3)
+UROW E8 G2.F4 p=17 | [ 0, C3 ] | A5
+UROW E8 G2.F4 p=17 | [ 0, B3 ] | D4
+UROW E8 G2.F4 p=17 | [ 0, F4(a3) ] | D4(a1)
+UROW E8 G2.F4 p=17 | [ 0, C3(a1) ] | A3+A1
+UROW E8 G2.F4 p=17 | [ 0, tA2+A1 ] | 2A2+A1
+UROW E8 G2.F4 p=17 | [ 0, B2 ] | A3
+UROW E8 G2.F4 p=17 | [ 0, A2+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=17 | [ 0, tA2 ] | 2A2
+UROW E8 G2.F4 p=17 | [ 0, A2 ] | A2
+UROW E8 G2.F4 p=17 | [ 0, A1+tA1 ] | 3A1
+UROW E8 G2.F4 p=17 | [ 0, tA1 ] | 2A1
+UROW E8 G2.F4 p=17 | [ 0, A1 ] | A1
+UROW E8 G2.F4 p=17 | [ G2, 0 ] | D4
+UROW E8 G2.F4 p=17 | [ G2, F4 ] | E8(a5)
+UROW E8 G2.F4 p=17 | [ G2, F4(a1) ] | E8(b6)
+UROW E8 G2.F4 p=17 | [ G2, F4(a2) ] | D5+A2
+UROW E8 G2.F4 p=17 | [ G2, C3 ] | E7(a4)
+UROW E8 G2.F4 p=17 | [ G2, B3 ] | A6
+UROW E8 G2.F4 p=17 | [ G2, F4(a3) ] | E8(a7)
+UROW E8 G2.F4 p=17 | [ G2, C3(a1) ] | E7(a5)
+UROW E8 G2.F4 p=17 | [ G2, tA2+A1 ] | E6(a3)+A1
+UROW E8 G2.F4 p=17 | [ G2, B2 ] | D6(a2)
+UROW E8 G2.F4 p=17 | [ G2, A2+tA1 ] | D5(a1)+A2
+UROW E8 G2.F4 p=17 | [ G2, tA2 ] | E6(a3)
+UROW E8 G2.F4 p=17 | [ G2, A2 ] | D4+A2
+UROW E8 G2.F4 p=17 | [ G2, A1+tA1 ] | D5(a1)+A1
+UROW E8 G2.F4 p=17 | [ G2, tA1 ] | D5(a1)
+UROW E8 G2.F4 p=17 | [ G2, A1 ] | D4+A1
+UROW E8 G2.F4 p=17 | [ G2(a1), 0 ] | A2
+UROW E8 G2.F4 p=17 | [ G2(a1), F4 ] | E8(b5)
+UROW E8 G2.F4 p=17 | [ G2(a1), F4(a1) ] | D5+A2
+UROW E8 G2.F4 p=17 | [ G2(a1), F4(a2) ] | E8(a7)
+UROW E8 G2.F4 p=17 | [ G2(a1), C3 ] | E7(a5)
+UROW E8 G2.F4 p=17 | [ G2(a1), B3 ] | D4+A2
+UROW E8 G2.F4 p=17 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+UROW E8 G2.F4 p=17 | [ G2(a1), C3(a1) ] | A3+A2+A1
+UROW E8 G2.F4 p=17 | [ G2(a1), tA2+A1 ] | D4(a1)+A1
+UROW E8 G2.F4 p=17 | [ G2(a1), B2 ] | A3+A2
+UROW E8 G2.F4 p=17 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+UROW E8 G2.F4 p=17 | [ G2(a1), tA2 ] | D4(a1)
+UROW E8 G2.F4 p=17 | [ G2(a1), A2 ] | 2A2
+UROW E8 G2.F4 p=17 | [ G2(a1), A1+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=17 | [ G2(a1), tA1 ] | A2+2A1
+UROW E8 G2.F4 p=17 | [ G2(a1), A1 ] | A2+A1
+UROW E8 G2.F4 p=17 | [ tA1, 0 ] | 3A1
+UROW E8 G2.F4 p=17 | [ tA1, F4 ] | E7(a2)
+UROW E8 G2.F4 p=17 | [ tA1, F4(a1) ] | E7(a4)
+UROW E8 G2.F4 p=17 | [ tA1, F4(a2) ] | E7(a5)
+UROW E8 G2.F4 p=17 | [ tA1, C3 ] | D6(a2)
+UROW E8 G2.F4 p=17 | [ tA1, B3 ] | D5(a1)+A1
+UROW E8 G2.F4 p=17 | [ tA1, F4(a3) ] | A3+A2+A1
+UROW E8 G2.F4 p=17 | [ tA1, C3(a1) ] | A3+A2
+UROW E8 G2.F4 p=17 | [ tA1, tA2+A1 ] | A3+2A1
+UROW E8 G2.F4 p=17 | [ tA1, B2 ] | D4(a1)+A1
+UROW E8 G2.F4 p=17 | [ tA1, A2+tA1 ] | 2A2+A1
+UROW E8 G2.F4 p=17 | [ tA1, tA2 ] | A3+A1
+UROW E8 G2.F4 p=17 | [ tA1, A2 ] | A2+3A1
+UROW E8 G2.F4 p=17 | [ tA1, A1+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=17 | [ tA1, tA1 ] | A2+A1
+UROW E8 G2.F4 p=17 | [ tA1, A1 ] | 4A1
+UROW E8 G2.F4 p=17 | [ A1, 0 ] | A1
+UROW E8 G2.F4 p=17 | [ A1, F4 ] | E6+A1
+UROW E8 G2.F4 p=17 | [ A1, F4(a1) ] | D5+A1
+UROW E8 G2.F4 p=17 | [ A1, F4(a2) ] | E6(a3)+A1
+UROW E8 G2.F4 p=17 | [ A1, C3 ] | A5+A1
+UROW E8 G2.F4 p=17 | [ A1, B3 ] | D4+A1
+UROW E8 G2.F4 p=17 | [ A1, F4(a3) ] | D4(a1)+A1
+UROW E8 G2.F4 p=17 | [ A1, C3(a1) ] | A3+2A1
+UROW E8 G2.F4 p=17 | [ A1, tA2+A1 ] | 2A2+2A1
+UROW E8 G2.F4 p=17 | [ A1, B2 ] | A3+A1
+UROW E8 G2.F4 p=17 | [ A1, A2+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=17 | [ A1, tA2 ] | 2A2+A1
+UROW E8 G2.F4 p=17 | [ A1, A2 ] | A2+A1
+UROW E8 G2.F4 p=17 | [ A1, A1+tA1 ] | 4A1
+UROW E8 G2.F4 p=17 | [ A1, tA1 ] | 3A1
+UROW E8 G2.F4 p=17 | [ A1, A1 ] | 2A1
+
+G2.F4 < E8: 48 torus embeddings (48 before the checks), 497.060 s
+  first embedding r = [
+[ 0, 0, 0, -1, 2, -1 ],
+[ -1, 1, 0, 1, -1, -1 ],
+[ 2, -1, 0, 1, -2, 1 ],
+[ -1, 0, -1, 0, 1, 0 ],
+[ 1, 0, 1, -1, 1, -1 ],
+[ -2, 1, 0, 0, -1, 2 ],
+[ 1, -1, 1, 0, 0, -1 ],
+[ 1, 0, -1, 0, 0, 1 ]
+]
+G2.F4 < E8 in characteristic 0 (6.040 s): weight spaces of the simple roots have
+dimensions [ 3, 1, 1, 1, 2, 2 ]; 10 of 10 coordinates forced nonzero; normalised
+on a set of index 1; roots of X needing their own unknowns: []; 4 variables; 
+solution scheme of dimension 0, 1 points over the closure, 1 over the field of 
+Infinity elements
+G2.F4 < E8 p=19: 1 integral models (21.210 s)
+   solution 1, prime 1 of 1 over 19, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+G2.F4 < E8 p=19: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 G2.F4 p=19 | [ 0, F4 ] | E6
+ROW E8 G2.F4 p=19 | [ 0, F4(a1) ] | D5
+ROW E8 G2.F4 p=19 | [ 0, F4(a2) ] | E6(a3)
+ROW E8 G2.F4 p=19 | [ 0, C3 ] | A5
+ROW E8 G2.F4 p=19 | [ 0, B3 ] | D4
+ROW E8 G2.F4 p=19 | [ 0, F4(a3) ] | D4(a1)
+ROW E8 G2.F4 p=19 | [ 0, C3(a1) ] | A3+A1
+ROW E8 G2.F4 p=19 | [ 0, tA2+A1 ] | 2A2+A1
+ROW E8 G2.F4 p=19 | [ 0, B2 ] | A3
+ROW E8 G2.F4 p=19 | [ 0, A2+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=19 | [ 0, tA2 ] | 2A2
+ROW E8 G2.F4 p=19 | [ 0, A2 ] | A2
+ROW E8 G2.F4 p=19 | [ 0, A1+tA1 ] | 3A1
+ROW E8 G2.F4 p=19 | [ 0, tA1 ] | 2A1
+ROW E8 G2.F4 p=19 | [ 0, A1 ] | A1
+ROW E8 G2.F4 p=19 | [ G2, 0 ] | D4
+ROW E8 G2.F4 p=19 | [ G2, F4 ] | E8(a5)
+ROW E8 G2.F4 p=19 | [ G2, F4(a1) ] | E8(b6)
+ROW E8 G2.F4 p=19 | [ G2, F4(a2) ] | D5+A2
+ROW E8 G2.F4 p=19 | [ G2, C3 ] | E7(a4)
+ROW E8 G2.F4 p=19 | [ G2, B3 ] | A6
+ROW E8 G2.F4 p=19 | [ G2, F4(a3) ] | E8(a7)
+ROW E8 G2.F4 p=19 | [ G2, C3(a1) ] | E7(a5)
+ROW E8 G2.F4 p=19 | [ G2, tA2+A1 ] | E6(a3)+A1
+ROW E8 G2.F4 p=19 | [ G2, B2 ] | D6(a2)
+ROW E8 G2.F4 p=19 | [ G2, A2+tA1 ] | D5(a1)+A2
+ROW E8 G2.F4 p=19 | [ G2, tA2 ] | E6(a3)
+ROW E8 G2.F4 p=19 | [ G2, A2 ] | D4+A2
+ROW E8 G2.F4 p=19 | [ G2, A1+tA1 ] | D5(a1)+A1
+ROW E8 G2.F4 p=19 | [ G2, tA1 ] | D5(a1)
+ROW E8 G2.F4 p=19 | [ G2, A1 ] | D4+A1
+ROW E8 G2.F4 p=19 | [ G2(a1), 0 ] | A2
+ROW E8 G2.F4 p=19 | [ G2(a1), F4 ] | E8(b5)
+ROW E8 G2.F4 p=19 | [ G2(a1), F4(a1) ] | D5+A2
+ROW E8 G2.F4 p=19 | [ G2(a1), F4(a2) ] | E8(a7)
+ROW E8 G2.F4 p=19 | [ G2(a1), C3 ] | E7(a5)
+ROW E8 G2.F4 p=19 | [ G2(a1), B3 ] | D4+A2
+ROW E8 G2.F4 p=19 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+ROW E8 G2.F4 p=19 | [ G2(a1), C3(a1) ] | A3+A2+A1
+ROW E8 G2.F4 p=19 | [ G2(a1), tA2+A1 ] | D4(a1)+A1
+ROW E8 G2.F4 p=19 | [ G2(a1), B2 ] | A3+A2
+ROW E8 G2.F4 p=19 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+ROW E8 G2.F4 p=19 | [ G2(a1), tA2 ] | D4(a1)
+ROW E8 G2.F4 p=19 | [ G2(a1), A2 ] | 2A2
+ROW E8 G2.F4 p=19 | [ G2(a1), A1+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=19 | [ G2(a1), tA1 ] | A2+2A1
+ROW E8 G2.F4 p=19 | [ G2(a1), A1 ] | A2+A1
+ROW E8 G2.F4 p=19 | [ tA1, 0 ] | 3A1
+ROW E8 G2.F4 p=19 | [ tA1, F4 ] | E7(a2)
+ROW E8 G2.F4 p=19 | [ tA1, F4(a1) ] | E7(a4)
+ROW E8 G2.F4 p=19 | [ tA1, F4(a2) ] | E7(a5)
+ROW E8 G2.F4 p=19 | [ tA1, C3 ] | D6(a2)
+ROW E8 G2.F4 p=19 | [ tA1, B3 ] | D5(a1)+A1
+ROW E8 G2.F4 p=19 | [ tA1, F4(a3) ] | A3+A2+A1
+ROW E8 G2.F4 p=19 | [ tA1, C3(a1) ] | A3+A2
+ROW E8 G2.F4 p=19 | [ tA1, tA2+A1 ] | A3+2A1
+ROW E8 G2.F4 p=19 | [ tA1, B2 ] | D4(a1)+A1
+ROW E8 G2.F4 p=19 | [ tA1, A2+tA1 ] | 2A2+A1
+ROW E8 G2.F4 p=19 | [ tA1, tA2 ] | A3+A1
+ROW E8 G2.F4 p=19 | [ tA1, A2 ] | A2+3A1
+ROW E8 G2.F4 p=19 | [ tA1, A1+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=19 | [ tA1, tA1 ] | A2+A1
+ROW E8 G2.F4 p=19 | [ tA1, A1 ] | 4A1
+ROW E8 G2.F4 p=19 | [ A1, 0 ] | A1
+ROW E8 G2.F4 p=19 | [ A1, F4 ] | E6+A1
+ROW E8 G2.F4 p=19 | [ A1, F4(a1) ] | D5+A1
+ROW E8 G2.F4 p=19 | [ A1, F4(a2) ] | E6(a3)+A1
+ROW E8 G2.F4 p=19 | [ A1, C3 ] | A5+A1
+ROW E8 G2.F4 p=19 | [ A1, B3 ] | D4+A1
+ROW E8 G2.F4 p=19 | [ A1, F4(a3) ] | D4(a1)+A1
+ROW E8 G2.F4 p=19 | [ A1, C3(a1) ] | A3+2A1
+ROW E8 G2.F4 p=19 | [ A1, tA2+A1 ] | 2A2+2A1
+ROW E8 G2.F4 p=19 | [ A1, B2 ] | A3+A1
+ROW E8 G2.F4 p=19 | [ A1, A2+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=19 | [ A1, tA2 ] | 2A2+A1
+ROW E8 G2.F4 p=19 | [ A1, A2 ] | A2+A1
+ROW E8 G2.F4 p=19 | [ A1, A1+tA1 ] | 4A1
+ROW E8 G2.F4 p=19 | [ A1, tA1 ] | 3A1
+ROW E8 G2.F4 p=19 | [ A1, A1 ] | 2A1
+UROW E8 G2.F4 p=19 | [ 0, F4 ] | E6
+UROW E8 G2.F4 p=19 | [ 0, F4(a1) ] | D5
+UROW E8 G2.F4 p=19 | [ 0, F4(a2) ] | E6(a3)
+UROW E8 G2.F4 p=19 | [ 0, C3 ] | A5
+UROW E8 G2.F4 p=19 | [ 0, B3 ] | D4
+UROW E8 G2.F4 p=19 | [ 0, F4(a3) ] | D4(a1)
+UROW E8 G2.F4 p=19 | [ 0, C3(a1) ] | A3+A1
+UROW E8 G2.F4 p=19 | [ 0, tA2+A1 ] | 2A2+A1
+UROW E8 G2.F4 p=19 | [ 0, B2 ] | A3
+UROW E8 G2.F4 p=19 | [ 0, A2+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=19 | [ 0, tA2 ] | 2A2
+UROW E8 G2.F4 p=19 | [ 0, A2 ] | A2
+UROW E8 G2.F4 p=19 | [ 0, A1+tA1 ] | 3A1
+UROW E8 G2.F4 p=19 | [ 0, tA1 ] | 2A1
+UROW E8 G2.F4 p=19 | [ 0, A1 ] | A1
+UROW E8 G2.F4 p=19 | [ G2, 0 ] | D4
+UROW E8 G2.F4 p=19 | [ G2, F4 ] | E8(a5)
+UROW E8 G2.F4 p=19 | [ G2, F4(a1) ] | E8(b6)
+UROW E8 G2.F4 p=19 | [ G2, F4(a2) ] | D5+A2
+UROW E8 G2.F4 p=19 | [ G2, C3 ] | E7(a4)
+UROW E8 G2.F4 p=19 | [ G2, B3 ] | A6
+UROW E8 G2.F4 p=19 | [ G2, F4(a3) ] | E8(a7)
+UROW E8 G2.F4 p=19 | [ G2, C3(a1) ] | E7(a5)
+UROW E8 G2.F4 p=19 | [ G2, tA2+A1 ] | E6(a3)+A1
+UROW E8 G2.F4 p=19 | [ G2, B2 ] | D6(a2)
+UROW E8 G2.F4 p=19 | [ G2, A2+tA1 ] | D5(a1)+A2
+UROW E8 G2.F4 p=19 | [ G2, tA2 ] | E6(a3)
+UROW E8 G2.F4 p=19 | [ G2, A2 ] | D4+A2
+UROW E8 G2.F4 p=19 | [ G2, A1+tA1 ] | D5(a1)+A1
+UROW E8 G2.F4 p=19 | [ G2, tA1 ] | D5(a1)
+UROW E8 G2.F4 p=19 | [ G2, A1 ] | D4+A1
+UROW E8 G2.F4 p=19 | [ G2(a1), 0 ] | A2
+UROW E8 G2.F4 p=19 | [ G2(a1), F4 ] | E8(b5)
+UROW E8 G2.F4 p=19 | [ G2(a1), F4(a1) ] | D5+A2
+UROW E8 G2.F4 p=19 | [ G2(a1), F4(a2) ] | E8(a7)
+UROW E8 G2.F4 p=19 | [ G2(a1), C3 ] | E7(a5)
+UROW E8 G2.F4 p=19 | [ G2(a1), B3 ] | D4+A2
+UROW E8 G2.F4 p=19 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+UROW E8 G2.F4 p=19 | [ G2(a1), C3(a1) ] | A3+A2+A1
+UROW E8 G2.F4 p=19 | [ G2(a1), tA2+A1 ] | D4(a1)+A1
+UROW E8 G2.F4 p=19 | [ G2(a1), B2 ] | A3+A2
+UROW E8 G2.F4 p=19 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+UROW E8 G2.F4 p=19 | [ G2(a1), tA2 ] | D4(a1)
+UROW E8 G2.F4 p=19 | [ G2(a1), A2 ] | 2A2
+UROW E8 G2.F4 p=19 | [ G2(a1), A1+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=19 | [ G2(a1), tA1 ] | A2+2A1
+UROW E8 G2.F4 p=19 | [ G2(a1), A1 ] | A2+A1
+UROW E8 G2.F4 p=19 | [ tA1, 0 ] | 3A1
+UROW E8 G2.F4 p=19 | [ tA1, F4 ] | E7(a2)
+UROW E8 G2.F4 p=19 | [ tA1, F4(a1) ] | E7(a4)
+UROW E8 G2.F4 p=19 | [ tA1, F4(a2) ] | E7(a5)
+UROW E8 G2.F4 p=19 | [ tA1, C3 ] | D6(a2)
+UROW E8 G2.F4 p=19 | [ tA1, B3 ] | D5(a1)+A1
+UROW E8 G2.F4 p=19 | [ tA1, F4(a3) ] | A3+A2+A1
+UROW E8 G2.F4 p=19 | [ tA1, C3(a1) ] | A3+A2
+UROW E8 G2.F4 p=19 | [ tA1, tA2+A1 ] | A3+2A1
+UROW E8 G2.F4 p=19 | [ tA1, B2 ] | D4(a1)+A1
+UROW E8 G2.F4 p=19 | [ tA1, A2+tA1 ] | 2A2+A1
+UROW E8 G2.F4 p=19 | [ tA1, tA2 ] | A3+A1
+UROW E8 G2.F4 p=19 | [ tA1, A2 ] | A2+3A1
+UROW E8 G2.F4 p=19 | [ tA1, A1+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=19 | [ tA1, tA1 ] | A2+A1
+UROW E8 G2.F4 p=19 | [ tA1, A1 ] | 4A1
+UROW E8 G2.F4 p=19 | [ A1, 0 ] | A1
+UROW E8 G2.F4 p=19 | [ A1, F4 ] | E6+A1
+UROW E8 G2.F4 p=19 | [ A1, F4(a1) ] | D5+A1
+UROW E8 G2.F4 p=19 | [ A1, F4(a2) ] | E6(a3)+A1
+UROW E8 G2.F4 p=19 | [ A1, C3 ] | A5+A1
+UROW E8 G2.F4 p=19 | [ A1, B3 ] | D4+A1
+UROW E8 G2.F4 p=19 | [ A1, F4(a3) ] | D4(a1)+A1
+UROW E8 G2.F4 p=19 | [ A1, C3(a1) ] | A3+2A1
+UROW E8 G2.F4 p=19 | [ A1, tA2+A1 ] | 2A2+2A1
+UROW E8 G2.F4 p=19 | [ A1, B2 ] | A3+A1
+UROW E8 G2.F4 p=19 | [ A1, A2+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=19 | [ A1, tA2 ] | 2A2+A1
+UROW E8 G2.F4 p=19 | [ A1, A2 ] | A2+A1
+UROW E8 G2.F4 p=19 | [ A1, A1+tA1 ] | 4A1
+UROW E8 G2.F4 p=19 | [ A1, tA1 ] | 3A1
+UROW E8 G2.F4 p=19 | [ A1, A1 ] | 2A1
+
+G2.F4 < E8: 48 torus embeddings (48 before the checks), 497.990 s
+  first embedding r = [
+[ 0, 0, 0, -1, 2, -1 ],
+[ -1, 1, 0, 1, -1, -1 ],
+[ 2, -1, 0, 1, -2, 1 ],
+[ -1, 0, -1, 0, 1, 0 ],
+[ 1, 0, 1, -1, 1, -1 ],
+[ -2, 1, 0, 0, -1, 2 ],
+[ 1, -1, 1, 0, 0, -1 ],
+[ 1, 0, -1, 0, 0, 1 ]
+]
+G2.F4 < E8 in characteristic 0 (6.140 s): weight spaces of the simple roots have
+dimensions [ 3, 1, 1, 1, 2, 2 ]; 10 of 10 coordinates forced nonzero; normalised
+on a set of index 1; roots of X needing their own unknowns: []; 4 variables; 
+solution scheme of dimension 0, 1 points over the closure, 1 over the field of 
+Infinity elements
+G2.F4 < E8 p=23: 1 integral models (20.950 s)
+   solution 1, prime 1 of 1 over 23, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+G2.F4 < E8 p=23: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 G2.F4 p=23 | [ 0, F4 ] | E6
+ROW E8 G2.F4 p=23 | [ 0, F4(a1) ] | D5
+ROW E8 G2.F4 p=23 | [ 0, F4(a2) ] | E6(a3)
+ROW E8 G2.F4 p=23 | [ 0, C3 ] | A5
+ROW E8 G2.F4 p=23 | [ 0, B3 ] | D4
+ROW E8 G2.F4 p=23 | [ 0, F4(a3) ] | D4(a1)
+ROW E8 G2.F4 p=23 | [ 0, C3(a1) ] | A3+A1
+ROW E8 G2.F4 p=23 | [ 0, tA2+A1 ] | 2A2+A1
+ROW E8 G2.F4 p=23 | [ 0, B2 ] | A3
+ROW E8 G2.F4 p=23 | [ 0, A2+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=23 | [ 0, tA2 ] | 2A2
+ROW E8 G2.F4 p=23 | [ 0, A2 ] | A2
+ROW E8 G2.F4 p=23 | [ 0, A1+tA1 ] | 3A1
+ROW E8 G2.F4 p=23 | [ 0, tA1 ] | 2A1
+ROW E8 G2.F4 p=23 | [ 0, A1 ] | A1
+ROW E8 G2.F4 p=23 | [ G2, 0 ] | D4
+ROW E8 G2.F4 p=23 | [ G2, F4 ] | E8(a5)
+ROW E8 G2.F4 p=23 | [ G2, F4(a1) ] | E8(b6)
+ROW E8 G2.F4 p=23 | [ G2, F4(a2) ] | D5+A2
+ROW E8 G2.F4 p=23 | [ G2, C3 ] | E7(a4)
+ROW E8 G2.F4 p=23 | [ G2, B3 ] | A6
+ROW E8 G2.F4 p=23 | [ G2, F4(a3) ] | E8(a7)
+ROW E8 G2.F4 p=23 | [ G2, C3(a1) ] | E7(a5)
+ROW E8 G2.F4 p=23 | [ G2, tA2+A1 ] | E6(a3)+A1
+ROW E8 G2.F4 p=23 | [ G2, B2 ] | D6(a2)
+ROW E8 G2.F4 p=23 | [ G2, A2+tA1 ] | D5(a1)+A2
+ROW E8 G2.F4 p=23 | [ G2, tA2 ] | E6(a3)
+ROW E8 G2.F4 p=23 | [ G2, A2 ] | D4+A2
+ROW E8 G2.F4 p=23 | [ G2, A1+tA1 ] | D5(a1)+A1
+ROW E8 G2.F4 p=23 | [ G2, tA1 ] | D5(a1)
+ROW E8 G2.F4 p=23 | [ G2, A1 ] | D4+A1
+ROW E8 G2.F4 p=23 | [ G2(a1), 0 ] | A2
+ROW E8 G2.F4 p=23 | [ G2(a1), F4 ] | E8(b5)
+ROW E8 G2.F4 p=23 | [ G2(a1), F4(a1) ] | D5+A2
+ROW E8 G2.F4 p=23 | [ G2(a1), F4(a2) ] | E8(a7)
+ROW E8 G2.F4 p=23 | [ G2(a1), C3 ] | E7(a5)
+ROW E8 G2.F4 p=23 | [ G2(a1), B3 ] | D4+A2
+ROW E8 G2.F4 p=23 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+ROW E8 G2.F4 p=23 | [ G2(a1), C3(a1) ] | A3+A2+A1
+ROW E8 G2.F4 p=23 | [ G2(a1), tA2+A1 ] | D4(a1)+A1
+ROW E8 G2.F4 p=23 | [ G2(a1), B2 ] | A3+A2
+ROW E8 G2.F4 p=23 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+ROW E8 G2.F4 p=23 | [ G2(a1), tA2 ] | D4(a1)
+ROW E8 G2.F4 p=23 | [ G2(a1), A2 ] | 2A2
+ROW E8 G2.F4 p=23 | [ G2(a1), A1+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=23 | [ G2(a1), tA1 ] | A2+2A1
+ROW E8 G2.F4 p=23 | [ G2(a1), A1 ] | A2+A1
+ROW E8 G2.F4 p=23 | [ tA1, 0 ] | 3A1
+ROW E8 G2.F4 p=23 | [ tA1, F4 ] | E7(a2)
+ROW E8 G2.F4 p=23 | [ tA1, F4(a1) ] | E7(a4)
+ROW E8 G2.F4 p=23 | [ tA1, F4(a2) ] | E7(a5)
+ROW E8 G2.F4 p=23 | [ tA1, C3 ] | D6(a2)
+ROW E8 G2.F4 p=23 | [ tA1, B3 ] | D5(a1)+A1
+ROW E8 G2.F4 p=23 | [ tA1, F4(a3) ] | A3+A2+A1
+ROW E8 G2.F4 p=23 | [ tA1, C3(a1) ] | A3+A2
+ROW E8 G2.F4 p=23 | [ tA1, tA2+A1 ] | A3+2A1
+ROW E8 G2.F4 p=23 | [ tA1, B2 ] | D4(a1)+A1
+ROW E8 G2.F4 p=23 | [ tA1, A2+tA1 ] | 2A2+A1
+ROW E8 G2.F4 p=23 | [ tA1, tA2 ] | A3+A1
+ROW E8 G2.F4 p=23 | [ tA1, A2 ] | A2+3A1
+ROW E8 G2.F4 p=23 | [ tA1, A1+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=23 | [ tA1, tA1 ] | A2+A1
+ROW E8 G2.F4 p=23 | [ tA1, A1 ] | 4A1
+ROW E8 G2.F4 p=23 | [ A1, 0 ] | A1
+ROW E8 G2.F4 p=23 | [ A1, F4 ] | E6+A1
+ROW E8 G2.F4 p=23 | [ A1, F4(a1) ] | D5+A1
+ROW E8 G2.F4 p=23 | [ A1, F4(a2) ] | E6(a3)+A1
+ROW E8 G2.F4 p=23 | [ A1, C3 ] | A5+A1
+ROW E8 G2.F4 p=23 | [ A1, B3 ] | D4+A1
+ROW E8 G2.F4 p=23 | [ A1, F4(a3) ] | D4(a1)+A1
+ROW E8 G2.F4 p=23 | [ A1, C3(a1) ] | A3+2A1
+ROW E8 G2.F4 p=23 | [ A1, tA2+A1 ] | 2A2+2A1
+ROW E8 G2.F4 p=23 | [ A1, B2 ] | A3+A1
+ROW E8 G2.F4 p=23 | [ A1, A2+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=23 | [ A1, tA2 ] | 2A2+A1
+ROW E8 G2.F4 p=23 | [ A1, A2 ] | A2+A1
+ROW E8 G2.F4 p=23 | [ A1, A1+tA1 ] | 4A1
+ROW E8 G2.F4 p=23 | [ A1, tA1 ] | 3A1
+ROW E8 G2.F4 p=23 | [ A1, A1 ] | 2A1
+UROW E8 G2.F4 p=23 | [ 0, F4 ] | E6
+UROW E8 G2.F4 p=23 | [ 0, F4(a1) ] | D5
+UROW E8 G2.F4 p=23 | [ 0, F4(a2) ] | E6(a3)
+UROW E8 G2.F4 p=23 | [ 0, C3 ] | A5
+UROW E8 G2.F4 p=23 | [ 0, B3 ] | D4
+UROW E8 G2.F4 p=23 | [ 0, F4(a3) ] | D4(a1)
+UROW E8 G2.F4 p=23 | [ 0, C3(a1) ] | A3+A1
+UROW E8 G2.F4 p=23 | [ 0, tA2+A1 ] | 2A2+A1
+UROW E8 G2.F4 p=23 | [ 0, B2 ] | A3
+UROW E8 G2.F4 p=23 | [ 0, A2+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=23 | [ 0, tA2 ] | 2A2
+UROW E8 G2.F4 p=23 | [ 0, A2 ] | A2
+UROW E8 G2.F4 p=23 | [ 0, A1+tA1 ] | 3A1
+UROW E8 G2.F4 p=23 | [ 0, tA1 ] | 2A1
+UROW E8 G2.F4 p=23 | [ 0, A1 ] | A1
+UROW E8 G2.F4 p=23 | [ G2, 0 ] | D4
+UROW E8 G2.F4 p=23 | [ G2, F4 ] | E8(a5)
+UROW E8 G2.F4 p=23 | [ G2, F4(a1) ] | E8(b6)
+UROW E8 G2.F4 p=23 | [ G2, F4(a2) ] | D5+A2
+UROW E8 G2.F4 p=23 | [ G2, C3 ] | E7(a4)
+UROW E8 G2.F4 p=23 | [ G2, B3 ] | A6
+UROW E8 G2.F4 p=23 | [ G2, F4(a3) ] | E8(a7)
+UROW E8 G2.F4 p=23 | [ G2, C3(a1) ] | E7(a5)
+UROW E8 G2.F4 p=23 | [ G2, tA2+A1 ] | E6(a3)+A1
+UROW E8 G2.F4 p=23 | [ G2, B2 ] | D6(a2)
+UROW E8 G2.F4 p=23 | [ G2, A2+tA1 ] | D5(a1)+A2
+UROW E8 G2.F4 p=23 | [ G2, tA2 ] | E6(a3)
+UROW E8 G2.F4 p=23 | [ G2, A2 ] | D4+A2
+UROW E8 G2.F4 p=23 | [ G2, A1+tA1 ] | D5(a1)+A1
+UROW E8 G2.F4 p=23 | [ G2, tA1 ] | D5(a1)
+UROW E8 G2.F4 p=23 | [ G2, A1 ] | D4+A1
+UROW E8 G2.F4 p=23 | [ G2(a1), 0 ] | A2
+UROW E8 G2.F4 p=23 | [ G2(a1), F4 ] | E8(b5)
+UROW E8 G2.F4 p=23 | [ G2(a1), F4(a1) ] | D5+A2
+UROW E8 G2.F4 p=23 | [ G2(a1), F4(a2) ] | E8(a7)
+UROW E8 G2.F4 p=23 | [ G2(a1), C3 ] | E7(a5)
+UROW E8 G2.F4 p=23 | [ G2(a1), B3 ] | D4+A2
+UROW E8 G2.F4 p=23 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+UROW E8 G2.F4 p=23 | [ G2(a1), C3(a1) ] | A3+A2+A1
+UROW E8 G2.F4 p=23 | [ G2(a1), tA2+A1 ] | D4(a1)+A1
+UROW E8 G2.F4 p=23 | [ G2(a1), B2 ] | A3+A2
+UROW E8 G2.F4 p=23 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+UROW E8 G2.F4 p=23 | [ G2(a1), tA2 ] | D4(a1)
+UROW E8 G2.F4 p=23 | [ G2(a1), A2 ] | 2A2
+UROW E8 G2.F4 p=23 | [ G2(a1), A1+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=23 | [ G2(a1), tA1 ] | A2+2A1
+UROW E8 G2.F4 p=23 | [ G2(a1), A1 ] | A2+A1
+UROW E8 G2.F4 p=23 | [ tA1, 0 ] | 3A1
+UROW E8 G2.F4 p=23 | [ tA1, F4 ] | E7(a2)
+UROW E8 G2.F4 p=23 | [ tA1, F4(a1) ] | E7(a4)
+UROW E8 G2.F4 p=23 | [ tA1, F4(a2) ] | E7(a5)
+UROW E8 G2.F4 p=23 | [ tA1, C3 ] | D6(a2)
+UROW E8 G2.F4 p=23 | [ tA1, B3 ] | D5(a1)+A1
+UROW E8 G2.F4 p=23 | [ tA1, F4(a3) ] | A3+A2+A1
+UROW E8 G2.F4 p=23 | [ tA1, C3(a1) ] | A3+A2
+UROW E8 G2.F4 p=23 | [ tA1, tA2+A1 ] | A3+2A1
+UROW E8 G2.F4 p=23 | [ tA1, B2 ] | D4(a1)+A1
+UROW E8 G2.F4 p=23 | [ tA1, A2+tA1 ] | 2A2+A1
+UROW E8 G2.F4 p=23 | [ tA1, tA2 ] | A3+A1
+UROW E8 G2.F4 p=23 | [ tA1, A2 ] | A2+3A1
+UROW E8 G2.F4 p=23 | [ tA1, A1+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=23 | [ tA1, tA1 ] | A2+A1
+UROW E8 G2.F4 p=23 | [ tA1, A1 ] | 4A1
+UROW E8 G2.F4 p=23 | [ A1, 0 ] | A1
+UROW E8 G2.F4 p=23 | [ A1, F4 ] | E6+A1
+UROW E8 G2.F4 p=23 | [ A1, F4(a1) ] | D5+A1
+UROW E8 G2.F4 p=23 | [ A1, F4(a2) ] | E6(a3)+A1
+UROW E8 G2.F4 p=23 | [ A1, C3 ] | A5+A1
+UROW E8 G2.F4 p=23 | [ A1, B3 ] | D4+A1
+UROW E8 G2.F4 p=23 | [ A1, F4(a3) ] | D4(a1)+A1
+UROW E8 G2.F4 p=23 | [ A1, C3(a1) ] | A3+2A1
+UROW E8 G2.F4 p=23 | [ A1, tA2+A1 ] | 2A2+2A1
+UROW E8 G2.F4 p=23 | [ A1, B2 ] | A3+A1
+UROW E8 G2.F4 p=23 | [ A1, A2+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=23 | [ A1, tA2 ] | 2A2+A1
+UROW E8 G2.F4 p=23 | [ A1, A2 ] | A2+A1
+UROW E8 G2.F4 p=23 | [ A1, A1+tA1 ] | 4A1
+UROW E8 G2.F4 p=23 | [ A1, tA1 ] | 3A1
+UROW E8 G2.F4 p=23 | [ A1, A1 ] | 2A1
+
+G2.F4 < E8: 48 torus embeddings (48 before the checks), 495.860 s
+  first embedding r = [
+[ 0, 0, 0, -1, 2, -1 ],
+[ -1, 1, 0, 1, -1, -1 ],
+[ 2, -1, 0, 1, -2, 1 ],
+[ -1, 0, -1, 0, 1, 0 ],
+[ 1, 0, 1, -1, 1, -1 ],
+[ -2, 1, 0, 0, -1, 2 ],
+[ 1, -1, 1, 0, 0, -1 ],
+[ 1, 0, -1, 0, 0, 1 ]
+]
+G2.F4 < E8 in characteristic 0 (5.860 s): weight spaces of the simple roots have
+dimensions [ 3, 1, 1, 1, 2, 2 ]; 10 of 10 coordinates forced nonzero; normalised
+on a set of index 1; roots of X needing their own unknowns: []; 4 variables; 
+solution scheme of dimension 0, 1 points over the closure, 1 over the field of 
+Infinity elements
+G2.F4 < E8 p=29: 1 integral models (21.330 s)
+   solution 1, prime 1 of 1 over 29, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+G2.F4 < E8 p=29: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 G2.F4 p=29 | [ 0, F4 ] | E6
+ROW E8 G2.F4 p=29 | [ 0, F4(a1) ] | D5
+ROW E8 G2.F4 p=29 | [ 0, F4(a2) ] | E6(a3)
+ROW E8 G2.F4 p=29 | [ 0, C3 ] | A5
+ROW E8 G2.F4 p=29 | [ 0, B3 ] | D4
+ROW E8 G2.F4 p=29 | [ 0, F4(a3) ] | D4(a1)
+ROW E8 G2.F4 p=29 | [ 0, C3(a1) ] | A3+A1
+ROW E8 G2.F4 p=29 | [ 0, tA2+A1 ] | 2A2+A1
+ROW E8 G2.F4 p=29 | [ 0, B2 ] | A3
+ROW E8 G2.F4 p=29 | [ 0, A2+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=29 | [ 0, tA2 ] | 2A2
+ROW E8 G2.F4 p=29 | [ 0, A2 ] | A2
+ROW E8 G2.F4 p=29 | [ 0, A1+tA1 ] | 3A1
+ROW E8 G2.F4 p=29 | [ 0, tA1 ] | 2A1
+ROW E8 G2.F4 p=29 | [ 0, A1 ] | A1
+ROW E8 G2.F4 p=29 | [ G2, 0 ] | D4
+ROW E8 G2.F4 p=29 | [ G2, F4 ] | E8(a5)
+ROW E8 G2.F4 p=29 | [ G2, F4(a1) ] | E8(b6)
+ROW E8 G2.F4 p=29 | [ G2, F4(a2) ] | D5+A2
+ROW E8 G2.F4 p=29 | [ G2, C3 ] | E7(a4)
+ROW E8 G2.F4 p=29 | [ G2, B3 ] | A6
+ROW E8 G2.F4 p=29 | [ G2, F4(a3) ] | E8(a7)
+ROW E8 G2.F4 p=29 | [ G2, C3(a1) ] | E7(a5)
+ROW E8 G2.F4 p=29 | [ G2, tA2+A1 ] | E6(a3)+A1
+ROW E8 G2.F4 p=29 | [ G2, B2 ] | D6(a2)
+ROW E8 G2.F4 p=29 | [ G2, A2+tA1 ] | D5(a1)+A2
+ROW E8 G2.F4 p=29 | [ G2, tA2 ] | E6(a3)
+ROW E8 G2.F4 p=29 | [ G2, A2 ] | D4+A2
+ROW E8 G2.F4 p=29 | [ G2, A1+tA1 ] | D5(a1)+A1
+ROW E8 G2.F4 p=29 | [ G2, tA1 ] | D5(a1)
+ROW E8 G2.F4 p=29 | [ G2, A1 ] | D4+A1
+ROW E8 G2.F4 p=29 | [ G2(a1), 0 ] | A2
+ROW E8 G2.F4 p=29 | [ G2(a1), F4 ] | E8(b5)
+ROW E8 G2.F4 p=29 | [ G2(a1), F4(a1) ] | D5+A2
+ROW E8 G2.F4 p=29 | [ G2(a1), F4(a2) ] | E8(a7)
+ROW E8 G2.F4 p=29 | [ G2(a1), C3 ] | E7(a5)
+ROW E8 G2.F4 p=29 | [ G2(a1), B3 ] | D4+A2
+ROW E8 G2.F4 p=29 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+ROW E8 G2.F4 p=29 | [ G2(a1), C3(a1) ] | A3+A2+A1
+ROW E8 G2.F4 p=29 | [ G2(a1), tA2+A1 ] | D4(a1)+A1
+ROW E8 G2.F4 p=29 | [ G2(a1), B2 ] | A3+A2
+ROW E8 G2.F4 p=29 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+ROW E8 G2.F4 p=29 | [ G2(a1), tA2 ] | D4(a1)
+ROW E8 G2.F4 p=29 | [ G2(a1), A2 ] | 2A2
+ROW E8 G2.F4 p=29 | [ G2(a1), A1+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=29 | [ G2(a1), tA1 ] | A2+2A1
+ROW E8 G2.F4 p=29 | [ G2(a1), A1 ] | A2+A1
+ROW E8 G2.F4 p=29 | [ tA1, 0 ] | 3A1
+ROW E8 G2.F4 p=29 | [ tA1, F4 ] | E7(a2)
+ROW E8 G2.F4 p=29 | [ tA1, F4(a1) ] | E7(a4)
+ROW E8 G2.F4 p=29 | [ tA1, F4(a2) ] | E7(a5)
+ROW E8 G2.F4 p=29 | [ tA1, C3 ] | D6(a2)
+ROW E8 G2.F4 p=29 | [ tA1, B3 ] | D5(a1)+A1
+ROW E8 G2.F4 p=29 | [ tA1, F4(a3) ] | A3+A2+A1
+ROW E8 G2.F4 p=29 | [ tA1, C3(a1) ] | A3+A2
+ROW E8 G2.F4 p=29 | [ tA1, tA2+A1 ] | A3+2A1
+ROW E8 G2.F4 p=29 | [ tA1, B2 ] | D4(a1)+A1
+ROW E8 G2.F4 p=29 | [ tA1, A2+tA1 ] | 2A2+A1
+ROW E8 G2.F4 p=29 | [ tA1, tA2 ] | A3+A1
+ROW E8 G2.F4 p=29 | [ tA1, A2 ] | A2+3A1
+ROW E8 G2.F4 p=29 | [ tA1, A1+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=29 | [ tA1, tA1 ] | A2+A1
+ROW E8 G2.F4 p=29 | [ tA1, A1 ] | 4A1
+ROW E8 G2.F4 p=29 | [ A1, 0 ] | A1
+ROW E8 G2.F4 p=29 | [ A1, F4 ] | E6+A1
+ROW E8 G2.F4 p=29 | [ A1, F4(a1) ] | D5+A1
+ROW E8 G2.F4 p=29 | [ A1, F4(a2) ] | E6(a3)+A1
+ROW E8 G2.F4 p=29 | [ A1, C3 ] | A5+A1
+ROW E8 G2.F4 p=29 | [ A1, B3 ] | D4+A1
+ROW E8 G2.F4 p=29 | [ A1, F4(a3) ] | D4(a1)+A1
+ROW E8 G2.F4 p=29 | [ A1, C3(a1) ] | A3+2A1
+ROW E8 G2.F4 p=29 | [ A1, tA2+A1 ] | 2A2+2A1
+ROW E8 G2.F4 p=29 | [ A1, B2 ] | A3+A1
+ROW E8 G2.F4 p=29 | [ A1, A2+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=29 | [ A1, tA2 ] | 2A2+A1
+ROW E8 G2.F4 p=29 | [ A1, A2 ] | A2+A1
+ROW E8 G2.F4 p=29 | [ A1, A1+tA1 ] | 4A1
+ROW E8 G2.F4 p=29 | [ A1, tA1 ] | 3A1
+ROW E8 G2.F4 p=29 | [ A1, A1 ] | 2A1
+UROW E8 G2.F4 p=29 | [ 0, F4 ] | E6
+UROW E8 G2.F4 p=29 | [ 0, F4(a1) ] | D5
+UROW E8 G2.F4 p=29 | [ 0, F4(a2) ] | E6(a3)
+UROW E8 G2.F4 p=29 | [ 0, C3 ] | A5
+UROW E8 G2.F4 p=29 | [ 0, B3 ] | D4
+UROW E8 G2.F4 p=29 | [ 0, F4(a3) ] | D4(a1)
+UROW E8 G2.F4 p=29 | [ 0, C3(a1) ] | A3+A1
+UROW E8 G2.F4 p=29 | [ 0, tA2+A1 ] | 2A2+A1
+UROW E8 G2.F4 p=29 | [ 0, B2 ] | A3
+UROW E8 G2.F4 p=29 | [ 0, A2+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=29 | [ 0, tA2 ] | 2A2
+UROW E8 G2.F4 p=29 | [ 0, A2 ] | A2
+UROW E8 G2.F4 p=29 | [ 0, A1+tA1 ] | 3A1
+UROW E8 G2.F4 p=29 | [ 0, tA1 ] | 2A1
+UROW E8 G2.F4 p=29 | [ 0, A1 ] | A1
+UROW E8 G2.F4 p=29 | [ G2, 0 ] | D4
+UROW E8 G2.F4 p=29 | [ G2, F4 ] | E8(a5)
+UROW E8 G2.F4 p=29 | [ G2, F4(a1) ] | E8(b6)
+UROW E8 G2.F4 p=29 | [ G2, F4(a2) ] | D5+A2
+UROW E8 G2.F4 p=29 | [ G2, C3 ] | E7(a4)
+UROW E8 G2.F4 p=29 | [ G2, B3 ] | A6
+UROW E8 G2.F4 p=29 | [ G2, F4(a3) ] | E8(a7)
+UROW E8 G2.F4 p=29 | [ G2, C3(a1) ] | E7(a5)
+UROW E8 G2.F4 p=29 | [ G2, tA2+A1 ] | E6(a3)+A1
+UROW E8 G2.F4 p=29 | [ G2, B2 ] | D6(a2)
+UROW E8 G2.F4 p=29 | [ G2, A2+tA1 ] | D5(a1)+A2
+UROW E8 G2.F4 p=29 | [ G2, tA2 ] | E6(a3)
+UROW E8 G2.F4 p=29 | [ G2, A2 ] | D4+A2
+UROW E8 G2.F4 p=29 | [ G2, A1+tA1 ] | D5(a1)+A1
+UROW E8 G2.F4 p=29 | [ G2, tA1 ] | D5(a1)
+UROW E8 G2.F4 p=29 | [ G2, A1 ] | D4+A1
+UROW E8 G2.F4 p=29 | [ G2(a1), 0 ] | A2
+UROW E8 G2.F4 p=29 | [ G2(a1), F4 ] | E8(b5)
+UROW E8 G2.F4 p=29 | [ G2(a1), F4(a1) ] | D5+A2
+UROW E8 G2.F4 p=29 | [ G2(a1), F4(a2) ] | E8(a7)
+UROW E8 G2.F4 p=29 | [ G2(a1), C3 ] | E7(a5)
+UROW E8 G2.F4 p=29 | [ G2(a1), B3 ] | D4+A2
+UROW E8 G2.F4 p=29 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+UROW E8 G2.F4 p=29 | [ G2(a1), C3(a1) ] | A3+A2+A1
+UROW E8 G2.F4 p=29 | [ G2(a1), tA2+A1 ] | D4(a1)+A1
+UROW E8 G2.F4 p=29 | [ G2(a1), B2 ] | A3+A2
+UROW E8 G2.F4 p=29 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+UROW E8 G2.F4 p=29 | [ G2(a1), tA2 ] | D4(a1)
+UROW E8 G2.F4 p=29 | [ G2(a1), A2 ] | 2A2
+UROW E8 G2.F4 p=29 | [ G2(a1), A1+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=29 | [ G2(a1), tA1 ] | A2+2A1
+UROW E8 G2.F4 p=29 | [ G2(a1), A1 ] | A2+A1
+UROW E8 G2.F4 p=29 | [ tA1, 0 ] | 3A1
+UROW E8 G2.F4 p=29 | [ tA1, F4 ] | E7(a2)
+UROW E8 G2.F4 p=29 | [ tA1, F4(a1) ] | E7(a4)
+UROW E8 G2.F4 p=29 | [ tA1, F4(a2) ] | E7(a5)
+UROW E8 G2.F4 p=29 | [ tA1, C3 ] | D6(a2)
+UROW E8 G2.F4 p=29 | [ tA1, B3 ] | D5(a1)+A1
+UROW E8 G2.F4 p=29 | [ tA1, F4(a3) ] | A3+A2+A1
+UROW E8 G2.F4 p=29 | [ tA1, C3(a1) ] | A3+A2
+UROW E8 G2.F4 p=29 | [ tA1, tA2+A1 ] | A3+2A1
+UROW E8 G2.F4 p=29 | [ tA1, B2 ] | D4(a1)+A1
+UROW E8 G2.F4 p=29 | [ tA1, A2+tA1 ] | 2A2+A1
+UROW E8 G2.F4 p=29 | [ tA1, tA2 ] | A3+A1
+UROW E8 G2.F4 p=29 | [ tA1, A2 ] | A2+3A1
+UROW E8 G2.F4 p=29 | [ tA1, A1+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=29 | [ tA1, tA1 ] | A2+A1
+UROW E8 G2.F4 p=29 | [ tA1, A1 ] | 4A1
+UROW E8 G2.F4 p=29 | [ A1, 0 ] | A1
+UROW E8 G2.F4 p=29 | [ A1, F4 ] | E6+A1
+UROW E8 G2.F4 p=29 | [ A1, F4(a1) ] | D5+A1
+UROW E8 G2.F4 p=29 | [ A1, F4(a2) ] | E6(a3)+A1
+UROW E8 G2.F4 p=29 | [ A1, C3 ] | A5+A1
+UROW E8 G2.F4 p=29 | [ A1, B3 ] | D4+A1
+UROW E8 G2.F4 p=29 | [ A1, F4(a3) ] | D4(a1)+A1
+UROW E8 G2.F4 p=29 | [ A1, C3(a1) ] | A3+2A1
+UROW E8 G2.F4 p=29 | [ A1, tA2+A1 ] | 2A2+2A1
+UROW E8 G2.F4 p=29 | [ A1, B2 ] | A3+A1
+UROW E8 G2.F4 p=29 | [ A1, A2+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=29 | [ A1, tA2 ] | 2A2+A1
+UROW E8 G2.F4 p=29 | [ A1, A2 ] | A2+A1
+UROW E8 G2.F4 p=29 | [ A1, A1+tA1 ] | 4A1
+UROW E8 G2.F4 p=29 | [ A1, tA1 ] | 3A1
+UROW E8 G2.F4 p=29 | [ A1, A1 ] | 2A1
+
+G2.F4 < E8: 48 torus embeddings (48 before the checks), 498.750 s
+  first embedding r = [
+[ 0, 0, 0, -1, 2, -1 ],
+[ -1, 1, 0, 1, -1, -1 ],
+[ 2, -1, 0, 1, -2, 1 ],
+[ -1, 0, -1, 0, 1, 0 ],
+[ 1, 0, 1, -1, 1, -1 ],
+[ -2, 1, 0, 0, -1, 2 ],
+[ 1, -1, 1, 0, 0, -1 ],
+[ 1, 0, -1, 0, 0, 1 ]
+]
+G2.F4 < E8 in characteristic 0 (5.930 s): weight spaces of the simple roots have
+dimensions [ 3, 1, 1, 1, 2, 2 ]; 10 of 10 coordinates forced nonzero; normalised
+on a set of index 1; roots of X needing their own unknowns: []; 4 variables; 
+solution scheme of dimension 0, 1 points over the closure, 1 over the field of 
+Infinity elements
+G2.F4 < E8 p=31: 1 integral models (20.740 s)
+   solution 1, prime 1 of 1 over 31, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+G2.F4 < E8 p=31: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 G2.F4 p=31 | [ 0, F4 ] | E6
+ROW E8 G2.F4 p=31 | [ 0, F4(a1) ] | D5
+ROW E8 G2.F4 p=31 | [ 0, F4(a2) ] | E6(a3)
+ROW E8 G2.F4 p=31 | [ 0, C3 ] | A5
+ROW E8 G2.F4 p=31 | [ 0, B3 ] | D4
+ROW E8 G2.F4 p=31 | [ 0, F4(a3) ] | D4(a1)
+ROW E8 G2.F4 p=31 | [ 0, C3(a1) ] | A3+A1
+ROW E8 G2.F4 p=31 | [ 0, tA2+A1 ] | 2A2+A1
+ROW E8 G2.F4 p=31 | [ 0, B2 ] | A3
+ROW E8 G2.F4 p=31 | [ 0, A2+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=31 | [ 0, tA2 ] | 2A2
+ROW E8 G2.F4 p=31 | [ 0, A2 ] | A2
+ROW E8 G2.F4 p=31 | [ 0, A1+tA1 ] | 3A1
+ROW E8 G2.F4 p=31 | [ 0, tA1 ] | 2A1
+ROW E8 G2.F4 p=31 | [ 0, A1 ] | A1
+ROW E8 G2.F4 p=31 | [ G2, 0 ] | D4
+ROW E8 G2.F4 p=31 | [ G2, F4 ] | E8(a5)
+ROW E8 G2.F4 p=31 | [ G2, F4(a1) ] | E8(b6)
+ROW E8 G2.F4 p=31 | [ G2, F4(a2) ] | D5+A2
+ROW E8 G2.F4 p=31 | [ G2, C3 ] | E7(a4)
+ROW E8 G2.F4 p=31 | [ G2, B3 ] | A6
+ROW E8 G2.F4 p=31 | [ G2, F4(a3) ] | E8(a7)
+ROW E8 G2.F4 p=31 | [ G2, C3(a1) ] | E7(a5)
+ROW E8 G2.F4 p=31 | [ G2, tA2+A1 ] | E6(a3)+A1
+ROW E8 G2.F4 p=31 | [ G2, B2 ] | D6(a2)
+ROW E8 G2.F4 p=31 | [ G2, A2+tA1 ] | D5(a1)+A2
+ROW E8 G2.F4 p=31 | [ G2, tA2 ] | E6(a3)
+ROW E8 G2.F4 p=31 | [ G2, A2 ] | D4+A2
+ROW E8 G2.F4 p=31 | [ G2, A1+tA1 ] | D5(a1)+A1
+ROW E8 G2.F4 p=31 | [ G2, tA1 ] | D5(a1)
+ROW E8 G2.F4 p=31 | [ G2, A1 ] | D4+A1
+ROW E8 G2.F4 p=31 | [ G2(a1), 0 ] | A2
+ROW E8 G2.F4 p=31 | [ G2(a1), F4 ] | E8(b5)
+ROW E8 G2.F4 p=31 | [ G2(a1), F4(a1) ] | D5+A2
+ROW E8 G2.F4 p=31 | [ G2(a1), F4(a2) ] | E8(a7)
+ROW E8 G2.F4 p=31 | [ G2(a1), C3 ] | E7(a5)
+ROW E8 G2.F4 p=31 | [ G2(a1), B3 ] | D4+A2
+ROW E8 G2.F4 p=31 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+ROW E8 G2.F4 p=31 | [ G2(a1), C3(a1) ] | A3+A2+A1
+ROW E8 G2.F4 p=31 | [ G2(a1), tA2+A1 ] | D4(a1)+A1
+ROW E8 G2.F4 p=31 | [ G2(a1), B2 ] | A3+A2
+ROW E8 G2.F4 p=31 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+ROW E8 G2.F4 p=31 | [ G2(a1), tA2 ] | D4(a1)
+ROW E8 G2.F4 p=31 | [ G2(a1), A2 ] | 2A2
+ROW E8 G2.F4 p=31 | [ G2(a1), A1+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=31 | [ G2(a1), tA1 ] | A2+2A1
+ROW E8 G2.F4 p=31 | [ G2(a1), A1 ] | A2+A1
+ROW E8 G2.F4 p=31 | [ tA1, 0 ] | 3A1
+ROW E8 G2.F4 p=31 | [ tA1, F4 ] | E7(a2)
+ROW E8 G2.F4 p=31 | [ tA1, F4(a1) ] | E7(a4)
+ROW E8 G2.F4 p=31 | [ tA1, F4(a2) ] | E7(a5)
+ROW E8 G2.F4 p=31 | [ tA1, C3 ] | D6(a2)
+ROW E8 G2.F4 p=31 | [ tA1, B3 ] | D5(a1)+A1
+ROW E8 G2.F4 p=31 | [ tA1, F4(a3) ] | A3+A2+A1
+ROW E8 G2.F4 p=31 | [ tA1, C3(a1) ] | A3+A2
+ROW E8 G2.F4 p=31 | [ tA1, tA2+A1 ] | A3+2A1
+ROW E8 G2.F4 p=31 | [ tA1, B2 ] | D4(a1)+A1
+ROW E8 G2.F4 p=31 | [ tA1, A2+tA1 ] | 2A2+A1
+ROW E8 G2.F4 p=31 | [ tA1, tA2 ] | A3+A1
+ROW E8 G2.F4 p=31 | [ tA1, A2 ] | A2+3A1
+ROW E8 G2.F4 p=31 | [ tA1, A1+tA1 ] | A2+2A1
+ROW E8 G2.F4 p=31 | [ tA1, tA1 ] | A2+A1
+ROW E8 G2.F4 p=31 | [ tA1, A1 ] | 4A1
+ROW E8 G2.F4 p=31 | [ A1, 0 ] | A1
+ROW E8 G2.F4 p=31 | [ A1, F4 ] | E6+A1
+ROW E8 G2.F4 p=31 | [ A1, F4(a1) ] | D5+A1
+ROW E8 G2.F4 p=31 | [ A1, F4(a2) ] | E6(a3)+A1
+ROW E8 G2.F4 p=31 | [ A1, C3 ] | A5+A1
+ROW E8 G2.F4 p=31 | [ A1, B3 ] | D4+A1
+ROW E8 G2.F4 p=31 | [ A1, F4(a3) ] | D4(a1)+A1
+ROW E8 G2.F4 p=31 | [ A1, C3(a1) ] | A3+2A1
+ROW E8 G2.F4 p=31 | [ A1, tA2+A1 ] | 2A2+2A1
+ROW E8 G2.F4 p=31 | [ A1, B2 ] | A3+A1
+ROW E8 G2.F4 p=31 | [ A1, A2+tA1 ] | A2+3A1
+ROW E8 G2.F4 p=31 | [ A1, tA2 ] | 2A2+A1
+ROW E8 G2.F4 p=31 | [ A1, A2 ] | A2+A1
+ROW E8 G2.F4 p=31 | [ A1, A1+tA1 ] | 4A1
+ROW E8 G2.F4 p=31 | [ A1, tA1 ] | 3A1
+ROW E8 G2.F4 p=31 | [ A1, A1 ] | 2A1
+UROW E8 G2.F4 p=31 | [ 0, F4 ] | E6
+UROW E8 G2.F4 p=31 | [ 0, F4(a1) ] | D5
+UROW E8 G2.F4 p=31 | [ 0, F4(a2) ] | E6(a3)
+UROW E8 G2.F4 p=31 | [ 0, C3 ] | A5
+UROW E8 G2.F4 p=31 | [ 0, B3 ] | D4
+UROW E8 G2.F4 p=31 | [ 0, F4(a3) ] | D4(a1)
+UROW E8 G2.F4 p=31 | [ 0, C3(a1) ] | A3+A1
+UROW E8 G2.F4 p=31 | [ 0, tA2+A1 ] | 2A2+A1
+UROW E8 G2.F4 p=31 | [ 0, B2 ] | A3
+UROW E8 G2.F4 p=31 | [ 0, A2+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=31 | [ 0, tA2 ] | 2A2
+UROW E8 G2.F4 p=31 | [ 0, A2 ] | A2
+UROW E8 G2.F4 p=31 | [ 0, A1+tA1 ] | 3A1
+UROW E8 G2.F4 p=31 | [ 0, tA1 ] | 2A1
+UROW E8 G2.F4 p=31 | [ 0, A1 ] | A1
+UROW E8 G2.F4 p=31 | [ G2, 0 ] | D4
+UROW E8 G2.F4 p=31 | [ G2, F4 ] | E8(a5)
+UROW E8 G2.F4 p=31 | [ G2, F4(a1) ] | E8(b6)
+UROW E8 G2.F4 p=31 | [ G2, F4(a2) ] | D5+A2
+UROW E8 G2.F4 p=31 | [ G2, C3 ] | E7(a4)
+UROW E8 G2.F4 p=31 | [ G2, B3 ] | A6
+UROW E8 G2.F4 p=31 | [ G2, F4(a3) ] | E8(a7)
+UROW E8 G2.F4 p=31 | [ G2, C3(a1) ] | E7(a5)
+UROW E8 G2.F4 p=31 | [ G2, tA2+A1 ] | E6(a3)+A1
+UROW E8 G2.F4 p=31 | [ G2, B2 ] | D6(a2)
+UROW E8 G2.F4 p=31 | [ G2, A2+tA1 ] | D5(a1)+A2
+UROW E8 G2.F4 p=31 | [ G2, tA2 ] | E6(a3)
+UROW E8 G2.F4 p=31 | [ G2, A2 ] | D4+A2
+UROW E8 G2.F4 p=31 | [ G2, A1+tA1 ] | D5(a1)+A1
+UROW E8 G2.F4 p=31 | [ G2, tA1 ] | D5(a1)
+UROW E8 G2.F4 p=31 | [ G2, A1 ] | D4+A1
+UROW E8 G2.F4 p=31 | [ G2(a1), 0 ] | A2
+UROW E8 G2.F4 p=31 | [ G2(a1), F4 ] | E8(b5)
+UROW E8 G2.F4 p=31 | [ G2(a1), F4(a1) ] | D5+A2
+UROW E8 G2.F4 p=31 | [ G2(a1), F4(a2) ] | E8(a7)
+UROW E8 G2.F4 p=31 | [ G2(a1), C3 ] | E7(a5)
+UROW E8 G2.F4 p=31 | [ G2(a1), B3 ] | D4+A2
+UROW E8 G2.F4 p=31 | [ G2(a1), F4(a3) ] | D4(a1)+A2
+UROW E8 G2.F4 p=31 | [ G2(a1), C3(a1) ] | A3+A2+A1
+UROW E8 G2.F4 p=31 | [ G2(a1), tA2+A1 ] | D4(a1)+A1
+UROW E8 G2.F4 p=31 | [ G2(a1), B2 ] | A3+A2
+UROW E8 G2.F4 p=31 | [ G2(a1), A2+tA1 ] | 2A2+2A1
+UROW E8 G2.F4 p=31 | [ G2(a1), tA2 ] | D4(a1)
+UROW E8 G2.F4 p=31 | [ G2(a1), A2 ] | 2A2
+UROW E8 G2.F4 p=31 | [ G2(a1), A1+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=31 | [ G2(a1), tA1 ] | A2+2A1
+UROW E8 G2.F4 p=31 | [ G2(a1), A1 ] | A2+A1
+UROW E8 G2.F4 p=31 | [ tA1, 0 ] | 3A1
+UROW E8 G2.F4 p=31 | [ tA1, F4 ] | E7(a2)
+UROW E8 G2.F4 p=31 | [ tA1, F4(a1) ] | E7(a4)
+UROW E8 G2.F4 p=31 | [ tA1, F4(a2) ] | E7(a5)
+UROW E8 G2.F4 p=31 | [ tA1, C3 ] | D6(a2)
+UROW E8 G2.F4 p=31 | [ tA1, B3 ] | D5(a1)+A1
+UROW E8 G2.F4 p=31 | [ tA1, F4(a3) ] | A3+A2+A1
+UROW E8 G2.F4 p=31 | [ tA1, C3(a1) ] | A3+A2
+UROW E8 G2.F4 p=31 | [ tA1, tA2+A1 ] | A3+2A1
+UROW E8 G2.F4 p=31 | [ tA1, B2 ] | D4(a1)+A1
+UROW E8 G2.F4 p=31 | [ tA1, A2+tA1 ] | 2A2+A1
+UROW E8 G2.F4 p=31 | [ tA1, tA2 ] | A3+A1
+UROW E8 G2.F4 p=31 | [ tA1, A2 ] | A2+3A1
+UROW E8 G2.F4 p=31 | [ tA1, A1+tA1 ] | A2+2A1
+UROW E8 G2.F4 p=31 | [ tA1, tA1 ] | A2+A1
+UROW E8 G2.F4 p=31 | [ tA1, A1 ] | 4A1
+UROW E8 G2.F4 p=31 | [ A1, 0 ] | A1
+UROW E8 G2.F4 p=31 | [ A1, F4 ] | E6+A1
+UROW E8 G2.F4 p=31 | [ A1, F4(a1) ] | D5+A1
+UROW E8 G2.F4 p=31 | [ A1, F4(a2) ] | E6(a3)+A1
+UROW E8 G2.F4 p=31 | [ A1, C3 ] | A5+A1
+UROW E8 G2.F4 p=31 | [ A1, B3 ] | D4+A1
+UROW E8 G2.F4 p=31 | [ A1, F4(a3) ] | D4(a1)+A1
+UROW E8 G2.F4 p=31 | [ A1, C3(a1) ] | A3+2A1
+UROW E8 G2.F4 p=31 | [ A1, tA2+A1 ] | 2A2+2A1
+UROW E8 G2.F4 p=31 | [ A1, B2 ] | A3+A1
+UROW E8 G2.F4 p=31 | [ A1, A2+tA1 ] | A2+3A1
+UROW E8 G2.F4 p=31 | [ A1, tA2 ] | 2A2+A1
+UROW E8 G2.F4 p=31 | [ A1, A2 ] | A2+A1
+UROW E8 G2.F4 p=31 | [ A1, A1+tA1 ] | 4A1
+UROW E8 G2.F4 p=31 | [ A1, tA1 ] | 3A1
+UROW E8 G2.F4 p=31 | [ A1, A1 ] | 2A1
+
+A1.A2 < E8: the centraliser of A2 (in A7 by its adjoint module) in Lie(E8) has 
+dimension 3
+A1.A2 < E8: Chevalley basis over Q found, T_X in T with cocharacters [
+[ 10, 16, 20, 30, 24, 18, 12, 6 ],
+[ 2, 0, 1, 2, 0, 1, 0, 0 ],
+[ -1, 0, 1, 2, 3, 1, 0, 0 ]
+]; Lie(E8) restricts as (6,11)+(2,22)+(4,30)+(4,03)+(2,00)+(0,11); dim C(T_X) = 
+10 (0.160 s)
+A1.A2 < E8 p=5: 1 integral models (8.790 s)
+   solution 1, prime 1 of 1 over 5, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1.A2 < E8 p=5: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1.A2 p=5 | [ 0, [3] ] | A4+A2
+ROW E8 A1.A2 p=5 | [ 0, [2,1] ] | A2+2A1
+ROW E8 A1.A2 p=5 | [ [2], 0 ] | D4(a1)+A2
+ROW E8 A1.A2 p=5 | [ [2], [3] ] | A4+A2+A1
+ROW E8 A1.A2 p=5 | [ [2], [2,1] ] | A4+2A1
+UROW E8 A1.A2 p=5 | [ 0, [3] ] | A4+A2
+UROW E8 A1.A2 p=5 | [ 0, [2,1] ] | A2+2A1
+UROW E8 A1.A2 p=5 | [ [2], 0 ] | D4(a1)+A2
+UROW E8 A1.A2 p=5 | [ [2], [3] ] | A4+A2+A1
+UROW E8 A1.A2 p=5 | [ [2], [2,1] ] | A4+2A1
+A1.A2 < E8: the centraliser of A2 (in A7 by its adjoint module) in Lie(E8) has 
+dimension 3
+A1.A2 < E8: Chevalley basis over Q found, T_X in T with cocharacters [
+[ 10, 16, 20, 30, 24, 18, 12, 6 ],
+[ 2, 0, 1, 2, 0, 1, 0, 0 ],
+[ -1, 0, 1, 2, 3, 1, 0, 0 ]
+]; Lie(E8) restricts as (6,11)+(2,22)+(4,30)+(4,03)+(2,00)+(0,11); dim C(T_X) = 
+10 (0.170 s)
+A1.A2 < E8 p=7: 1 integral models (9.190 s)
+   solution 1, prime 1 of 1 over 7, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1.A2 < E8 p=7: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1.A2 p=7 | [ 0, [3] ] | A4+A2
+ROW E8 A1.A2 p=7 | [ 0, [2,1] ] | A2+2A1
+ROW E8 A1.A2 p=7 | [ [2], 0 ] | D4(a1)+A2
+ROW E8 A1.A2 p=7 | [ [2], [3] ] | E8(a7)
+ROW E8 A1.A2 p=7 | [ [2], [2,1] ] | A4+2A1
+UROW E8 A1.A2 p=7 | [ 0, [3] ] | A4+A2
+UROW E8 A1.A2 p=7 | [ 0, [2,1] ] | A2+2A1
+UROW E8 A1.A2 p=7 | [ [2], 0 ] | D4(a1)+A2
+UROW E8 A1.A2 p=7 | [ [2], [3] ] | E8(a7)
+UROW E8 A1.A2 p=7 | [ [2], [2,1] ] | A4+2A1
+A1.A2 < E8: the centraliser of A2 (in A7 by its adjoint module) in Lie(E8) has 
+dimension 3
+A1.A2 < E8: Chevalley basis over Q found, T_X in T with cocharacters [
+[ 10, 16, 20, 30, 24, 18, 12, 6 ],
+[ 2, 0, 1, 2, 0, 1, 0, 0 ],
+[ -1, 0, 1, 2, 3, 1, 0, 0 ]
+]; Lie(E8) restricts as (6,11)+(2,22)+(4,30)+(4,03)+(2,00)+(0,11); dim C(T_X) = 
+10 (0.170 s)
+A1.A2 < E8 p=11: 1 integral models (21.820 s)
+   solution 1, prime 1 of 1 over 11, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1.A2 < E8 p=11: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1.A2 p=11 | [ 0, [3] ] | A4+A2
+ROW E8 A1.A2 p=11 | [ 0, [2,1] ] | A2+2A1
+ROW E8 A1.A2 p=11 | [ [2], 0 ] | D4(a1)+A2
+ROW E8 A1.A2 p=11 | [ [2], [3] ] | E8(a7)
+ROW E8 A1.A2 p=11 | [ [2], [2,1] ] | A4+2A1
+UROW E8 A1.A2 p=11 | [ 0, [3] ] | A4+A2
+UROW E8 A1.A2 p=11 | [ 0, [2,1] ] | A2+2A1
+UROW E8 A1.A2 p=11 | [ [2], 0 ] | D4(a1)+A2
+UROW E8 A1.A2 p=11 | [ [2], [3] ] | E8(a7)
+UROW E8 A1.A2 p=11 | [ [2], [2,1] ] | A4+2A1
+
+A1.A2 < E8: the centraliser of A2 (in A7 by its adjoint module) in Lie(E8) has 
+dimension 3
+A1.A2 < E8: Chevalley basis over Q found, T_X in T with cocharacters [
+[ 10, 16, 20, 30, 24, 18, 12, 6 ],
+[ 2, 0, 1, 2, 0, 1, 0, 0 ],
+[ -1, 0, 1, 2, 3, 1, 0, 0 ]
+]; Lie(E8) restricts as (6,11)+(2,22)+(4,30)+(4,03)+(2,00)+(0,11); dim C(T_X) = 
+10 (0.150 s)
+A1.A2 < E8 p=13: 1 integral models (21.350 s)
+   solution 1, prime 1 of 1 over 13, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1.A2 < E8 p=13: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1.A2 p=13 | [ 0, [3] ] | A4+A2
+ROW E8 A1.A2 p=13 | [ 0, [2,1] ] | A2+2A1
+ROW E8 A1.A2 p=13 | [ [2], 0 ] | D4(a1)+A2
+ROW E8 A1.A2 p=13 | [ [2], [3] ] | E8(a7)
+ROW E8 A1.A2 p=13 | [ [2], [2,1] ] | A4+2A1
+UROW E8 A1.A2 p=13 | [ 0, [3] ] | A4+A2
+UROW E8 A1.A2 p=13 | [ 0, [2,1] ] | A2+2A1
+UROW E8 A1.A2 p=13 | [ [2], 0 ] | D4(a1)+A2
+UROW E8 A1.A2 p=13 | [ [2], [3] ] | E8(a7)
+UROW E8 A1.A2 p=13 | [ [2], [2,1] ] | A4+2A1
+
+A1.A2 < E8: the centraliser of A2 (in A7 by its adjoint module) in Lie(E8) has 
+dimension 3
+A1.A2 < E8: Chevalley basis over Q found, T_X in T with cocharacters [
+[ 10, 16, 20, 30, 24, 18, 12, 6 ],
+[ 2, 0, 1, 2, 0, 1, 0, 0 ],
+[ -1, 0, 1, 2, 3, 1, 0, 0 ]
+]; Lie(E8) restricts as (6,11)+(2,22)+(4,30)+(4,03)+(2,00)+(0,11); dim C(T_X) = 
+10 (0.140 s)
+A1.A2 < E8 p=17: 1 integral models (17.110 s)
+   solution 1, prime 1 of 1 over 17, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1.A2 < E8 p=17: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1.A2 p=17 | [ 0, [3] ] | A4+A2
+ROW E8 A1.A2 p=17 | [ 0, [2,1] ] | A2+2A1
+ROW E8 A1.A2 p=17 | [ [2], 0 ] | D4(a1)+A2
+ROW E8 A1.A2 p=17 | [ [2], [3] ] | E8(a7)
+ROW E8 A1.A2 p=17 | [ [2], [2,1] ] | A4+2A1
+UROW E8 A1.A2 p=17 | [ 0, [3] ] | A4+A2
+UROW E8 A1.A2 p=17 | [ 0, [2,1] ] | A2+2A1
+UROW E8 A1.A2 p=17 | [ [2], 0 ] | D4(a1)+A2
+UROW E8 A1.A2 p=17 | [ [2], [3] ] | E8(a7)
+UROW E8 A1.A2 p=17 | [ [2], [2,1] ] | A4+2A1
+A1.A2 < E8: the centraliser of A2 (in A7 by its adjoint module) in Lie(E8) has 
+dimension 3
+A1.A2 < E8: Chevalley basis over Q found, T_X in T with cocharacters [
+[ 10, 16, 20, 30, 24, 18, 12, 6 ],
+[ 2, 0, 1, 2, 0, 1, 0, 0 ],
+[ -1, 0, 1, 2, 3, 1, 0, 0 ]
+]; Lie(E8) restricts as (6,11)+(2,22)+(4,30)+(4,03)+(2,00)+(0,11); dim C(T_X) = 
+10 (0.180 s)
+A1.A2 < E8 p=19: 1 integral models (16.900 s)
+   solution 1, prime 1 of 1 over 19, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1.A2 < E8 p=19: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1.A2 p=19 | [ 0, [3] ] | A4+A2
+ROW E8 A1.A2 p=19 | [ 0, [2,1] ] | A2+2A1
+ROW E8 A1.A2 p=19 | [ [2], 0 ] | D4(a1)+A2
+ROW E8 A1.A2 p=19 | [ [2], [3] ] | E8(a7)
+ROW E8 A1.A2 p=19 | [ [2], [2,1] ] | A4+2A1
+UROW E8 A1.A2 p=19 | [ 0, [3] ] | A4+A2
+UROW E8 A1.A2 p=19 | [ 0, [2,1] ] | A2+2A1
+UROW E8 A1.A2 p=19 | [ [2], 0 ] | D4(a1)+A2
+UROW E8 A1.A2 p=19 | [ [2], [3] ] | E8(a7)
+UROW E8 A1.A2 p=19 | [ [2], [2,1] ] | A4+2A1
+A1.A2 < E8: the centraliser of A2 (in A7 by its adjoint module) in Lie(E8) has 
+dimension 3
+A1.A2 < E8: Chevalley basis over Q found, T_X in T with cocharacters [
+[ 10, 16, 20, 30, 24, 18, 12, 6 ],
+[ 2, 0, 1, 2, 0, 1, 0, 0 ],
+[ -1, 0, 1, 2, 3, 1, 0, 0 ]
+]; Lie(E8) restricts as (6,11)+(2,22)+(4,30)+(4,03)+(2,00)+(0,11); dim C(T_X) = 
+10 (0.150 s)
+A1.A2 < E8 p=23: 1 integral models (16.900 s)
+   solution 1, prime 1 of 1 over 23, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1.A2 < E8 p=23: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1.A2 p=23 | [ 0, [3] ] | A4+A2
+ROW E8 A1.A2 p=23 | [ 0, [2,1] ] | A2+2A1
+ROW E8 A1.A2 p=23 | [ [2], 0 ] | D4(a1)+A2
+ROW E8 A1.A2 p=23 | [ [2], [3] ] | E8(a7)
+ROW E8 A1.A2 p=23 | [ [2], [2,1] ] | A4+2A1
+UROW E8 A1.A2 p=23 | [ 0, [3] ] | A4+A2
+UROW E8 A1.A2 p=23 | [ 0, [2,1] ] | A2+2A1
+UROW E8 A1.A2 p=23 | [ [2], 0 ] | D4(a1)+A2
+UROW E8 A1.A2 p=23 | [ [2], [3] ] | E8(a7)
+UROW E8 A1.A2 p=23 | [ [2], [2,1] ] | A4+2A1
+A1.A2 < E8: the centraliser of A2 (in A7 by its adjoint module) in Lie(E8) has 
+dimension 3
+A1.A2 < E8: Chevalley basis over Q found, T_X in T with cocharacters [
+[ 10, 16, 20, 30, 24, 18, 12, 6 ],
+[ 2, 0, 1, 2, 0, 1, 0, 0 ],
+[ -1, 0, 1, 2, 3, 1, 0, 0 ]
+]; Lie(E8) restricts as (6,11)+(2,22)+(4,30)+(4,03)+(2,00)+(0,11); dim C(T_X) = 
+10 (0.160 s)
+A1.A2 < E8 p=29: 1 integral models (17.040 s)
+   solution 1, prime 1 of 1 over 29, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1.A2 < E8 p=29: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1.A2 p=29 | [ 0, [3] ] | A4+A2
+ROW E8 A1.A2 p=29 | [ 0, [2,1] ] | A2+2A1
+ROW E8 A1.A2 p=29 | [ [2], 0 ] | D4(a1)+A2
+ROW E8 A1.A2 p=29 | [ [2], [3] ] | E8(a7)
+ROW E8 A1.A2 p=29 | [ [2], [2,1] ] | A4+2A1
+UROW E8 A1.A2 p=29 | [ 0, [3] ] | A4+A2
+UROW E8 A1.A2 p=29 | [ 0, [2,1] ] | A2+2A1
+UROW E8 A1.A2 p=29 | [ [2], 0 ] | D4(a1)+A2
+UROW E8 A1.A2 p=29 | [ [2], [3] ] | E8(a7)
+UROW E8 A1.A2 p=29 | [ [2], [2,1] ] | A4+2A1
+A1.A2 < E8: the centraliser of A2 (in A7 by its adjoint module) in Lie(E8) has 
+dimension 3
+A1.A2 < E8: Chevalley basis over Q found, T_X in T with cocharacters [
+[ 10, 16, 20, 30, 24, 18, 12, 6 ],
+[ 2, 0, 1, 2, 0, 1, 0, 0 ],
+[ -1, 0, 1, 2, 3, 1, 0, 0 ]
+]; Lie(E8) restricts as (6,11)+(2,22)+(4,30)+(4,03)+(2,00)+(0,11); dim C(T_X) = 
+10 (0.140 s)
+A1.A2 < E8 p=31: 1 integral models (17.090 s)
+   solution 1, prime 1 of 1 over 31, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1.A2 < E8 p=31: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1.A2 p=31 | [ 0, [3] ] | A4+A2
+ROW E8 A1.A2 p=31 | [ 0, [2,1] ] | A2+2A1
+ROW E8 A1.A2 p=31 | [ [2], 0 ] | D4(a1)+A2
+ROW E8 A1.A2 p=31 | [ [2], [3] ] | E8(a7)
+ROW E8 A1.A2 p=31 | [ [2], [2,1] ] | A4+2A1
+UROW E8 A1.A2 p=31 | [ 0, [3] ] | A4+A2
+UROW E8 A1.A2 p=31 | [ 0, [2,1] ] | A2+2A1
+UROW E8 A1.A2 p=31 | [ [2], 0 ] | D4(a1)+A2
+UROW E8 A1.A2 p=31 | [ [2], [3] ] | E8(a7)
+UROW E8 A1.A2 p=31 | [ [2], [2,1] ] | A4+2A1
+B2 < E8: 36 torus embeddings (36 before the checks), 77.650 s
+  first embedding r = [
+[ 0, 0 ],
+[ 3, -4 ],
+[ 3, -4 ],
+[ -4, 6 ],
+[ 3, -4 ],
+[ -3, 4 ],
+[ -1, 2 ],
+[ 3, -4 ]
+]
+B2 < E8 in characteristic 0 (0.110 s): dim C(T_X) = 12; weight spaces of the 
+simple roots have dimensions [ 9, 10 ]; e_1 put in normal form with 5 root 
+vectors, stabiliser in C(T_X) of dimension 3; e_2, f_2 lie in spaces of 
+dimensions 4, 4; Serre relations: solution scheme of dimension 3; all Chevalley 
+relations of X hold
+B2 < E8 p=5: 1 integral models (9.410 s)
+   solution 1, prime 1 of 1 over 5, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+B2 < E8 p=5: all models give the same nilpotent fusion true, the same unipotent 
+fusion true
+ROW E8 B2 p=5 | [ [2^2,1] ] | A3+2A1
+ROW E8 B2 p=5 | [ [3,1^2] ] | A4+A2
+ROW E8 B2 p=5 | [ [5] ] | A4+A3
+UROW E8 B2 p=5 | [ [2^2,1] ] | A3+2A1
+UROW E8 B2 p=5 | [ [3,1^2] ] | A4+A2
+UROW E8 B2 p=5 | [ [5] ] | A4+A3
+B2 < E8: 36 torus embeddings (36 before the checks), 77.710 s
+  first embedding r = [
+[ 0, 0 ],
+[ 3, -4 ],
+[ 3, -4 ],
+[ -4, 6 ],
+[ 3, -4 ],
+[ -3, 4 ],
+[ -1, 2 ],
+[ 3, -4 ]
+]
+B2 < E8 in characteristic 0 (0.120 s): dim C(T_X) = 12; weight spaces of the 
+simple roots have dimensions [ 9, 10 ]; e_1 put in normal form with 5 root 
+vectors, stabiliser in C(T_X) of dimension 3; e_2, f_2 lie in spaces of 
+dimensions 4, 4; Serre relations: solution scheme of dimension 3; all Chevalley 
+relations of X hold
+B2 < E8 p=7: 1 integral models (9.160 s)
+   solution 1, prime 1 of 1 over 7, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+B2 < E8 p=7: all models give the same nilpotent fusion true, the same unipotent 
+fusion true
+ROW E8 B2 p=7 | [ [2^2,1] ] | A3+2A1
+ROW E8 B2 p=7 | [ [3,1^2] ] | A4+A2
+ROW E8 B2 p=7 | [ [5] ] | A6+A1
+UROW E8 B2 p=7 | [ [2^2,1] ] | A3+2A1
+UROW E8 B2 p=7 | [ [3,1^2] ] | A4+A2
+UROW E8 B2 p=7 | [ [5] ] | A6+A1
+B2 < E8: 36 torus embeddings (36 before the checks), 77.410 s
+  first embedding r = [
+[ 0, 0 ],
+[ 3, -4 ],
+[ 3, -4 ],
+[ -4, 6 ],
+[ 3, -4 ],
+[ -3, 4 ],
+[ -1, 2 ],
+[ 3, -4 ]
+]
+B2 < E8 in characteristic 0 (0.120 s): dim C(T_X) = 12; weight spaces of the 
+simple roots have dimensions [ 9, 10 ]; e_1 put in normal form with 5 root 
+vectors, stabiliser in C(T_X) of dimension 3; e_2, f_2 lie in spaces of 
+dimensions 4, 4; Serre relations: solution scheme of dimension 3; all Chevalley 
+relations of X hold
+B2 < E8 p=11: 1 integral models (21.650 s)
+   solution 1, prime 1 of 1 over 11, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+B2 < E8 p=11: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW E8 B2 p=11 | [ [2^2,1] ] | A3+2A1
+ROW E8 B2 p=11 | [ [3,1^2] ] | A4+A2
+ROW E8 B2 p=11 | [ [5] ] | E8(a6)
+UROW E8 B2 p=11 | [ [2^2,1] ] | A3+2A1
+UROW E8 B2 p=11 | [ [3,1^2] ] | A4+A2
+UROW E8 B2 p=11 | [ [5] ] | E8(a6)
+B2 < E8: 36 torus embeddings (36 before the checks), 78.420 s
+  first embedding r = [
+[ 0, 0 ],
+[ 3, -4 ],
+[ 3, -4 ],
+[ -4, 6 ],
+[ 3, -4 ],
+[ -3, 4 ],
+[ -1, 2 ],
+[ 3, -4 ]
+]
+B2 < E8 in characteristic 0 (0.110 s): dim C(T_X) = 12; weight spaces of the 
+simple roots have dimensions [ 9, 10 ]; e_1 put in normal form with 5 root 
+vectors, stabiliser in C(T_X) of dimension 3; e_2, f_2 lie in spaces of 
+dimensions 4, 4; Serre relations: solution scheme of dimension 3; all Chevalley 
+relations of X hold
+B2 < E8 p=13: 1 integral models (21.400 s)
+   solution 1, prime 1 of 1 over 13, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+B2 < E8 p=13: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW E8 B2 p=13 | [ [2^2,1] ] | A3+2A1
+ROW E8 B2 p=13 | [ [3,1^2] ] | A4+A2
+ROW E8 B2 p=13 | [ [5] ] | E8(a6)
+UROW E8 B2 p=13 | [ [2^2,1] ] | A3+2A1
+UROW E8 B2 p=13 | [ [3,1^2] ] | A4+A2
+UROW E8 B2 p=13 | [ [5] ] | E8(a6)
+B2 < E8: 36 torus embeddings (36 before the checks), 78.290 s
+  first embedding r = [
+[ 0, 0 ],
+[ 3, -4 ],
+[ 3, -4 ],
+[ -4, 6 ],
+[ 3, -4 ],
+[ -3, 4 ],
+[ -1, 2 ],
+[ 3, -4 ]
+]
+B2 < E8 in characteristic 0 (0.110 s): dim C(T_X) = 12; weight spaces of the 
+simple roots have dimensions [ 9, 10 ]; e_1 put in normal form with 5 root 
+vectors, stabiliser in C(T_X) of dimension 3; e_2, f_2 lie in spaces of 
+dimensions 4, 4; Serre relations: solution scheme of dimension 3; all Chevalley 
+relations of X hold
+B2 < E8 p=17: 1 integral models (17.210 s)
+   solution 1, prime 1 of 1 over 17, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+B2 < E8 p=17: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW E8 B2 p=17 | [ [2^2,1] ] | A3+2A1
+ROW E8 B2 p=17 | [ [3,1^2] ] | A4+A2
+ROW E8 B2 p=17 | [ [5] ] | E8(a6)
+UROW E8 B2 p=17 | [ [2^2,1] ] | A3+2A1
+UROW E8 B2 p=17 | [ [3,1^2] ] | A4+A2
+UROW E8 B2 p=17 | [ [5] ] | E8(a6)
+B2 < E8: 36 torus embeddings (36 before the checks), 77.570 s
+  first embedding r = [
+[ 0, 0 ],
+[ 3, -4 ],
+[ 3, -4 ],
+[ -4, 6 ],
+[ 3, -4 ],
+[ -3, 4 ],
+[ -1, 2 ],
+[ 3, -4 ]
+]
+B2 < E8 in characteristic 0 (0.120 s): dim C(T_X) = 12; weight spaces of the 
+simple roots have dimensions [ 9, 10 ]; e_1 put in normal form with 5 root 
+vectors, stabiliser in C(T_X) of dimension 3; e_2, f_2 lie in spaces of 
+dimensions 4, 4; Serre relations: solution scheme of dimension 3; all Chevalley 
+relations of X hold
+B2 < E8 p=19: 1 integral models (17.060 s)
+   solution 1, prime 1 of 1 over 19, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+B2 < E8 p=19: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW E8 B2 p=19 | [ [2^2,1] ] | A3+2A1
+ROW E8 B2 p=19 | [ [3,1^2] ] | A4+A2
+ROW E8 B2 p=19 | [ [5] ] | E8(a6)
+UROW E8 B2 p=19 | [ [2^2,1] ] | A3+2A1
+UROW E8 B2 p=19 | [ [3,1^2] ] | A4+A2
+UROW E8 B2 p=19 | [ [5] ] | E8(a6)
+B2 < E8: 36 torus embeddings (36 before the checks), 77.680 s
+  first embedding r = [
+[ 0, 0 ],
+[ 3, -4 ],
+[ 3, -4 ],
+[ -4, 6 ],
+[ 3, -4 ],
+[ -3, 4 ],
+[ -1, 2 ],
+[ 3, -4 ]
+]
+B2 < E8 in characteristic 0 (0.110 s): dim C(T_X) = 12; weight spaces of the 
+simple roots have dimensions [ 9, 10 ]; e_1 put in normal form with 5 root 
+vectors, stabiliser in C(T_X) of dimension 3; e_2, f_2 lie in spaces of 
+dimensions 4, 4; Serre relations: solution scheme of dimension 3; all Chevalley 
+relations of X hold
+B2 < E8 p=23: 1 integral models (16.810 s)
+   solution 1, prime 1 of 1 over 23, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+B2 < E8 p=23: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW E8 B2 p=23 | [ [2^2,1] ] | A3+2A1
+ROW E8 B2 p=23 | [ [3,1^2] ] | A4+A2
+ROW E8 B2 p=23 | [ [5] ] | E8(a6)
+UROW E8 B2 p=23 | [ [2^2,1] ] | A3+2A1
+UROW E8 B2 p=23 | [ [3,1^2] ] | A4+A2
+UROW E8 B2 p=23 | [ [5] ] | E8(a6)
+B2 < E8: 36 torus embeddings (36 before the checks), 77.840 s
+  first embedding r = [
+[ 0, 0 ],
+[ 3, -4 ],
+[ 3, -4 ],
+[ -4, 6 ],
+[ 3, -4 ],
+[ -3, 4 ],
+[ -1, 2 ],
+[ 3, -4 ]
+]
+B2 < E8 in characteristic 0 (0.120 s): dim C(T_X) = 12; weight spaces of the 
+simple roots have dimensions [ 9, 10 ]; e_1 put in normal form with 5 root 
+vectors, stabiliser in C(T_X) of dimension 3; e_2, f_2 lie in spaces of 
+dimensions 4, 4; Serre relations: solution scheme of dimension 3; all Chevalley 
+relations of X hold
+B2 < E8 p=29: 1 integral models (17.240 s)
+   solution 1, prime 1 of 1 over 29, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+B2 < E8 p=29: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW E8 B2 p=29 | [ [2^2,1] ] | A3+2A1
+ROW E8 B2 p=29 | [ [3,1^2] ] | A4+A2
+ROW E8 B2 p=29 | [ [5] ] | E8(a6)
+UROW E8 B2 p=29 | [ [2^2,1] ] | A3+2A1
+UROW E8 B2 p=29 | [ [3,1^2] ] | A4+A2
+UROW E8 B2 p=29 | [ [5] ] | E8(a6)
+B2 < E8: 36 torus embeddings (36 before the checks), 77.060 s
+  first embedding r = [
+[ 0, 0 ],
+[ 3, -4 ],
+[ 3, -4 ],
+[ -4, 6 ],
+[ 3, -4 ],
+[ -3, 4 ],
+[ -1, 2 ],
+[ 3, -4 ]
+]
+B2 < E8 in characteristic 0 (0.110 s): dim C(T_X) = 12; weight spaces of the 
+simple roots have dimensions [ 9, 10 ]; e_1 put in normal form with 5 root 
+vectors, stabiliser in C(T_X) of dimension 3; e_2, f_2 lie in spaces of 
+dimensions 4, 4; Serre relations: solution scheme of dimension 3; all Chevalley 
+relations of X hold
+B2 < E8 p=31: 1 integral models (17.190 s)
+   solution 1, prime 1 of 1 over 31, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+B2 < E8 p=31: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW E8 B2 p=31 | [ [2^2,1] ] | A3+2A1
+ROW E8 B2 p=31 | [ [3,1^2] ] | A4+A2
+ROW E8 B2 p=31 | [ [5] ] | E8(a6)
+UROW E8 B2 p=31 | [ [2^2,1] ] | A3+2A1
+UROW E8 B2 p=31 | [ [3,1^2] ] | A4+A2
+UROW E8 B2 p=31 | [ [5] ] | E8(a6)
+F4 < E8 (p = 3): 12 torus embeddings (12 before the checks), 246.510 s
+F4 < E8 over the field of 3 elements (6.670 s): weight spaces of the simple 
+roots have dimensions [ 2, 2, 4, 4 ]; 12 of 12 coordinates forced nonzero; 
+normalised on a set of index 1; roots of X needing their own unknowns: []; 8 
+variables; solution scheme of dimension 0, 1 points over the closure, 1 over the
+field of 3 elements
+F4 < E8 p=3: 1 solutions; all give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 F4 p=3 | [ F4 ] | E6
+ROW E8 F4 p=3 | [ F4(a1) ] | E6(a1)
+ROW E8 F4 p=3 | [ F4(a2) ] | E7(a4)
+ROW E8 F4 p=3 | [ C3 ] | D5+A1
+ROW E8 F4 p=3 | [ B3 ] | A6
+ROW E8 F4 p=3 | [ F4(a3) ] | A4+A2
+ROW E8 F4 p=3 | [ C3(a1) ] | A4+2A1
+ROW E8 F4 p=3 | [ tA2+A1 ] | 2A2+A1
+ROW E8 F4 p=3 | [ B2 ] | 2A3
+ROW E8 F4 p=3 | [ A2+tA1 ] | 2A2+A1
+ROW E8 F4 p=3 | [ tA2 ] | A2+3A1
+ROW E8 F4 p=3 | [ A2 ] | 2A2
+ROW E8 F4 p=3 | [ A1+tA1 ] | A2+2A1
+ROW E8 F4 p=3 | [ tA1 ] | 4A1
+ROW E8 F4 p=3 | [ A1 ] | 2A1
+UROW E8 F4 p=3 | [ F4 ] | E8(b4)
+UROW E8 F4 p=3 | [ F4(a1) ] | E8(b6)
+UROW E8 F4 p=3 | [ F4(a2) ] | D5+A2
+UROW E8 F4 p=3 | [ C3 ] | D6(a1)
+UROW E8 F4 p=3 | [ B3 ] | A6
+UROW E8 F4 p=3 | [ F4(a3) ] | A4+A2
+UROW E8 F4 p=3 | [ C3(a1) ] | A4+2A1
+UROW E8 F4 p=3 | [ tA2+A1 ] | 2A2+2A1
+UROW E8 F4 p=3 | [ B2 ] | 2A3
+UROW E8 F4 p=3 | [ A2+tA1 ] | 2A2+A1
+UROW E8 F4 p=3 | [ tA2 ] | 2A2
+UROW E8 F4 p=3 | [ A2 ] | 2A2
+UROW E8 F4 p=3 | [ A1+tA1 ] | A2+2A1
+UROW E8 F4 p=3 | [ tA1 ] | 4A1
+UROW E8 F4 p=3 | [ A1 ] | 2A1

@@ -1,0 +1,395 @@
+A1.G2 < F4: 4 torus embeddings (4 before the checks), 0.040 s
+  first embedding r = [
+[ 4, 1, -1 ],
+[ -4, 1, 0 ],
+[ 2, -2, 1 ],
+[ 0, 2, -1 ]
+]
+A1.G2 < F4 in characteristic 0 (0.050 s): weight spaces of the simple roots have
+dimensions [ 2, 2, 1 ]; 5 of 5 coordinates forced nonzero; normalised on a set 
+of index 1; roots of X needing their own unknowns: []; 2 variables; solution 
+scheme of dimension 0, 1 points over the closure, 1 over the field of Infinity 
+elements
+A1.G2 < F4 p=3: 1 integral models (0.130 s)
+   solution 1, prime 1 of 1 over 3, nu = [ 0, 0, 0, 0 ], divided powers integral
+true
+A1.G2 < F4 p=3: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW F4 A1.G2 p=3 | [ 0, G2 ] | B3
+ROW F4 A1.G2 p=3 | [ 0, G2(a1) ] | A2
+ROW F4 A1.G2 p=3 | [ 0, (tA1)3 ] | A1+tA1
+ROW F4 A1.G2 p=3 | [ 0, tA1 ] | A1+tA1
+ROW F4 A1.G2 p=3 | [ 0, A1 ] | A1
+ROW F4 A1.G2 p=3 | [ [2], 0 ] | tA2
+ROW F4 A1.G2 p=3 | [ [2], G2 ] | F4(a2)
+ROW F4 A1.G2 p=3 | [ [2], G2(a1) ] | tA2+A1
+ROW F4 A1.G2 p=3 | [ [2], (tA1)3 ] | tA2+A1
+ROW F4 A1.G2 p=3 | [ [2], tA1 ] | tA2
+ROW F4 A1.G2 p=3 | [ [2], A1 ] | tA2+A1
+UROW F4 A1.G2 p=3 | [ 0, G2 ] | B3
+UROW F4 A1.G2 p=3 | [ 0, G2(a1) ] | A2
+UROW F4 A1.G2 p=3 | [ 0, (tA1)3 ] | A1+tA1
+UROW F4 A1.G2 p=3 | [ 0, tA1 ] | A1+tA1
+UROW F4 A1.G2 p=3 | [ 0, A1 ] | A1
+UROW F4 A1.G2 p=3 | [ [2], 0 ] | tA2
+UROW F4 A1.G2 p=3 | [ [2], G2 ] | F4(a2)
+UROW F4 A1.G2 p=3 | [ [2], G2(a1) ] | tA2+A1
+UROW F4 A1.G2 p=3 | [ [2], (tA1)3 ] | tA2+A1
+UROW F4 A1.G2 p=3 | [ [2], tA1 ] | tA2
+UROW F4 A1.G2 p=3 | [ [2], A1 ] | tA2+A1
+A1.G2 < F4 p=5: 1 integral models (0.160 s)
+   solution 1, prime 1 of 1 over 5, nu = [ 0, 0, 0, 0 ], divided powers integral
+true
+A1.G2 < F4 p=5: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW F4 A1.G2 p=5 | [ 0, G2 ] | B3
+ROW F4 A1.G2 p=5 | [ 0, G2(a1) ] | A2
+ROW F4 A1.G2 p=5 | [ 0, tA1 ] | A1+tA1
+ROW F4 A1.G2 p=5 | [ 0, A1 ] | A1
+ROW F4 A1.G2 p=5 | [ [2], 0 ] | tA2
+ROW F4 A1.G2 p=5 | [ [2], G2 ] | F4(a2)
+ROW F4 A1.G2 p=5 | [ [2], G2(a1) ] | F4(a3)
+ROW F4 A1.G2 p=5 | [ [2], tA1 ] | C3(a1)
+ROW F4 A1.G2 p=5 | [ [2], A1 ] | tA2+A1
+UROW F4 A1.G2 p=5 | [ 0, G2 ] | B3
+UROW F4 A1.G2 p=5 | [ 0, G2(a1) ] | A2
+UROW F4 A1.G2 p=5 | [ 0, tA1 ] | A1+tA1
+UROW F4 A1.G2 p=5 | [ 0, A1 ] | A1
+UROW F4 A1.G2 p=5 | [ [2], 0 ] | tA2
+UROW F4 A1.G2 p=5 | [ [2], G2 ] | F4(a2)
+UROW F4 A1.G2 p=5 | [ [2], G2(a1) ] | F4(a3)
+UROW F4 A1.G2 p=5 | [ [2], tA1 ] | C3(a1)
+UROW F4 A1.G2 p=5 | [ [2], A1 ] | tA2+A1
+A1.G2 < F4 p=7: 1 integral models (0.150 s)
+   solution 1, prime 1 of 1 over 7, nu = [ 0, 0, 0, 0 ], divided powers integral
+true
+A1.G2 < F4 p=7: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW F4 A1.G2 p=7 | [ 0, G2 ] | B3
+ROW F4 A1.G2 p=7 | [ 0, G2(a1) ] | A2
+ROW F4 A1.G2 p=7 | [ 0, tA1 ] | A1+tA1
+ROW F4 A1.G2 p=7 | [ 0, A1 ] | A1
+ROW F4 A1.G2 p=7 | [ [2], 0 ] | tA2
+ROW F4 A1.G2 p=7 | [ [2], G2 ] | F4(a2)
+ROW F4 A1.G2 p=7 | [ [2], G2(a1) ] | F4(a3)
+ROW F4 A1.G2 p=7 | [ [2], tA1 ] | C3(a1)
+ROW F4 A1.G2 p=7 | [ [2], A1 ] | tA2+A1
+UROW F4 A1.G2 p=7 | [ 0, G2 ] | B3
+UROW F4 A1.G2 p=7 | [ 0, G2(a1) ] | A2
+UROW F4 A1.G2 p=7 | [ 0, tA1 ] | A1+tA1
+UROW F4 A1.G2 p=7 | [ 0, A1 ] | A1
+UROW F4 A1.G2 p=7 | [ [2], 0 ] | tA2
+UROW F4 A1.G2 p=7 | [ [2], G2 ] | F4(a2)
+UROW F4 A1.G2 p=7 | [ [2], G2(a1) ] | F4(a3)
+UROW F4 A1.G2 p=7 | [ [2], tA1 ] | C3(a1)
+UROW F4 A1.G2 p=7 | [ [2], A1 ] | tA2+A1
+A1.G2 < F4 p=11: 1 integral models (0.250 s)
+   solution 1, prime 1 of 1 over 11, nu = [ 0, 0, 0, 0 ], divided powers 
+integral true
+A1.G2 < F4 p=11: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW F4 A1.G2 p=11 | [ 0, G2 ] | B3
+ROW F4 A1.G2 p=11 | [ 0, G2(a1) ] | A2
+ROW F4 A1.G2 p=11 | [ 0, tA1 ] | A1+tA1
+ROW F4 A1.G2 p=11 | [ 0, A1 ] | A1
+ROW F4 A1.G2 p=11 | [ [2], 0 ] | tA2
+ROW F4 A1.G2 p=11 | [ [2], G2 ] | F4(a2)
+ROW F4 A1.G2 p=11 | [ [2], G2(a1) ] | F4(a3)
+ROW F4 A1.G2 p=11 | [ [2], tA1 ] | C3(a1)
+ROW F4 A1.G2 p=11 | [ [2], A1 ] | tA2+A1
+UROW F4 A1.G2 p=11 | [ 0, G2 ] | B3
+UROW F4 A1.G2 p=11 | [ 0, G2(a1) ] | A2
+UROW F4 A1.G2 p=11 | [ 0, tA1 ] | A1+tA1
+UROW F4 A1.G2 p=11 | [ 0, A1 ] | A1
+UROW F4 A1.G2 p=11 | [ [2], 0 ] | tA2
+UROW F4 A1.G2 p=11 | [ [2], G2 ] | F4(a2)
+UROW F4 A1.G2 p=11 | [ [2], G2(a1) ] | F4(a3)
+UROW F4 A1.G2 p=11 | [ [2], tA1 ] | C3(a1)
+UROW F4 A1.G2 p=11 | [ [2], A1 ] | tA2+A1
+A1.G2 < F4 p=13: 1 integral models (0.260 s)
+   solution 1, prime 1 of 1 over 13, nu = [ 0, 0, 0, 0 ], divided powers 
+integral true
+A1.G2 < F4 p=13: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW F4 A1.G2 p=13 | [ 0, G2 ] | B3
+ROW F4 A1.G2 p=13 | [ 0, G2(a1) ] | A2
+ROW F4 A1.G2 p=13 | [ 0, tA1 ] | A1+tA1
+ROW F4 A1.G2 p=13 | [ 0, A1 ] | A1
+ROW F4 A1.G2 p=13 | [ [2], 0 ] | tA2
+ROW F4 A1.G2 p=13 | [ [2], G2 ] | F4(a2)
+ROW F4 A1.G2 p=13 | [ [2], G2(a1) ] | F4(a3)
+ROW F4 A1.G2 p=13 | [ [2], tA1 ] | C3(a1)
+ROW F4 A1.G2 p=13 | [ [2], A1 ] | tA2+A1
+UROW F4 A1.G2 p=13 | [ 0, G2 ] | B3
+UROW F4 A1.G2 p=13 | [ 0, G2(a1) ] | A2
+UROW F4 A1.G2 p=13 | [ 0, tA1 ] | A1+tA1
+UROW F4 A1.G2 p=13 | [ 0, A1 ] | A1
+UROW F4 A1.G2 p=13 | [ [2], 0 ] | tA2
+UROW F4 A1.G2 p=13 | [ [2], G2 ] | F4(a2)
+UROW F4 A1.G2 p=13 | [ [2], G2(a1) ] | F4(a3)
+UROW F4 A1.G2 p=13 | [ [2], tA1 ] | C3(a1)
+UROW F4 A1.G2 p=13 | [ [2], A1 ] | tA2+A1
+A1.G2 < F4 p=17: 1 integral models (0.220 s)
+   solution 1, prime 1 of 1 over 17, nu = [ 0, 0, 0, 0 ], divided powers 
+integral true
+A1.G2 < F4 p=17: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW F4 A1.G2 p=17 | [ 0, G2 ] | B3
+ROW F4 A1.G2 p=17 | [ 0, G2(a1) ] | A2
+ROW F4 A1.G2 p=17 | [ 0, tA1 ] | A1+tA1
+ROW F4 A1.G2 p=17 | [ 0, A1 ] | A1
+ROW F4 A1.G2 p=17 | [ [2], 0 ] | tA2
+ROW F4 A1.G2 p=17 | [ [2], G2 ] | F4(a2)
+ROW F4 A1.G2 p=17 | [ [2], G2(a1) ] | F4(a3)
+ROW F4 A1.G2 p=17 | [ [2], tA1 ] | C3(a1)
+ROW F4 A1.G2 p=17 | [ [2], A1 ] | tA2+A1
+UROW F4 A1.G2 p=17 | [ 0, G2 ] | B3
+UROW F4 A1.G2 p=17 | [ 0, G2(a1) ] | A2
+UROW F4 A1.G2 p=17 | [ 0, tA1 ] | A1+tA1
+UROW F4 A1.G2 p=17 | [ 0, A1 ] | A1
+UROW F4 A1.G2 p=17 | [ [2], 0 ] | tA2
+UROW F4 A1.G2 p=17 | [ [2], G2 ] | F4(a2)
+UROW F4 A1.G2 p=17 | [ [2], G2(a1) ] | F4(a3)
+UROW F4 A1.G2 p=17 | [ [2], tA1 ] | C3(a1)
+UROW F4 A1.G2 p=17 | [ [2], A1 ] | tA2+A1
+A1.G2 < F4 p=19: 1 integral models (0.220 s)
+   solution 1, prime 1 of 1 over 19, nu = [ 0, 0, 0, 0 ], divided powers 
+integral true
+A1.G2 < F4 p=19: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW F4 A1.G2 p=19 | [ 0, G2 ] | B3
+ROW F4 A1.G2 p=19 | [ 0, G2(a1) ] | A2
+ROW F4 A1.G2 p=19 | [ 0, tA1 ] | A1+tA1
+ROW F4 A1.G2 p=19 | [ 0, A1 ] | A1
+ROW F4 A1.G2 p=19 | [ [2], 0 ] | tA2
+ROW F4 A1.G2 p=19 | [ [2], G2 ] | F4(a2)
+ROW F4 A1.G2 p=19 | [ [2], G2(a1) ] | F4(a3)
+ROW F4 A1.G2 p=19 | [ [2], tA1 ] | C3(a1)
+ROW F4 A1.G2 p=19 | [ [2], A1 ] | tA2+A1
+UROW F4 A1.G2 p=19 | [ 0, G2 ] | B3
+UROW F4 A1.G2 p=19 | [ 0, G2(a1) ] | A2
+UROW F4 A1.G2 p=19 | [ 0, tA1 ] | A1+tA1
+UROW F4 A1.G2 p=19 | [ 0, A1 ] | A1
+UROW F4 A1.G2 p=19 | [ [2], 0 ] | tA2
+UROW F4 A1.G2 p=19 | [ [2], G2 ] | F4(a2)
+UROW F4 A1.G2 p=19 | [ [2], G2(a1) ] | F4(a3)
+UROW F4 A1.G2 p=19 | [ [2], tA1 ] | C3(a1)
+UROW F4 A1.G2 p=19 | [ [2], A1 ] | tA2+A1
+A2.G2 < E6: 16 torus embeddings (16 before the checks), 1.500 s
+  first embedding r = [
+[ 0, 0, 2, -1 ],
+[ 1, 1, 1, -1 ],
+[ -1, 2, -2, 1 ],
+[ -1, -1, 1, 0 ],
+[ 2, -1, -2, 1 ],
+[ 0, 0, 2, -1 ]
+]
+A2.G2 < E6 in characteristic 0 (0.110 s): weight spaces of the simple roots have
+dimensions [ 2, 2, 3, 1 ]; 8 of 8 coordinates forced nonzero; normalised on a 
+set of index 1; roots of X needing their own unknowns: []; 4 variables; solution
+scheme of dimension 0, 1 points over the closure, 1 over the field of Infinity 
+elements
+A2.G2 < E6 p=2: 1 integral models (0.330 s)
+   solution 1, prime 1 of 1 over 2, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+A2.G2 < E6 p=2: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E6 A2.G2 p=2 | [ 0, G2 ] | D4
+ROW E6 A2.G2 p=2 | [ 0, G2(a1) ] | A2
+ROW E6 A2.G2 p=2 | [ 0, tA1 ] | 3A1
+ROW E6 A2.G2 p=2 | [ 0, A1 ] | A1
+ROW E6 A2.G2 p=2 | [ [3], 0 ] | 2A2
+ROW E6 A2.G2 p=2 | [ [3], G2 ] | D4
+ROW E6 A2.G2 p=2 | [ [3], G2(a1) ] | D4(a1)
+ROW E6 A2.G2 p=2 | [ [3], tA1 ] | A3+A1
+ROW E6 A2.G2 p=2 | [ [3], A1 ] | 2A2+A1
+ROW E6 A2.G2 p=2 | [ [2,1], 0 ] | 2A1
+ROW E6 A2.G2 p=2 | [ [2,1], G2 ] | D4
+ROW E6 A2.G2 p=2 | [ [2,1], G2(a1) ] | A2+2A1
+ROW E6 A2.G2 p=2 | [ [2,1], tA1 ] | 3A1
+ROW E6 A2.G2 p=2 | [ [2,1], A1 ] | 3A1
+UROW E6 A2.G2 p=2 | [ 0, G2 ] | D4
+UROW E6 A2.G2 p=2 | [ 0, G2(a1) ] | A2
+UROW E6 A2.G2 p=2 | [ 0, tA1 ] | 3A1
+UROW E6 A2.G2 p=2 | [ 0, A1 ] | A1
+UROW E6 A2.G2 p=2 | [ [3], 0 ] | 2A2
+UROW E6 A2.G2 p=2 | [ [3], G2 ] | D5(a1)
+UROW E6 A2.G2 p=2 | [ [3], G2(a1) ] | D4(a1)
+UROW E6 A2.G2 p=2 | [ [3], tA1 ] | A3+A1
+UROW E6 A2.G2 p=2 | [ [3], A1 ] | 2A2+A1
+UROW E6 A2.G2 p=2 | [ [2,1], 0 ] | 2A1
+UROW E6 A2.G2 p=2 | [ [2,1], G2 ] | D4
+UROW E6 A2.G2 p=2 | [ [2,1], G2(a1) ] | A2+2A1
+UROW E6 A2.G2 p=2 | [ [2,1], tA1 ] | 3A1
+UROW E6 A2.G2 p=2 | [ [2,1], A1 ] | 3A1
+A2.G2 < E6 p=3: 1 integral models (0.380 s)
+   solution 1, prime 1 of 1 over 3, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+A2.G2 < E6 p=3: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E6 A2.G2 p=3 | [ 0, G2 ] | D4
+ROW E6 A2.G2 p=3 | [ 0, G2(a1) ] | A2
+ROW E6 A2.G2 p=3 | [ 0, (tA1)3 ] | 3A1
+ROW E6 A2.G2 p=3 | [ 0, tA1 ] | 3A1
+ROW E6 A2.G2 p=3 | [ 0, A1 ] | A1
+ROW E6 A2.G2 p=3 | [ [3], 0 ] | 2A2
+ROW E6 A2.G2 p=3 | [ [3], G2 ] | E6(a3)
+ROW E6 A2.G2 p=3 | [ [3], G2(a1) ] | 2A2+A1
+ROW E6 A2.G2 p=3 | [ [3], (tA1)3 ] | 2A2+A1
+ROW E6 A2.G2 p=3 | [ [3], tA1 ] | 2A2
+ROW E6 A2.G2 p=3 | [ [3], A1 ] | 2A2+A1
+ROW E6 A2.G2 p=3 | [ [2,1], 0 ] | 2A1
+ROW E6 A2.G2 p=3 | [ [2,1], G2 ] | D5(a1)
+ROW E6 A2.G2 p=3 | [ [2,1], G2(a1) ] | A2+2A1
+ROW E6 A2.G2 p=3 | [ [2,1], (tA1)3 ] | A2+A1
+ROW E6 A2.G2 p=3 | [ [2,1], tA1 ] | A2+A1
+ROW E6 A2.G2 p=3 | [ [2,1], A1 ] | 3A1
+UROW E6 A2.G2 p=3 | [ 0, G2 ] | D4
+UROW E6 A2.G2 p=3 | [ 0, G2(a1) ] | A2
+UROW E6 A2.G2 p=3 | [ 0, (tA1)3 ] | 3A1
+UROW E6 A2.G2 p=3 | [ 0, tA1 ] | 3A1
+UROW E6 A2.G2 p=3 | [ 0, A1 ] | A1
+UROW E6 A2.G2 p=3 | [ [3], 0 ] | 2A2
+UROW E6 A2.G2 p=3 | [ [3], G2 ] | E6(a3)
+UROW E6 A2.G2 p=3 | [ [3], G2(a1) ] | 2A2+A1
+UROW E6 A2.G2 p=3 | [ [3], (tA1)3 ] | 2A2+A1
+UROW E6 A2.G2 p=3 | [ [3], tA1 ] | 2A2
+UROW E6 A2.G2 p=3 | [ [3], A1 ] | 2A2+A1
+UROW E6 A2.G2 p=3 | [ [2,1], 0 ] | 2A1
+UROW E6 A2.G2 p=3 | [ [2,1], G2 ] | D5(a1)
+UROW E6 A2.G2 p=3 | [ [2,1], G2(a1) ] | A2+2A1
+UROW E6 A2.G2 p=3 | [ [2,1], (tA1)3 ] | A2+A1
+UROW E6 A2.G2 p=3 | [ [2,1], tA1 ] | A2+A1
+UROW E6 A2.G2 p=3 | [ [2,1], A1 ] | 3A1
+A2.G2 < E6 p=5: 1 integral models (0.420 s)
+   solution 1, prime 1 of 1 over 5, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+A2.G2 < E6 p=5: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E6 A2.G2 p=5 | [ 0, G2 ] | D4
+ROW E6 A2.G2 p=5 | [ 0, G2(a1) ] | A2
+ROW E6 A2.G2 p=5 | [ 0, tA1 ] | 3A1
+ROW E6 A2.G2 p=5 | [ 0, A1 ] | A1
+ROW E6 A2.G2 p=5 | [ [3], 0 ] | 2A2
+ROW E6 A2.G2 p=5 | [ [3], G2 ] | E6(a3)
+ROW E6 A2.G2 p=5 | [ [3], G2(a1) ] | D4(a1)
+ROW E6 A2.G2 p=5 | [ [3], tA1 ] | A3+A1
+ROW E6 A2.G2 p=5 | [ [3], A1 ] | 2A2+A1
+ROW E6 A2.G2 p=5 | [ [2,1], 0 ] | 2A1
+ROW E6 A2.G2 p=5 | [ [2,1], G2 ] | D5(a1)
+ROW E6 A2.G2 p=5 | [ [2,1], G2(a1) ] | A2+2A1
+ROW E6 A2.G2 p=5 | [ [2,1], tA1 ] | A2+A1
+ROW E6 A2.G2 p=5 | [ [2,1], A1 ] | 3A1
+UROW E6 A2.G2 p=5 | [ 0, G2 ] | D4
+UROW E6 A2.G2 p=5 | [ 0, G2(a1) ] | A2
+UROW E6 A2.G2 p=5 | [ 0, tA1 ] | 3A1
+UROW E6 A2.G2 p=5 | [ 0, A1 ] | A1
+UROW E6 A2.G2 p=5 | [ [3], 0 ] | 2A2
+UROW E6 A2.G2 p=5 | [ [3], G2 ] | E6(a3)
+UROW E6 A2.G2 p=5 | [ [3], G2(a1) ] | D4(a1)
+UROW E6 A2.G2 p=5 | [ [3], tA1 ] | A3+A1
+UROW E6 A2.G2 p=5 | [ [3], A1 ] | 2A2+A1
+UROW E6 A2.G2 p=5 | [ [2,1], 0 ] | 2A1
+UROW E6 A2.G2 p=5 | [ [2,1], G2 ] | D5(a1)
+UROW E6 A2.G2 p=5 | [ [2,1], G2(a1) ] | A2+2A1
+UROW E6 A2.G2 p=5 | [ [2,1], tA1 ] | A2+A1
+UROW E6 A2.G2 p=5 | [ [2,1], A1 ] | 3A1
+A2.G2 < E6 p=7: 1 integral models (0.420 s)
+   solution 1, prime 1 of 1 over 7, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+A2.G2 < E6 p=7: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E6 A2.G2 p=7 | [ 0, G2 ] | D4
+ROW E6 A2.G2 p=7 | [ 0, G2(a1) ] | A2
+ROW E6 A2.G2 p=7 | [ 0, tA1 ] | 3A1
+ROW E6 A2.G2 p=7 | [ 0, A1 ] | A1
+ROW E6 A2.G2 p=7 | [ [3], 0 ] | 2A2
+ROW E6 A2.G2 p=7 | [ [3], G2 ] | E6(a3)
+ROW E6 A2.G2 p=7 | [ [3], G2(a1) ] | D4(a1)
+ROW E6 A2.G2 p=7 | [ [3], tA1 ] | A3+A1
+ROW E6 A2.G2 p=7 | [ [3], A1 ] | 2A2+A1
+ROW E6 A2.G2 p=7 | [ [2,1], 0 ] | 2A1
+ROW E6 A2.G2 p=7 | [ [2,1], G2 ] | D5(a1)
+ROW E6 A2.G2 p=7 | [ [2,1], G2(a1) ] | A2+2A1
+ROW E6 A2.G2 p=7 | [ [2,1], tA1 ] | A2+A1
+ROW E6 A2.G2 p=7 | [ [2,1], A1 ] | 3A1
+UROW E6 A2.G2 p=7 | [ 0, G2 ] | D4
+UROW E6 A2.G2 p=7 | [ 0, G2(a1) ] | A2
+UROW E6 A2.G2 p=7 | [ 0, tA1 ] | 3A1
+UROW E6 A2.G2 p=7 | [ 0, A1 ] | A1
+UROW E6 A2.G2 p=7 | [ [3], 0 ] | 2A2
+UROW E6 A2.G2 p=7 | [ [3], G2 ] | E6(a3)
+UROW E6 A2.G2 p=7 | [ [3], G2(a1) ] | D4(a1)
+UROW E6 A2.G2 p=7 | [ [3], tA1 ] | A3+A1
+UROW E6 A2.G2 p=7 | [ [3], A1 ] | 2A2+A1
+UROW E6 A2.G2 p=7 | [ [2,1], 0 ] | 2A1
+UROW E6 A2.G2 p=7 | [ [2,1], G2 ] | D5(a1)
+UROW E6 A2.G2 p=7 | [ [2,1], G2(a1) ] | A2+2A1
+UROW E6 A2.G2 p=7 | [ [2,1], tA1 ] | A2+A1
+UROW E6 A2.G2 p=7 | [ [2,1], A1 ] | 3A1
+A2.G2 < E6 p=11: 1 integral models (0.780 s)
+   solution 1, prime 1 of 1 over 11, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+A2.G2 < E6 p=11: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E6 A2.G2 p=11 | [ 0, G2 ] | D4
+ROW E6 A2.G2 p=11 | [ 0, G2(a1) ] | A2
+ROW E6 A2.G2 p=11 | [ 0, tA1 ] | 3A1
+ROW E6 A2.G2 p=11 | [ 0, A1 ] | A1
+ROW E6 A2.G2 p=11 | [ [3], 0 ] | 2A2
+ROW E6 A2.G2 p=11 | [ [3], G2 ] | E6(a3)
+ROW E6 A2.G2 p=11 | [ [3], G2(a1) ] | D4(a1)
+ROW E6 A2.G2 p=11 | [ [3], tA1 ] | A3+A1
+ROW E6 A2.G2 p=11 | [ [3], A1 ] | 2A2+A1
+ROW E6 A2.G2 p=11 | [ [2,1], 0 ] | 2A1
+ROW E6 A2.G2 p=11 | [ [2,1], G2 ] | D5(a1)
+ROW E6 A2.G2 p=11 | [ [2,1], G2(a1) ] | A2+2A1
+ROW E6 A2.G2 p=11 | [ [2,1], tA1 ] | A2+A1
+ROW E6 A2.G2 p=11 | [ [2,1], A1 ] | 3A1
+UROW E6 A2.G2 p=11 | [ 0, G2 ] | D4
+UROW E6 A2.G2 p=11 | [ 0, G2(a1) ] | A2
+UROW E6 A2.G2 p=11 | [ 0, tA1 ] | 3A1
+UROW E6 A2.G2 p=11 | [ 0, A1 ] | A1
+UROW E6 A2.G2 p=11 | [ [3], 0 ] | 2A2
+UROW E6 A2.G2 p=11 | [ [3], G2 ] | E6(a3)
+UROW E6 A2.G2 p=11 | [ [3], G2(a1) ] | D4(a1)
+UROW E6 A2.G2 p=11 | [ [3], tA1 ] | A3+A1
+UROW E6 A2.G2 p=11 | [ [3], A1 ] | 2A2+A1
+UROW E6 A2.G2 p=11 | [ [2,1], 0 ] | 2A1
+UROW E6 A2.G2 p=11 | [ [2,1], G2 ] | D5(a1)
+UROW E6 A2.G2 p=11 | [ [2,1], G2(a1) ] | A2+2A1
+UROW E6 A2.G2 p=11 | [ [2,1], tA1 ] | A2+A1
+UROW E6 A2.G2 p=11 | [ [2,1], A1 ] | 3A1
+A2.G2 < E6 p=13: 1 integral models (0.820 s)
+   solution 1, prime 1 of 1 over 13, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+A2.G2 < E6 p=13: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E6 A2.G2 p=13 | [ 0, G2 ] | D4
+ROW E6 A2.G2 p=13 | [ 0, G2(a1) ] | A2
+ROW E6 A2.G2 p=13 | [ 0, tA1 ] | 3A1
+ROW E6 A2.G2 p=13 | [ 0, A1 ] | A1
+ROW E6 A2.G2 p=13 | [ [3], 0 ] | 2A2
+ROW E6 A2.G2 p=13 | [ [3], G2 ] | E6(a3)
+ROW E6 A2.G2 p=13 | [ [3], G2(a1) ] | D4(a1)
+ROW E6 A2.G2 p=13 | [ [3], tA1 ] | A3+A1
+ROW E6 A2.G2 p=13 | [ [3], A1 ] | 2A2+A1
+ROW E6 A2.G2 p=13 | [ [2,1], 0 ] | 2A1
+ROW E6 A2.G2 p=13 | [ [2,1], G2 ] | D5(a1)
+ROW E6 A2.G2 p=13 | [ [2,1], G2(a1) ] | A2+2A1
+ROW E6 A2.G2 p=13 | [ [2,1], tA1 ] | A2+A1
+ROW E6 A2.G2 p=13 | [ [2,1], A1 ] | 3A1
+UROW E6 A2.G2 p=13 | [ 0, G2 ] | D4
+UROW E6 A2.G2 p=13 | [ 0, G2(a1) ] | A2
+UROW E6 A2.G2 p=13 | [ 0, tA1 ] | 3A1
+UROW E6 A2.G2 p=13 | [ 0, A1 ] | A1
+UROW E6 A2.G2 p=13 | [ [3], 0 ] | 2A2
+UROW E6 A2.G2 p=13 | [ [3], G2 ] | E6(a3)
+UROW E6 A2.G2 p=13 | [ [3], G2(a1) ] | D4(a1)
+UROW E6 A2.G2 p=13 | [ [3], tA1 ] | A3+A1
+UROW E6 A2.G2 p=13 | [ [3], A1 ] | 2A2+A1
+UROW E6 A2.G2 p=13 | [ [2,1], 0 ] | 2A1
+UROW E6 A2.G2 p=13 | [ [2,1], G2 ] | D5(a1)
+UROW E6 A2.G2 p=13 | [ [2,1], G2(a1) ] | A2+2A1
+UROW E6 A2.G2 p=13 | [ [2,1], tA1 ] | A2+A1
+UROW E6 A2.G2 p=13 | [ [2,1], A1 ] | 3A1

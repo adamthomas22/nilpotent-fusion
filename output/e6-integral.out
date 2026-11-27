@@ -1,0 +1,159 @@
+Loading "core.m"
+Loading "data.m"
+Loading "reference.m"
+Loading "hesselink.m"
+Loading "subgroups.m"
+Loading "fold.m"
+Loading "torus.m"
+Loading "chevalley.m"
+Loading "unipotent.m"
+Loading "ufactor.m"
+G2 < E6 in characteristic 0: weight spaces of the simple roots have dimensions [
+5, 3 ]; 8 of 8 coordinates forced nonzero; normalised on a set of index 1; roots
+of X needing their own unknowns: []; 4 variables; solution scheme of dimension 
+0, 2 points over the closure, 0 over the field of Infinity elements
+G2 < E6: the two solutions are defined over Quadratic Field with defining 
+polynomial $.1^2 + 7 over the Rational Field
+G2 < E6 p=2: 4 integral models
+   solution 1, prime 1 of 2 over 2, nu = [ 0, 0, 1, -1, 1, 1 ], divided powers 
+integral true
+   solution 1, prime 2 of 2 over 2, nu = [ 1, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+   solution 2, prime 1 of 2 over 2, nu = [ 1, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+   solution 2, prime 2 of 2 over 2, nu = [ 0, 0, 1, -1, 1, 1 ], divided powers 
+integral true
+G2 < E6 p=2: all models give the same nilpotent fusion true, the same unipotent 
+fusion true
+ROW E6 G2 p=2 | [ G2 ] | D4
+ROW E6 G2 p=2 | [ G2(a1) ] | D4(a1)
+ROW E6 G2 p=2 | [ tA1 ] | 3A1
+ROW E6 G2 p=2 | [ A1 ] | 3A1
+UROW E6 G2 p=2 | [ G2 ] | D5
+UROW E6 G2 p=2 | [ G2(a1) ] | D4(a1)
+UROW E6 G2 p=2 | [ tA1 ] | 3A1
+UROW E6 G2 p=2 | [ A1 ] | 3A1
+G2 < E6 p=3: 2 integral models
+   solution 1, prime 1 of 1 over 3, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+   solution 2, prime 1 of 1 over 3, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+G2 < E6 p=3: all models give the same nilpotent fusion true, the same unipotent 
+fusion true
+ROW E6 G2 p=3 | [ G2 ] | E6(a1)
+ROW E6 G2 p=3 | [ G2(a1) ] | 2A2+A1
+ROW E6 G2 p=3 | [ (tA1)3 ] | 2A2+A1
+ROW E6 G2 p=3 | [ tA1 ] | 2A2+A1
+ROW E6 G2 p=3 | [ A1 ] | 3A1
+UROW E6 G2 p=3 | [ G2 ] | E6(a1)
+UROW E6 G2 p=3 | [ G2(a1) ] | 2A2+A1
+UROW E6 G2 p=3 | [ (tA1)3 ] | 2A2+A1
+UROW E6 G2 p=3 | [ tA1 ] | 2A2+A1
+UROW E6 G2 p=3 | [ A1 ] | 3A1
+G2 < E6 p=5: 2 integral models
+   solution 1, prime 1 of 1 over 5, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+   solution 2, prime 1 of 1 over 5, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+G2 < E6 p=5: all models give the same nilpotent fusion true, the same unipotent 
+fusion true
+ROW E6 G2 p=5 | [ G2 ] | E6(a1)
+ROW E6 G2 p=5 | [ G2(a1) ] | D4(a1)
+ROW E6 G2 p=5 | [ tA1 ] | 2A2+A1
+ROW E6 G2 p=5 | [ A1 ] | 3A1
+UROW E6 G2 p=5 | [ G2 ] | E6(a1)
+UROW E6 G2 p=5 | [ G2(a1) ] | D4(a1)
+UROW E6 G2 p=5 | [ tA1 ] | 2A2+A1
+UROW E6 G2 p=5 | [ A1 ] | 3A1
+G2 < E6 p=11: 4 integral models
+   solution 1, prime 1 of 2 over 11, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+   solution 1, prime 2 of 2 over 11, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+   solution 2, prime 1 of 2 over 11, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+   solution 2, prime 2 of 2 over 11, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+G2 < E6 p=11: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW E6 G2 p=11 | [ G2 ] | E6(a1)
+ROW E6 G2 p=11 | [ G2(a1) ] | D4(a1)
+ROW E6 G2 p=11 | [ tA1 ] | 2A2+A1
+ROW E6 G2 p=11 | [ A1 ] | 3A1
+UROW E6 G2 p=11 | [ G2 ] | E6(a1)
+UROW E6 G2 p=11 | [ G2(a1) ] | D4(a1)
+UROW E6 G2 p=11 | [ tA1 ] | 2A2+A1
+UROW E6 G2 p=11 | [ A1 ] | 3A1
+G2 < E6 p=13: 2 integral models
+   solution 1, prime 1 of 1 over 13, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+   solution 2, prime 1 of 1 over 13, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+G2 < E6 p=13: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW E6 G2 p=13 | [ G2 ] | E6(a1)
+ROW E6 G2 p=13 | [ G2(a1) ] | D4(a1)
+ROW E6 G2 p=13 | [ tA1 ] | 2A2+A1
+ROW E6 G2 p=13 | [ A1 ] | 3A1
+UROW E6 G2 p=13 | [ G2 ] | E6(a1)
+UROW E6 G2 p=13 | [ G2(a1) ] | D4(a1)
+UROW E6 G2 p=13 | [ tA1 ] | 2A2+A1
+UROW E6 G2 p=13 | [ A1 ] | 3A1
+A2 < E6 in characteristic 0: weight spaces of the simple roots have dimensions [
+5, 5 ]; 10 of 10 coordinates forced nonzero; normalised on a set of index 1; 
+roots of X needing their own unknowns: []; 8 variables; solution scheme of 
+dimension 0, 2 points over the closure, 0 over the field of Infinity elements
+A2 < E6: the two solutions are defined over Quadratic Field with defining 
+polynomial $.1^2 + 1 over the Rational Field
+A2 < E6 p=5: 4 integral models
+   solution 1, prime 1 of 2 over 5, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+   solution 1, prime 2 of 2 over 5, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+   solution 2, prime 1 of 2 over 5, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+   solution 2, prime 2 of 2 over 5, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+A2 < E6 p=5: all models give the same nilpotent fusion true, the same unipotent 
+fusion true
+ROW E6 A2 p=5 | [ [3] ] | A4+A1
+ROW E6 A2 p=5 | [ [2,1] ] | 2A2+A1
+UROW E6 A2 p=5 | [ [3] ] | A4+A1
+UROW E6 A2 p=5 | [ [2,1] ] | 2A2+A1
+A2 < E6 p=7: 2 integral models
+   solution 1, prime 1 of 1 over 7, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+   solution 2, prime 1 of 1 over 7, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+A2 < E6 p=7: all models give the same nilpotent fusion true, the same unipotent 
+fusion true
+ROW E6 A2 p=7 | [ [3] ] | E6(a3)
+ROW E6 A2 p=7 | [ [2,1] ] | 2A2+A1
+UROW E6 A2 p=7 | [ [3] ] | E6(a3)
+UROW E6 A2 p=7 | [ [2,1] ] | 2A2+A1
+A2 < E6 p=11: 2 integral models
+   solution 1, prime 1 of 1 over 11, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+   solution 2, prime 1 of 1 over 11, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+A2 < E6 p=11: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW E6 A2 p=11 | [ [3] ] | E6(a3)
+ROW E6 A2 p=11 | [ [2,1] ] | 2A2+A1
+UROW E6 A2 p=11 | [ [3] ] | E6(a3)
+UROW E6 A2 p=11 | [ [2,1] ] | 2A2+A1
+A2 < E6 p=13: 4 integral models
+   solution 1, prime 1 of 2 over 13, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+   solution 1, prime 2 of 2 over 13, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+   solution 2, prime 1 of 2 over 13, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+   solution 2, prime 2 of 2 over 13, nu = [ 0, 0, 0, 0, 0, 0 ], divided powers 
+integral true
+A2 < E6 p=13: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW E6 A2 p=13 | [ [3] ] | E6(a3)
+ROW E6 A2 p=13 | [ [2,1] ] | 2A2+A1
+UROW E6 A2 p=13 | [ [3] ] | E6(a3)
+UROW E6 A2 p=13 | [ [2,1] ] | 2A2+A1

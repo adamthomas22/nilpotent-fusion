@@ -1,0 +1,793 @@
+A1 < G2 (G2): e = Stewart's representative of G2, h = [ 6, 10 ] in the simple 
+coroots; labelled diagram 22; dim g(0) = 2, dim g(2) = 2, dim C(e) = 2
+A1 < G2: Lie(G) restricts as W(10) + W(2); largest weight 10; no trivial 
+composition factor for p >= 7 (no W(0), largest weight less than 2p - 2): true; 
+equal to the table of Thomas: true
+A1 < G2: V_min restricts as W(6); equal to the table of Thomas: true
+A1 < G2: f has 2 nonzero coefficients (2 of them on the negatives of the roots 
+of e); primes in a denominator [], dividing every numerator [ 2 ], dividing some
+numerator [ 2, 3, 5 ]
+A1 < G2: divided powers of ad e: (ad e)^10 ne 0, denominators at the primes [ 2,
+3, 5 ]
+A1 < G2: divided powers of e on V_min: power 6 ne 0, denominators at the primes 
+[ 2, 3, 5 ]
+A1 < G2: divided powers of ad f: (ad f)^10 ne 0, denominators at the primes []
+A1 < G2: divided powers of f on V_min: power 6 ne 0, denominators at the primes 
+[]
+A1 < G2: the lattice with e, f is good at every prime outside [ 2, 3, 5 ]; least
+prime of Liebeck-Seitz 7; consistent true (0.020 s)
+G2 p=7: reference with 5 orbits, mismatches with Stewart's table []
+G2 p=11: reference with 5 orbits, mismatches with Stewart's table []
+G2 p=13: reference with 5 orbits, mismatches with Stewart's table []
+G2 p=17: reference with 5 orbits, mismatches with Stewart's table []
+G2 p=19: reference with 5 orbits, mismatches with Stewart's table []
+G2 p=23: reference with 5 orbits, mismatches with Stewart's table []
+G2 p=29: reference with 5 orbits, mismatches with Stewart's table []
+G2 p=31: reference with 5 orbits, mismatches with Stewart's table []
+G2 p=37: reference with 5 orbits, mismatches with Stewart's table []
+G2 p=41: reference with 5 orbits, mismatches with Stewart's table []
+G2 p=43: reference with 5 orbits, mismatches with Stewart's table []
+G2 p=47: reference with 5 orbits, mismatches with Stewart's table []
+G2 p=53: reference with 5 orbits, mismatches with Stewart's table []
+G2 p=59: reference with 5 orbits, mismatches with Stewart's table []
+G2 p=61: reference with 5 orbits, mismatches with Stewart's table []
+G2 p=67: reference with 5 orbits, mismatches with Stewart's table []
+A1 < G2 p=7: 1 integral models (0.000 s)
+   solution 1, prime 1 of 1 over 7, nu = [ 0, 0 ], divided powers integral true
+A1 < G2 p=7: all models give the same nilpotent fusion true, the same unipotent 
+fusion true
+ROW G2 A1 p=7 | [ [2] ] | G2
+UROW G2 A1 p=7 | [ [2] ] | G2
+A1 < G2 p=11: 1 integral models (0.010 s)
+   solution 1, prime 1 of 1 over 11, nu = [ 0, 0 ], divided powers integral true
+A1 < G2 p=11: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW G2 A1 p=11 | [ [2] ] | G2
+UROW G2 A1 p=11 | [ [2] ] | G2
+A1 < G2 p=13: 1 integral models (0.000 s)
+   solution 1, prime 1 of 1 over 13, nu = [ 0, 0 ], divided powers integral true
+A1 < G2 p=13: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW G2 A1 p=13 | [ [2] ] | G2
+UROW G2 A1 p=13 | [ [2] ] | G2
+A1 < G2 p=17: 1 integral models (0.000 s)
+   solution 1, prime 1 of 1 over 17, nu = [ 0, 0 ], divided powers integral true
+A1 < G2 p=17: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW G2 A1 p=17 | [ [2] ] | G2
+UROW G2 A1 p=17 | [ [2] ] | G2
+A1 < G2 p=19: 1 integral models (0.010 s)
+   solution 1, prime 1 of 1 over 19, nu = [ 0, 0 ], divided powers integral true
+A1 < G2 p=19: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW G2 A1 p=19 | [ [2] ] | G2
+UROW G2 A1 p=19 | [ [2] ] | G2
+A1 < G2 p=23: 1 integral models (0.000 s)
+   solution 1, prime 1 of 1 over 23, nu = [ 0, 0 ], divided powers integral true
+A1 < G2 p=23: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW G2 A1 p=23 | [ [2] ] | G2
+UROW G2 A1 p=23 | [ [2] ] | G2
+A1 < G2 p=29: 1 integral models (0.000 s)
+   solution 1, prime 1 of 1 over 29, nu = [ 0, 0 ], divided powers integral true
+A1 < G2 p=29: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW G2 A1 p=29 | [ [2] ] | G2
+UROW G2 A1 p=29 | [ [2] ] | G2
+A1 < G2 p=31: 1 integral models (0.010 s)
+   solution 1, prime 1 of 1 over 31, nu = [ 0, 0 ], divided powers integral true
+A1 < G2 p=31: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW G2 A1 p=31 | [ [2] ] | G2
+UROW G2 A1 p=31 | [ [2] ] | G2
+A1 < G2 p=37: 1 integral models (0.000 s)
+   solution 1, prime 1 of 1 over 37, nu = [ 0, 0 ], divided powers integral true
+A1 < G2 p=37: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW G2 A1 p=37 | [ [2] ] | G2
+UROW G2 A1 p=37 | [ [2] ] | G2
+A1 < G2 p=41: 1 integral models (0.000 s)
+   solution 1, prime 1 of 1 over 41, nu = [ 0, 0 ], divided powers integral true
+A1 < G2 p=41: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW G2 A1 p=41 | [ [2] ] | G2
+UROW G2 A1 p=41 | [ [2] ] | G2
+A1 < G2 p=43: 1 integral models (0.010 s)
+   solution 1, prime 1 of 1 over 43, nu = [ 0, 0 ], divided powers integral true
+A1 < G2 p=43: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW G2 A1 p=43 | [ [2] ] | G2
+UROW G2 A1 p=43 | [ [2] ] | G2
+A1 < G2 p=47: 1 integral models (0.000 s)
+   solution 1, prime 1 of 1 over 47, nu = [ 0, 0 ], divided powers integral true
+A1 < G2 p=47: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW G2 A1 p=47 | [ [2] ] | G2
+UROW G2 A1 p=47 | [ [2] ] | G2
+A1 < G2 p=53: 1 integral models (0.000 s)
+   solution 1, prime 1 of 1 over 53, nu = [ 0, 0 ], divided powers integral true
+A1 < G2 p=53: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW G2 A1 p=53 | [ [2] ] | G2
+UROW G2 A1 p=53 | [ [2] ] | G2
+A1 < G2 p=59: 1 integral models (0.010 s)
+   solution 1, prime 1 of 1 over 59, nu = [ 0, 0 ], divided powers integral true
+A1 < G2 p=59: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW G2 A1 p=59 | [ [2] ] | G2
+UROW G2 A1 p=59 | [ [2] ] | G2
+A1 < G2 p=61: 1 integral models (0.000 s)
+   solution 1, prime 1 of 1 over 61, nu = [ 0, 0 ], divided powers integral true
+A1 < G2 p=61: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW G2 A1 p=61 | [ [2] ] | G2
+UROW G2 A1 p=61 | [ [2] ] | G2
+A1 < G2 p=67: 1 integral models (0.010 s)
+   solution 1, prime 1 of 1 over 67, nu = [ 0, 0 ], divided powers integral true
+A1 < G2 p=67: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW G2 A1 p=67 | [ [2] ] | G2
+UROW G2 A1 p=67 | [ [2] ] | G2
+A1 < F4 (F4): e = Stewart's representative of F4, h = [ 22, 42, 30, 16 ] in the 
+simple coroots; labelled diagram 2222; dim g(0) = 4, dim g(2) = 4, dim C(e) = 4
+A1 < F4: Lie(G) restricts as W(22) + W(14) + W(10) + W(2); largest weight 22; no
+trivial composition factor for p >= 13 (no W(0), largest weight less than 2p - 
+2): true; equal to the table of Thomas: true
+A1 < F4: V_min restricts as W(16) + W(8); equal to the table of Thomas: true
+A1 < F4: f has 4 nonzero coefficients (4 of them on the negatives of the roots 
+of e); primes in a denominator [], dividing every numerator [ 2 ], dividing some
+numerator [ 2, 3, 5, 7, 11 ]
+A1 < F4: divided powers of ad e: (ad e)^22 ne 0, denominators at the primes [ 2,
+3, 5, 7, 11 ]
+A1 < F4: divided powers of e on V_min: power 16 ne 0, denominators at the primes
+[ 2, 3, 5, 7, 11 ]
+A1 < F4: divided powers of ad f: (ad f)^22 ne 0, denominators at the primes []
+A1 < F4: divided powers of f on V_min: power 16 ne 0, denominators at the primes
+[]
+A1 < F4: the lattice with e, f is good at every prime outside [ 2, 3, 5, 7, 11 
+]; least prime of Liebeck-Seitz 13; consistent true (0.320 s)
+F4 p=13: reference with 16 orbits, mismatches with Stewart's table []
+F4 p=17: reference with 16 orbits, mismatches with Stewart's table []
+F4 p=19: reference with 16 orbits, mismatches with Stewart's table []
+F4 p=23: reference with 16 orbits, mismatches with Stewart's table []
+F4 p=29: reference with 16 orbits, mismatches with Stewart's table []
+F4 p=31: reference with 16 orbits, mismatches with Stewart's table []
+F4 p=37: reference with 16 orbits, mismatches with Stewart's table []
+F4 p=41: reference with 16 orbits, mismatches with Stewart's table []
+F4 p=43: reference with 16 orbits, mismatches with Stewart's table []
+F4 p=47: reference with 16 orbits, mismatches with Stewart's table []
+F4 p=53: reference with 16 orbits, mismatches with Stewart's table []
+F4 p=59: reference with 16 orbits, mismatches with Stewart's table []
+F4 p=61: reference with 16 orbits, mismatches with Stewart's table []
+F4 p=67: reference with 16 orbits, mismatches with Stewart's table []
+A1 < F4 p=13: 1 integral models (0.120 s)
+   solution 1, prime 1 of 1 over 13, nu = [ 0, 0, 0, 0 ], divided powers 
+integral true
+A1 < F4 p=13: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW F4 A1 p=13 | [ [2] ] | F4
+UROW F4 A1 p=13 | [ [2] ] | F4
+A1 < F4 p=17: 1 integral models (0.100 s)
+   solution 1, prime 1 of 1 over 17, nu = [ 0, 0, 0, 0 ], divided powers 
+integral true
+A1 < F4 p=17: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW F4 A1 p=17 | [ [2] ] | F4
+UROW F4 A1 p=17 | [ [2] ] | F4
+A1 < F4 p=19: 1 integral models (0.090 s)
+   solution 1, prime 1 of 1 over 19, nu = [ 0, 0, 0, 0 ], divided powers 
+integral true
+A1 < F4 p=19: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW F4 A1 p=19 | [ [2] ] | F4
+UROW F4 A1 p=19 | [ [2] ] | F4
+A1 < F4 p=23: 1 integral models (0.100 s)
+   solution 1, prime 1 of 1 over 23, nu = [ 0, 0, 0, 0 ], divided powers 
+integral true
+A1 < F4 p=23: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW F4 A1 p=23 | [ [2] ] | F4
+UROW F4 A1 p=23 | [ [2] ] | F4
+A1 < F4 p=29: 1 integral models (0.090 s)
+   solution 1, prime 1 of 1 over 29, nu = [ 0, 0, 0, 0 ], divided powers 
+integral true
+A1 < F4 p=29: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW F4 A1 p=29 | [ [2] ] | F4
+UROW F4 A1 p=29 | [ [2] ] | F4
+A1 < F4 p=31: 1 integral models (0.100 s)
+   solution 1, prime 1 of 1 over 31, nu = [ 0, 0, 0, 0 ], divided powers 
+integral true
+A1 < F4 p=31: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW F4 A1 p=31 | [ [2] ] | F4
+UROW F4 A1 p=31 | [ [2] ] | F4
+A1 < F4 p=37: 1 integral models (0.100 s)
+   solution 1, prime 1 of 1 over 37, nu = [ 0, 0, 0, 0 ], divided powers 
+integral true
+A1 < F4 p=37: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW F4 A1 p=37 | [ [2] ] | F4
+UROW F4 A1 p=37 | [ [2] ] | F4
+A1 < F4 p=41: 1 integral models (0.090 s)
+   solution 1, prime 1 of 1 over 41, nu = [ 0, 0, 0, 0 ], divided powers 
+integral true
+A1 < F4 p=41: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW F4 A1 p=41 | [ [2] ] | F4
+UROW F4 A1 p=41 | [ [2] ] | F4
+A1 < F4 p=43: 1 integral models (0.090 s)
+   solution 1, prime 1 of 1 over 43, nu = [ 0, 0, 0, 0 ], divided powers 
+integral true
+A1 < F4 p=43: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW F4 A1 p=43 | [ [2] ] | F4
+UROW F4 A1 p=43 | [ [2] ] | F4
+A1 < F4 p=47: 1 integral models (0.100 s)
+   solution 1, prime 1 of 1 over 47, nu = [ 0, 0, 0, 0 ], divided powers 
+integral true
+A1 < F4 p=47: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW F4 A1 p=47 | [ [2] ] | F4
+UROW F4 A1 p=47 | [ [2] ] | F4
+A1 < F4 p=53: 1 integral models (0.090 s)
+   solution 1, prime 1 of 1 over 53, nu = [ 0, 0, 0, 0 ], divided powers 
+integral true
+A1 < F4 p=53: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW F4 A1 p=53 | [ [2] ] | F4
+UROW F4 A1 p=53 | [ [2] ] | F4
+A1 < F4 p=59: 1 integral models (0.090 s)
+   solution 1, prime 1 of 1 over 59, nu = [ 0, 0, 0, 0 ], divided powers 
+integral true
+A1 < F4 p=59: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW F4 A1 p=59 | [ [2] ] | F4
+UROW F4 A1 p=59 | [ [2] ] | F4
+A1 < F4 p=61: 1 integral models (0.100 s)
+   solution 1, prime 1 of 1 over 61, nu = [ 0, 0, 0, 0 ], divided powers 
+integral true
+A1 < F4 p=61: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW F4 A1 p=61 | [ [2] ] | F4
+UROW F4 A1 p=61 | [ [2] ] | F4
+A1 < F4 p=67: 1 integral models (0.090 s)
+   solution 1, prime 1 of 1 over 67, nu = [ 0, 0, 0, 0 ], divided powers 
+integral true
+A1 < F4 p=67: all models give the same nilpotent fusion true, the same unipotent
+fusion true
+ROW F4 A1 p=67 | [ [2] ] | F4
+UROW F4 A1 p=67 | [ [2] ] | F4
+A1[p>=17] < E7 (E7(a1)): e = Stewart's representative of E7(a1), h = [ 26, 37, 
+50, 72, 57, 40, 21 ] in the simple coroots; labelled diagram 2220222; dim g(0) =
+9, dim g(2) = 9, dim C(e) = 9
+A1[p>=17] < E7: Lie(G) restricts as W(26) + W(22) + W(18) + W(16) + W(14) + 
+W(10)^2 + W(6) + W(2); largest weight 26; no trivial composition factor for p >=
+17 (no W(0), largest weight less than 2p - 2): true; equal to the table of 
+Thomas: true
+A1[p>=17] < E7: V_min restricts as W(21) + W(15) + W(11) + W(5); equal to the 
+table of Thomas: true
+A1[p>=17] < E7: f has 9 nonzero coefficients (7 of them on the negatives of the 
+roots of e); primes in a denominator [], dividing every numerator [], dividing 
+some numerator [ 2, 3, 5, 7, 13, 19, 37 ]
+A1[p>=17] < E7: divided powers of ad e: (ad e)^26 ne 0, denominators at the 
+primes [ 2, 3, 5, 7, 11, 13 ]
+A1[p>=17] < E7: divided powers of e on V_min: power 21 ne 0, denominators at the
+primes [ 2, 3, 5, 7, 11, 13 ]
+A1[p>=17] < E7: divided powers of ad f: (ad f)^26 ne 0, denominators at the 
+primes []
+A1[p>=17] < E7: divided powers of f on V_min: power 21 ne 0, denominators at the
+primes []
+A1[p>=17] < E7: the lattice with e, f is good at every prime outside [ 2, 3, 5, 
+7, 11, 13 ]; least prime of Liebeck-Seitz 17; consistent true (15.880 s)
+E7 p=17: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=19: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=23: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=29: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=31: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=37: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=41: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=43: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=47: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=53: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=59: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=61: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=67: reference with 45 orbits, mismatches with Stewart's table []
+A1[p>=17] < E7 p=17: 1 integral models (1.700 s)
+   solution 1, prime 1 of 1 over 17, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=17] < E7 p=17: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=17] p=17 | [ [2] ] | E7(a1)
+UROW E7 A1[p>=17] p=17 | [ [2] ] | E7(a1)
+A1[p>=17] < E7 p=19: 1 integral models (1.370 s)
+   solution 1, prime 1 of 1 over 19, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=17] < E7 p=19: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=17] p=19 | [ [2] ] | E7(a1)
+UROW E7 A1[p>=17] p=19 | [ [2] ] | E7(a1)
+A1[p>=17] < E7 p=23: 1 integral models (1.840 s)
+   solution 1, prime 1 of 1 over 23, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=17] < E7 p=23: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=17] p=23 | [ [2] ] | E7(a1)
+UROW E7 A1[p>=17] p=23 | [ [2] ] | E7(a1)
+A1[p>=17] < E7 p=29: 1 integral models (1.940 s)
+   solution 1, prime 1 of 1 over 29, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=17] < E7 p=29: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=17] p=29 | [ [2] ] | E7(a1)
+UROW E7 A1[p>=17] p=29 | [ [2] ] | E7(a1)
+A1[p>=17] < E7 p=31: 1 integral models (1.940 s)
+   solution 1, prime 1 of 1 over 31, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=17] < E7 p=31: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=17] p=31 | [ [2] ] | E7(a1)
+UROW E7 A1[p>=17] p=31 | [ [2] ] | E7(a1)
+A1[p>=17] < E7 p=37: 1 integral models (1.500 s)
+   solution 1, prime 1 of 1 over 37, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=17] < E7 p=37: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=17] p=37 | [ [2] ] | E7(a1)
+UROW E7 A1[p>=17] p=37 | [ [2] ] | E7(a1)
+A1[p>=17] < E7 p=41: 1 integral models (1.550 s)
+   solution 1, prime 1 of 1 over 41, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=17] < E7 p=41: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=17] p=41 | [ [2] ] | E7(a1)
+UROW E7 A1[p>=17] p=41 | [ [2] ] | E7(a1)
+A1[p>=17] < E7 p=43: 1 integral models (1.920 s)
+   solution 1, prime 1 of 1 over 43, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=17] < E7 p=43: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=17] p=43 | [ [2] ] | E7(a1)
+UROW E7 A1[p>=17] p=43 | [ [2] ] | E7(a1)
+A1[p>=17] < E7 p=47: 1 integral models (1.820 s)
+   solution 1, prime 1 of 1 over 47, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=17] < E7 p=47: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=17] p=47 | [ [2] ] | E7(a1)
+UROW E7 A1[p>=17] p=47 | [ [2] ] | E7(a1)
+A1[p>=17] < E7 p=53: 1 integral models (1.370 s)
+   solution 1, prime 1 of 1 over 53, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=17] < E7 p=53: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=17] p=53 | [ [2] ] | E7(a1)
+UROW E7 A1[p>=17] p=53 | [ [2] ] | E7(a1)
+A1[p>=17] < E7 p=59: 1 integral models (1.810 s)
+   solution 1, prime 1 of 1 over 59, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=17] < E7 p=59: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=17] p=59 | [ [2] ] | E7(a1)
+UROW E7 A1[p>=17] p=59 | [ [2] ] | E7(a1)
+A1[p>=17] < E7 p=61: 1 integral models (1.930 s)
+   solution 1, prime 1 of 1 over 61, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=17] < E7 p=61: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=17] p=61 | [ [2] ] | E7(a1)
+UROW E7 A1[p>=17] p=61 | [ [2] ] | E7(a1)
+A1[p>=17] < E7 p=67: 1 integral models (1.860 s)
+   solution 1, prime 1 of 1 over 67, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=17] < E7 p=67: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=17] p=67 | [ [2] ] | E7(a1)
+UROW E7 A1[p>=17] p=67 | [ [2] ] | E7(a1)
+A1[p>=19] < E7 (E7): e = Stewart's representative of E7, h = [ 34, 49, 66, 96, 
+75, 52, 27 ] in the simple coroots; labelled diagram 2222222; dim g(0) = 7, dim 
+g(2) = 7, dim C(e) = 7
+A1[p>=19] < E7: Lie(G) restricts as W(34) + W(26) + W(22) + W(18) + W(14) + 
+W(10) + W(2); largest weight 34; no trivial composition factor for p >= 19 (no 
+W(0), largest weight less than 2p - 2): true; equal to the table of Thomas: true
+A1[p>=19] < E7: V_min restricts as W(27) + W(17) + W(9); equal to the table of 
+Thomas: true
+A1[p>=19] < E7: f has 7 nonzero coefficients (7 of them on the negatives of the 
+roots of e); primes in a denominator [], dividing every numerator [], dividing 
+some numerator [ 2, 3, 5, 7, 11, 13, 17 ]
+A1[p>=19] < E7: divided powers of ad e: (ad e)^34 ne 0, denominators at the 
+primes [ 2, 3, 5, 7, 11, 13, 17 ]
+A1[p>=19] < E7: divided powers of e on V_min: power 27 ne 0, denominators at the
+primes [ 2, 3, 5, 7, 11, 13, 17 ]
+A1[p>=19] < E7: divided powers of ad f: (ad f)^34 ne 0, denominators at the 
+primes []
+A1[p>=19] < E7: divided powers of f on V_min: power 27 ne 0, denominators at the
+primes []
+A1[p>=19] < E7: the lattice with e, f is good at every prime outside [ 2, 3, 5, 
+7, 11, 13, 17 ]; least prime of Liebeck-Seitz 19; consistent true (15.890 s)
+E7 p=19: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=23: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=29: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=31: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=37: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=41: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=43: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=47: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=53: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=59: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=61: reference with 45 orbits, mismatches with Stewart's table []
+E7 p=67: reference with 45 orbits, mismatches with Stewart's table []
+A1[p>=19] < E7 p=19: 1 integral models (1.870 s)
+   solution 1, prime 1 of 1 over 19, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=19] < E7 p=19: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=19] p=19 | [ [2] ] | E7
+UROW E7 A1[p>=19] p=19 | [ [2] ] | E7
+A1[p>=19] < E7 p=23: 1 integral models (1.400 s)
+   solution 1, prime 1 of 1 over 23, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=19] < E7 p=23: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=19] p=23 | [ [2] ] | E7
+UROW E7 A1[p>=19] p=23 | [ [2] ] | E7
+A1[p>=19] < E7 p=29: 1 integral models (1.840 s)
+   solution 1, prime 1 of 1 over 29, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=19] < E7 p=29: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=19] p=29 | [ [2] ] | E7
+UROW E7 A1[p>=19] p=29 | [ [2] ] | E7
+A1[p>=19] < E7 p=31: 1 integral models (1.990 s)
+   solution 1, prime 1 of 1 over 31, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=19] < E7 p=31: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=19] p=31 | [ [2] ] | E7
+UROW E7 A1[p>=19] p=31 | [ [2] ] | E7
+A1[p>=19] < E7 p=37: 1 integral models (2.000 s)
+   solution 1, prime 1 of 1 over 37, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=19] < E7 p=37: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=19] p=37 | [ [2] ] | E7
+UROW E7 A1[p>=19] p=37 | [ [2] ] | E7
+A1[p>=19] < E7 p=41: 1 integral models (1.610 s)
+   solution 1, prime 1 of 1 over 41, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=19] < E7 p=41: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=19] p=41 | [ [2] ] | E7
+UROW E7 A1[p>=19] p=41 | [ [2] ] | E7
+A1[p>=19] < E7 p=43: 1 integral models (1.600 s)
+   solution 1, prime 1 of 1 over 43, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=19] < E7 p=43: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=19] p=43 | [ [2] ] | E7
+UROW E7 A1[p>=19] p=43 | [ [2] ] | E7
+A1[p>=19] < E7 p=47: 1 integral models (2.000 s)
+   solution 1, prime 1 of 1 over 47, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=19] < E7 p=47: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=19] p=47 | [ [2] ] | E7
+UROW E7 A1[p>=19] p=47 | [ [2] ] | E7
+A1[p>=19] < E7 p=53: 1 integral models (1.830 s)
+   solution 1, prime 1 of 1 over 53, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=19] < E7 p=53: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=19] p=53 | [ [2] ] | E7
+UROW E7 A1[p>=19] p=53 | [ [2] ] | E7
+A1[p>=19] < E7 p=59: 1 integral models (1.420 s)
+   solution 1, prime 1 of 1 over 59, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=19] < E7 p=59: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=19] p=59 | [ [2] ] | E7
+UROW E7 A1[p>=19] p=59 | [ [2] ] | E7
+A1[p>=19] < E7 p=61: 1 integral models (1.930 s)
+   solution 1, prime 1 of 1 over 61, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=19] < E7 p=61: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=19] p=61 | [ [2] ] | E7
+UROW E7 A1[p>=19] p=61 | [ [2] ] | E7
+A1[p>=19] < E7 p=67: 1 integral models (1.990 s)
+   solution 1, prime 1 of 1 over 67, nu = [ 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=19] < E7 p=67: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E7 A1[p>=19] p=67 | [ [2] ] | E7
+UROW E7 A1[p>=19] p=67 | [ [2] ] | E7
+A1[p>=23] < E8 (E8(a2)): e = Stewart's representative of E8(a2), h = [ 60, 88, 
+118, 174, 142, 108, 74, 38 ] in the simple coroots; labelled diagram 22202022; 
+dim g(0) = 12, dim g(2) = 12, dim C(e) = 12
+A1[p>=23] < E8: Lie(G) restricts as W(38) + W(34) + W(28) + W(26) + W(22)^2 + 
+W(18) + W(16) + W(14) + W(10) + W(6) + W(2); largest weight 38; no trivial 
+composition factor for p >= 23 (no W(0), largest weight less than 2p - 2): true;
+equal to the table of Thomas: true
+A1[p>=23] < E8: f has 11 nonzero coefficients (8 of them on the negatives of the
+roots of e); primes in a denominator [], dividing every numerator [ 2 ], 
+dividing some numerator [ 2, 3, 5, 11, 17, 19, 37, 59 ]
+A1[p>=23] < E8: divided powers of ad e: (ad e)^38 ne 0, denominators at the 
+primes [ 2, 3, 5, 7, 11, 13, 17, 19 ]
+A1[p>=23] < E8: divided powers of ad f: (ad f)^38 ne 0, denominators at the 
+primes []
+A1[p>=23] < E8: the lattice with e, f is good at every prime outside [ 2, 3, 5, 
+7, 11, 13, 17, 19 ]; least prime of Liebeck-Seitz 23; consistent true (5.020 s)
+E8 p=23: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=29: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=31: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=37: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=41: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=43: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=47: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=53: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=59: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=61: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=67: reference with 70 orbits, mismatches with Stewart's table []
+A1[p>=23] < E8 p=23: 1 integral models (10.480 s)
+   solution 1, prime 1 of 1 over 23, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=23] < E8 p=23: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=23] p=23 | [ [2] ] | E8(a2)
+UROW E8 A1[p>=23] p=23 | [ [2] ] | E8(a2)
+A1[p>=23] < E8 p=29: 1 integral models (10.870 s)
+   solution 1, prime 1 of 1 over 29, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=23] < E8 p=29: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=23] p=29 | [ [2] ] | E8(a2)
+UROW E8 A1[p>=23] p=29 | [ [2] ] | E8(a2)
+A1[p>=23] < E8 p=31: 1 integral models (9.620 s)
+   solution 1, prime 1 of 1 over 31, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=23] < E8 p=31: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=23] p=31 | [ [2] ] | E8(a2)
+UROW E8 A1[p>=23] p=31 | [ [2] ] | E8(a2)
+A1[p>=23] < E8 p=37: 1 integral models (9.580 s)
+   solution 1, prime 1 of 1 over 37, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=23] < E8 p=37: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=23] p=37 | [ [2] ] | E8(a2)
+UROW E8 A1[p>=23] p=37 | [ [2] ] | E8(a2)
+A1[p>=23] < E8 p=41: 1 integral models (10.440 s)
+   solution 1, prime 1 of 1 over 41, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=23] < E8 p=41: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=23] p=41 | [ [2] ] | E8(a2)
+UROW E8 A1[p>=23] p=41 | [ [2] ] | E8(a2)
+A1[p>=23] < E8 p=43: 1 integral models (9.680 s)
+   solution 1, prime 1 of 1 over 43, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=23] < E8 p=43: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=23] p=43 | [ [2] ] | E8(a2)
+UROW E8 A1[p>=23] p=43 | [ [2] ] | E8(a2)
+A1[p>=23] < E8 p=47: 1 integral models (10.550 s)
+   solution 1, prime 1 of 1 over 47, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=23] < E8 p=47: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=23] p=47 | [ [2] ] | E8(a2)
+UROW E8 A1[p>=23] p=47 | [ [2] ] | E8(a2)
+A1[p>=23] < E8 p=53: 1 integral models (10.330 s)
+   solution 1, prime 1 of 1 over 53, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=23] < E8 p=53: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=23] p=53 | [ [2] ] | E8(a2)
+UROW E8 A1[p>=23] p=53 | [ [2] ] | E8(a2)
+A1[p>=23] < E8 p=59: 1 integral models (9.660 s)
+   solution 1, prime 1 of 1 over 59, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=23] < E8 p=59: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=23] p=59 | [ [2] ] | E8(a2)
+UROW E8 A1[p>=23] p=59 | [ [2] ] | E8(a2)
+A1[p>=23] < E8 p=61: 1 integral models (8.900 s)
+   solution 1, prime 1 of 1 over 61, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=23] < E8 p=61: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=23] p=61 | [ [2] ] | E8(a2)
+UROW E8 A1[p>=23] p=61 | [ [2] ] | E8(a2)
+A1[p>=23] < E8 p=67: 1 integral models (8.880 s)
+   solution 1, prime 1 of 1 over 67, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=23] < E8 p=67: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=23] p=67 | [ [2] ] | E8(a2)
+UROW E8 A1[p>=23] p=67 | [ [2] ] | E8(a2)
+A1[p>=29] < E8 (E8(a1)): e = Stewart's representative of E8(a1), h = [ 72, 106, 
+142, 210, 172, 132, 90, 46 ] in the simple coroots; labelled diagram 22202222; 
+dim g(0) = 10, dim g(2) = 10, dim C(e) = 10
+A1[p>=29] < E8: Lie(G) restricts as W(46) + W(38) + W(34) + W(28) + W(26) + 
+W(22) + W(18) + W(14) + W(10) + W(2); largest weight 46; no trivial composition 
+factor for p >= 29 (no W(0), largest weight less than 2p - 2): true; equal to 
+the table of Thomas: true
+A1[p>=29] < E8: f has 10 nonzero coefficients (8 of them on the negatives of the
+roots of e); primes in a denominator [], dividing every numerator [ 2 ], 
+dividing some numerator [ 2, 3, 5, 11, 17, 19, 23, 43, 71 ]
+A1[p>=29] < E8: divided powers of ad e: (ad e)^46 ne 0, denominators at the 
+primes [ 2, 3, 5, 7, 11, 13, 17, 19, 23 ]
+A1[p>=29] < E8: divided powers of ad f: (ad f)^46 ne 0, denominators at the 
+primes []
+A1[p>=29] < E8: the lattice with e, f is good at every prime outside [ 2, 3, 5, 
+7, 11, 13, 17, 19, 23 ]; least prime of Liebeck-Seitz 29; consistent true (5.130
+s)
+E8 p=29: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=31: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=37: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=41: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=43: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=47: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=53: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=59: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=61: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=67: reference with 70 orbits, mismatches with Stewart's table []
+A1[p>=29] < E8 p=29: 1 integral models (11.250 s)
+   solution 1, prime 1 of 1 over 29, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=29] < E8 p=29: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=29] p=29 | [ [2] ] | E8(a1)
+UROW E8 A1[p>=29] p=29 | [ [2] ] | E8(a1)
+A1[p>=29] < E8 p=31: 1 integral models (10.480 s)
+   solution 1, prime 1 of 1 over 31, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=29] < E8 p=31: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=29] p=31 | [ [2] ] | E8(a1)
+UROW E8 A1[p>=29] p=31 | [ [2] ] | E8(a1)
+A1[p>=29] < E8 p=37: 1 integral models (10.270 s)
+   solution 1, prime 1 of 1 over 37, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=29] < E8 p=37: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=29] p=37 | [ [2] ] | E8(a1)
+UROW E8 A1[p>=29] p=37 | [ [2] ] | E8(a1)
+A1[p>=29] < E8 p=41: 1 integral models (9.720 s)
+   solution 1, prime 1 of 1 over 41, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=29] < E8 p=41: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=29] p=41 | [ [2] ] | E8(a1)
+UROW E8 A1[p>=29] p=41 | [ [2] ] | E8(a1)
+A1[p>=29] < E8 p=43: 1 integral models (10.370 s)
+   solution 1, prime 1 of 1 over 43, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=29] < E8 p=43: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=29] p=43 | [ [2] ] | E8(a1)
+UROW E8 A1[p>=29] p=43 | [ [2] ] | E8(a1)
+A1[p>=29] < E8 p=47: 1 integral models (10.100 s)
+   solution 1, prime 1 of 1 over 47, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=29] < E8 p=47: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=29] p=47 | [ [2] ] | E8(a1)
+UROW E8 A1[p>=29] p=47 | [ [2] ] | E8(a1)
+A1[p>=29] < E8 p=53: 1 integral models (10.710 s)
+   solution 1, prime 1 of 1 over 53, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=29] < E8 p=53: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=29] p=53 | [ [2] ] | E8(a1)
+UROW E8 A1[p>=29] p=53 | [ [2] ] | E8(a1)
+A1[p>=29] < E8 p=59: 1 integral models (10.490 s)
+   solution 1, prime 1 of 1 over 59, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=29] < E8 p=59: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=29] p=59 | [ [2] ] | E8(a1)
+UROW E8 A1[p>=29] p=59 | [ [2] ] | E8(a1)
+A1[p>=29] < E8 p=61: 1 integral models (9.860 s)
+   solution 1, prime 1 of 1 over 61, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=29] < E8 p=61: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=29] p=61 | [ [2] ] | E8(a1)
+UROW E8 A1[p>=29] p=61 | [ [2] ] | E8(a1)
+A1[p>=29] < E8 p=67: 1 integral models (9.040 s)
+   solution 1, prime 1 of 1 over 67, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=29] < E8 p=67: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=29] p=67 | [ [2] ] | E8(a1)
+UROW E8 A1[p>=29] p=67 | [ [2] ] | E8(a1)
+A1[p>=31] < E8 (E8): e = Stewart's representative of E8, h = [ 92, 136, 182, 
+270, 220, 168, 114, 58 ] in the simple coroots; labelled diagram 22222222; dim 
+g(0) = 8, dim g(2) = 8, dim C(e) = 8
+A1[p>=31] < E8: Lie(G) restricts as W(58) + W(46) + W(38) + W(34) + W(26) + 
+W(22) + W(14) + W(2); largest weight 58; no trivial composition factor for p >= 
+31 (no W(0), largest weight less than 2p - 2): true; equal to the table of 
+Thomas: true
+A1[p>=31] < E8: f has 8 nonzero coefficients (8 of them on the negatives of the 
+roots of e); primes in a denominator [], dividing every numerator [ 2 ], 
+dividing some numerator [ 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 ]
+A1[p>=31] < E8: divided powers of ad e: (ad e)^58 ne 0, denominators at the 
+primes [ 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 ]
+A1[p>=31] < E8: divided powers of ad f: (ad f)^58 ne 0, denominators at the 
+primes []
+A1[p>=31] < E8: the lattice with e, f is good at every prime outside [ 2, 3, 5, 
+7, 11, 13, 17, 19, 23, 29 ]; least prime of Liebeck-Seitz 31; consistent true 
+(5.250 s)
+E8 p=31: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=37: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=41: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=43: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=47: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=53: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=59: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=61: reference with 70 orbits, mismatches with Stewart's table []
+E8 p=67: reference with 70 orbits, mismatches with Stewart's table []
+A1[p>=31] < E8 p=31: 1 integral models (11.460 s)
+   solution 1, prime 1 of 1 over 31, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=31] < E8 p=31: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=31] p=31 | [ [2] ] | E8
+UROW E8 A1[p>=31] p=31 | [ [2] ] | E8
+A1[p>=31] < E8 p=37: 1 integral models (10.750 s)
+   solution 1, prime 1 of 1 over 37, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=31] < E8 p=37: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=31] p=37 | [ [2] ] | E8
+UROW E8 A1[p>=31] p=37 | [ [2] ] | E8
+A1[p>=31] < E8 p=41: 1 integral models (10.480 s)
+   solution 1, prime 1 of 1 over 41, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=31] < E8 p=41: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=31] p=41 | [ [2] ] | E8
+UROW E8 A1[p>=31] p=41 | [ [2] ] | E8
+A1[p>=31] < E8 p=43: 1 integral models (10.250 s)
+   solution 1, prime 1 of 1 over 43, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=31] < E8 p=43: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=31] p=43 | [ [2] ] | E8
+UROW E8 A1[p>=31] p=43 | [ [2] ] | E8
+A1[p>=31] < E8 p=47: 1 integral models (10.420 s)
+   solution 1, prime 1 of 1 over 47, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=31] < E8 p=47: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=31] p=47 | [ [2] ] | E8
+UROW E8 A1[p>=31] p=47 | [ [2] ] | E8
+A1[p>=31] < E8 p=53: 1 integral models (10.460 s)
+   solution 1, prime 1 of 1 over 53, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=31] < E8 p=53: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=31] p=53 | [ [2] ] | E8
+UROW E8 A1[p>=31] p=53 | [ [2] ] | E8
+A1[p>=31] < E8 p=59: 1 integral models (10.920 s)
+   solution 1, prime 1 of 1 over 59, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=31] < E8 p=59: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=31] p=59 | [ [2] ] | E8
+UROW E8 A1[p>=31] p=59 | [ [2] ] | E8
+A1[p>=31] < E8 p=61: 1 integral models (10.770 s)
+   solution 1, prime 1 of 1 over 61, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=31] < E8 p=61: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=31] p=61 | [ [2] ] | E8
+UROW E8 A1[p>=31] p=61 | [ [2] ] | E8
+A1[p>=31] < E8 p=67: 1 integral models (9.990 s)
+   solution 1, prime 1 of 1 over 67, nu = [ 0, 0, 0, 0, 0, 0, 0, 0 ], divided 
+powers integral true
+A1[p>=31] < E8 p=67: all models give the same nilpotent fusion true, the same 
+unipotent fusion true
+ROW E8 A1[p>=31] p=67 | [ [2] ] | E8
+UROW E8 A1[p>=31] p=67 | [ [2] ] | E8
