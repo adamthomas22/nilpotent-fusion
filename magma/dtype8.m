@@ -29,7 +29,8 @@
 //
 // The two classes with the same data on V are marked ' and '' : the one
 // marked ' meets the subalgebra A_(n-1) singled out by the caller (for
-// D8 < E8: the A7 that is a Levi subalgebra of E8; the other A7 lies in E7).
+// D8 < E8: the A7 that lies in a Levi subalgebra E7 of E8, as in Lawther 2009;
+// the other A7 is a Levi subalgebra of E8).
 
 // eps_i - eps_j (s = -1) or eps_i + eps_j (s = 1), i < j, in simple-root coordinates of D_n
 function NFDEps(n, i, j, s)

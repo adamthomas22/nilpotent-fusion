@@ -62,7 +62,9 @@ Running times on one core: $G_2$ and $F_4$ take about two minutes in all, and $E
 - `reference.m`: the invariants of each representative, and the check that they separate the orbits. Every driver builds this table at the start of a run.
 - `hesselink.m`: Hesselink's index function in characteristic 2.
 - `subgroups.m`: orbit representatives for the simple factors of $M$, and the fusion.
-- `dtype.m`, `dtype8.m`: factors of type $D_6$ and $D_8$, including the marks $'$ and $''$.
+- `dtype.m`, `dtype8.m`: factors of type $D_6$ and $D_8$.
+  - **$D_6$:** the two classes with the same label are numbered `#1` and `#2` in the output. The paper marks them $'$ or $''$ according to the mark of the class of $E_7$ containing them.
+  - **$D_8$:** the marks $'$ and $''$ are Lawther's (J. Algebra 322 (2009), Table 22: $(A_7)'$ lies in $E_6(a_1)$). They were changed to this on 1 December 2026.
 - `torus.m`: the embeddings of a maximal torus of $M$ in a maximal torus of $G$ with given weights.
 - `chevalley.m`: root elements of $L(M)$ from the relations of a Chevalley basis.
 - `nonregular.m`: the same when the torus of $M$ is not regular ($A_1A_2$ and $B_2$ in $E_8$).

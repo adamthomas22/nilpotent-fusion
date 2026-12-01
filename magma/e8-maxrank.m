@@ -57,10 +57,12 @@ if 5 in which then
         Append(~cnt, #[ v : v in Q`roots | Rank(Matrix(QQ, bs cat [ v ])) eq 7 ]);
     end for;
     assert Sort(cnt) eq [56, 126];
-    prime1 := cnt[1] eq 56 select 7 else 8;
+    // the classes marked ' meet the A7 that lies in a Levi subsystem E7 of E8, as in
+    // Lawther, J. Algebra 322 (2009), Table 22: (A7)' lies in E6(a1)
+    prime1 := cnt[1] eq 56 select 8 else 7;
     JD := NFInvariantForm(QD);
     DD := NFDSetup(QD, OwnUQ["D8"], JD, prime1);
-    printf "D8: the half-spin module in Lie(E8) has highest weight %o; the A7 containing alpha_%o of D8 is a Levi subsystem of E8, the other spans E7; nilpotent classes expected in odd characteristic: %o (%o s)\n",
+    printf "D8: the half-spin module in Lie(E8) has highest weight %o; the A7 containing alpha_%o of D8 spans E7 and its classes are marked ', the other is a Levi subsystem of E8; nilpotent classes expected in odd characteristic: %o (%o s)\n",
         hwE, prime1, NFTypeDCount(8), Cputime(t0);
 end if;
 

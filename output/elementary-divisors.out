@@ -1,5 +1,6 @@
 # elementary-divisors.m, Magma V2.29-10 (Ubuntu WSL), main batch 2026-12-01 10:51-10:56 UTC; the blocks ref:G2, ref:F4, G2F4:maxrank, G2:A1, F4:A1 rerun during the batch with the final program (earlier test runs of the same cases differed only in line wrapping).
 # One block per case (NF_ED_CASE); lines REF, TABLE, ROOTED, OWNED, ED, SUMMARY, ABOVE as described in the header of the program.
+# The block E8:max:5 (D8) was rerun on 1 December 2026, 11:30 UTC, after the D8 marks were changed to Lawther's (prime1 in elementary-divisors.m and e8-maxrank.m); with those marks exchanged it agrees with the earlier block.
 
 CASE ref:G2
 REF G2 G2 | c=0 | bad on V {2} | bad on Lie(G) {2,3,7} | V 7 | Lie(G) 11,3 | largest block 11 | 0.000 s
@@ -1055,8 +1056,8 @@ OWNED E8 D8 factor 1 | [9,3,2^2] | support [00001000,00000001,11000000,01100000,
 OWNED E8 D8 factor 1 | [9,3,1^4] | support [01000000,00000010,00000001,00110000,00001100,00000110] | bad primes on the own modules {2}
 OWNED E8 D8 factor 1 | [9,2^2,1^3] | support [10000000,00010000,00001000,00000100,00000010,00000001] | bad primes on the own modules {2}
 OWNED E8 D8 factor 1 | [9,1^7] | support [00010000,00001000,00000100,00000010,00000001] | bad primes on the own modules {2}
-OWNED E8 D8 factor 1 | [8^2]' | support [10000000,01000000,00100000,00010000,00001000,00000100,00000010] | bad primes on the own modules {}
-OWNED E8 D8 factor 1 | [8^2]'' | support [10000000,01000000,00100000,00010000,00001000,00000100,00000001] | bad primes on the own modules {}
+OWNED E8 D8 factor 1 | [8^2]' | support [10000000,01000000,00100000,00010000,00001000,00000100,00000001] | bad primes on the own modules {}
+OWNED E8 D8 factor 1 | [8^2]'' | support [10000000,01000000,00100000,00010000,00001000,00000100,00000010] | bad primes on the own modules {}
 OWNED E8 D8 factor 1 | [7^2,1^2] | support [10000000,01000000,00100000,00000100,00000001,00011000] | bad primes on the own modules {}
 OWNED E8 D8 factor 1 | [7,5,3,1] | support [00010000,00000100,11000000,01100000,00111000,00011100,00001101,00000111] | bad primes on the own modules {2}
 OWNED E8 D8 factor 1 | [7,5,2^2] | support [10000000,00100000,00000001,00011000,00001100,00000110,00000101] | bad primes on the own modules {2}
@@ -1070,8 +1071,8 @@ OWNED E8 D8 factor 1 | [7,2^4,1] | support [00001000,00000100,00000010,00000001,
 OWNED E8 D8 factor 1 | [7,2^2,1^5] | support [00000010,00000001,01100000,00110000,00001100] | bad primes on the own modules {2}
 OWNED E8 D8 factor 1 | [7,1^9] | support [00001000,00000100,00000010,00000001] | bad primes on the own modules {2}
 OWNED E8 D8 factor 1 | [6^2,3,1] | support [10000000,01000000,00100000,00010000,00001100,00000110,00000101] | bad primes on the own modules {2}
-OWNED E8 D8 factor 1 | [6^2,2^2]' | support [10000000,01000000,00100000,00010000,00001000,00000010] | bad primes on the own modules {}
-OWNED E8 D8 factor 1 | [6^2,2^2]'' | support [10000000,01000000,00100000,00010000,00001000,00000001] | bad primes on the own modules {}
+OWNED E8 D8 factor 1 | [6^2,2^2]' | support [10000000,01000000,00100000,00010000,00001000,00000001] | bad primes on the own modules {}
+OWNED E8 D8 factor 1 | [6^2,2^2]'' | support [10000000,01000000,00100000,00010000,00001000,00000010] | bad primes on the own modules {}
 OWNED E8 D8 factor 1 | [6^2,1^4] | support [00000010,00110000,00011000,00001100,00000101] | bad primes on the own modules {}
 OWNED E8 D8 factor 1 | [5^3,1] | support [10000000,01000000,00100000,00000010,00000001,00011000,00001100] | bad primes on the own modules {2}
 OWNED E8 D8 factor 1 | [5^2,3^2] | support [10000000,00001000,00000001,01100000,00110000,00000110] | bad primes on the own modules {}
@@ -1089,13 +1090,13 @@ OWNED E8 D8 factor 1 | [5,3,1^8] | support [00001000,00000001,00000110,00000101]
 OWNED E8 D8 factor 1 | [5,2^4,1^3] | support [00001000,11000000,01100000,00000110,00000101] | bad primes on the own modules {2}
 OWNED E8 D8 factor 1 | [5,2^2,1^7] | support [01000000,00000100,00000010,00000001] | bad primes on the own modules {2}
 OWNED E8 D8 factor 1 | [5,1^11] | support [00000010,00000001,00001100] | bad primes on the own modules {2}
-OWNED E8 D8 factor 1 | [4^4]' | support [10000000,01000000,00100000,00001000,00000100,00000010] | bad primes on the own modules {}
-OWNED E8 D8 factor 1 | [4^4]'' | support [10000000,01000000,00100000,00001000,00000100,00000001] | bad primes on the own modules {}
+OWNED E8 D8 factor 1 | [4^4]' | support [10000000,01000000,00100000,00001000,00000100,00000001] | bad primes on the own modules {}
+OWNED E8 D8 factor 1 | [4^4]'' | support [10000000,01000000,00100000,00001000,00000100,00000010] | bad primes on the own modules {}
 OWNED E8 D8 factor 1 | [4^2,3^2,1^2] | support [10000000,01000000,00000100,00000010,00011000] | bad primes on the own modules {}
 OWNED E8 D8 factor 1 | [4^2,3,2^2,1] | support [10000000,01000000,00000010,00000001,00110000,00011000] | bad primes on the own modules {2}
 OWNED E8 D8 factor 1 | [4^2,3,1^5] | support [10000000,01000000,00100000,00000010,00000001] | bad primes on the own modules {2}
-OWNED E8 D8 factor 1 | [4^2,2^4]' | support [10000000,01000000,00100000,00001000,00000010] | bad primes on the own modules {}
-OWNED E8 D8 factor 1 | [4^2,2^4]'' | support [10000000,01000000,00100000,00001000,00000001] | bad primes on the own modules {}
+OWNED E8 D8 factor 1 | [4^2,2^4]' | support [10000000,01000000,00100000,00001000,00000001] | bad primes on the own modules {}
+OWNED E8 D8 factor 1 | [4^2,2^4]'' | support [10000000,01000000,00100000,00001000,00000010] | bad primes on the own modules {}
 OWNED E8 D8 factor 1 | [4^2,2^2,1^4] | support [10000000,01000000,00100000,00000010] | bad primes on the own modules {}
 OWNED E8 D8 factor 1 | [4^2,1^8] | support [00010000,00001000,01100000] | bad primes on the own modules {}
 OWNED E8 D8 factor 1 | [3^5,1] | support [10000000,00001000,00000010,00000001,01100000,00110000] | bad primes on the own modules {2}
@@ -1110,44 +1111,44 @@ OWNED E8 D8 factor 1 | [3,2^6,1] | support [10000000,00100000,00001100,00000110,
 OWNED E8 D8 factor 1 | [3,2^4,1^5] | support [10000000,00010000,00000110,00000101] | bad primes on the own modules {2}
 OWNED E8 D8 factor 1 | [3,2^2,1^9] | support [11000000,00000110,00000101] | bad primes on the own modules {2}
 OWNED E8 D8 factor 1 | [3,1^13] | support [00000010,00000001] | bad primes on the own modules {2}
-OWNED E8 D8 factor 1 | [2^8]' | support [10000000,00100000,00001000,00000010] | bad primes on the own modules {}
-OWNED E8 D8 factor 1 | [2^8]'' | support [10000000,00100000,00001000,00000001] | bad primes on the own modules {}
+OWNED E8 D8 factor 1 | [2^8]' | support [10000000,00100000,00001000,00000001] | bad primes on the own modules {}
+OWNED E8 D8 factor 1 | [2^8]'' | support [10000000,00100000,00001000,00000010] | bad primes on the own modules {}
 OWNED E8 D8 factor 1 | [2^6,1^4] | support [01000000,00001100,00000110] | bad primes on the own modules {}
 OWNED E8 D8 factor 1 | [2^4,1^8] | support [10000000,00000101] | bad primes on the own modules {}
 OWNED E8 D8 factor 1 | [2^2,1^12] | support [01100000] | bad primes on the own modules {}
-ED E8 D8 | [ [15,1] ] | bad on V {2,3,5,7,13,17,19,23} | bad on Lie(G) {2,3,5,7,13,17,19,23} | denominators {} | V 29,27,23^2,19^2,17,15^3,11^2,9,7,5,3 | Lie(G) 29,27,23^2,19^2,17,15^3,11^2,9,7,5,3 | char 0 E8(a4) | table p=31 E8(a4) | agree true | above 31 {}, forced {} | 0.150 s
-ED E8 D8 | [ [13,3] ] | bad on V {2,3,5,7,11,13,17,19} | bad on Lie(G) {2,3,5,7,11,13,17,19} | denominators {} | V 23^2,21,19,17,15^3,13^2,11^4,9,7,5,3^3 | Lie(G) 23^2,21,19,17,15^3,13^2,11^4,9,7,5,3^3 | char 0 E8(a5) | table p=31 E8(a5) | agree true | above 31 {}, forced {} | 0.090 s
-ED E8 D8 | [ [13,1^3] ] | bad on V {2,7,11,13,17,19} | bad on Lie(G) {2,7,11,13,17,19} | denominators {} | V 23,22^2,19,16^2,15,13^3,12^2,11,10^2,7,4^2,3,1^3 | Lie(G) 23,22^2,19,16^2,15,13^3,12^2,11,10^2,7,4^2,3,1^3 | char 0 D7 | table p=31 D7 | agree true | above 31 {}, forced {} | 0.060 s
-ED E8 D8 | [ [11,5] ] | bad on V {2,3,5,7,11,13,17} | bad on Lie(G) {2,3,5,7,11,13,17} | denominators {} | V 19^2,17,15^3,13^3,11^3,9^3,7^5,5,3^3 | Lie(G) 19^2,17,15^3,13^3,11^3,9^3,7^5,5,3^3 | char 0 E8(a6) | table p=31 E8(a6) | agree true | above 31 {}, forced {} | 0.070 s
-ED E8 D8 | [ [11,3,1^2] ] | bad on V {2,3,5,11,13,17} | bad on Lie(G) {2,3,5,11,13,17} | denominators {} | V 19,17^2,15^3,13,11^6,9^3,7^3,5^2,3^4,1 | Lie(G) 19,17^2,15^3,13,11^6,9^3,7^3,5^2,3^4,1 | char 0 D7(a1) | table p=31 D7(a1) | agree true | above 31 {}, forced {} | 0.040 s
+ED E8 D8 | [ [15,1] ] | bad on V {2,3,5,7,13,17,19,23} | bad on Lie(G) {2,3,5,7,13,17,19,23} | denominators {} | V 29,27,23^2,19^2,17,15^3,11^2,9,7,5,3 | Lie(G) 29,27,23^2,19^2,17,15^3,11^2,9,7,5,3 | char 0 E8(a4) | table p=31 E8(a4) | agree true | above 31 {}, forced {} | 0.160 s
+ED E8 D8 | [ [13,3] ] | bad on V {2,3,5,7,11,13,17,19} | bad on Lie(G) {2,3,5,7,11,13,17,19} | denominators {} | V 23^2,21,19,17,15^3,13^2,11^4,9,7,5,3^3 | Lie(G) 23^2,21,19,17,15^3,13^2,11^4,9,7,5,3^3 | char 0 E8(a5) | table p=31 E8(a5) | agree true | above 31 {}, forced {} | 0.110 s
+ED E8 D8 | [ [13,1^3] ] | bad on V {2,7,11,13,17,19} | bad on Lie(G) {2,7,11,13,17,19} | denominators {} | V 23,22^2,19,16^2,15,13^3,12^2,11,10^2,7,4^2,3,1^3 | Lie(G) 23,22^2,19,16^2,15,13^3,12^2,11,10^2,7,4^2,3,1^3 | char 0 D7 | table p=31 D7 | agree true | above 31 {}, forced {} | 0.070 s
+ED E8 D8 | [ [11,5] ] | bad on V {2,3,5,7,11,13,17} | bad on Lie(G) {2,3,5,7,11,13,17} | denominators {} | V 19^2,17,15^3,13^3,11^3,9^3,7^5,5,3^3 | Lie(G) 19^2,17,15^3,13^3,11^3,9^3,7^5,5,3^3 | char 0 E8(a6) | table p=31 E8(a6) | agree true | above 31 {}, forced {} | 0.060 s
+ED E8 D8 | [ [11,3,1^2] ] | bad on V {2,3,5,11,13,17} | bad on Lie(G) {2,3,5,11,13,17} | denominators {} | V 19,17^2,15^3,13,11^6,9^3,7^3,5^2,3^4,1 | Lie(G) 19,17^2,15^3,13,11^6,9^3,7^3,5^2,3^4,1 | char 0 D7(a1) | table p=31 D7(a1) | agree true | above 31 {}, forced {} | 0.050 s
 ED E8 D8 | [ [11,2^2,1] ] | bad on V {2,3,5,11,13,17} | bad on Lie(G) {2,3,5,11,13,17} | denominators {} | V 19,17,16^2,15^2,12^2,11^3,10^4,9,7^2,6^2,5,3^2,2^2,1^3 | Lie(G) 19,17,16^2,15^2,12^2,11^3,10^4,9,7^2,6^2,5,3^2,2^2,1^3 | char 0 E7(a3) | table p=31 E7(a3) | agree true | above 31 {}, forced {} | 0.030 s
-ED E8 D8 | [ [11,1^5] ] | bad on V {2,3,5,11,13,17} | bad on Lie(G) {2,3,5,11,13,17} | denominators {} | V 19,16^4,15,11^6,10^4,7,6^4,3,1^10 | Lie(G) 19,16^4,15,11^6,10^4,7,6^4,3,1^10 | char 0 D6 | table p=31 D6 | agree true | above 31 {}, forced {} | 0.030 s
+ED E8 D8 | [ [11,1^5] ] | bad on V {2,3,5,11,13,17} | bad on Lie(G) {2,3,5,11,13,17} | denominators {} | V 19,16^4,15,11^6,10^4,7,6^4,3,1^10 | Lie(G) 19,16^4,15,11^6,10^4,7,6^4,3,1^10 | char 0 D6 | table p=31 D6 | agree true | above 31 {}, forced {} | 0.050 s
 ED E8 D8 | [ [9,7] ] | bad on V {2,3,5,7,11,13} | bad on Lie(G) {2,3,5,7,11,13} | denominators {} | V 17,15^3,13^2,11^6,9^3,7^5,5^4,3^4 | Lie(G) 17,15^3,13^2,11^6,9^3,7^5,5^4,3^4 | char 0 E8(b6) | table p=31 E8(b6) | agree true | above 31 {}, forced {} | 0.040 s
 ED E8 D8 | [ [9,5,1^2] ] | bad on V {2,3,5,7,11,13} | bad on Lie(G) {2,3,5,7,11,13} | denominators {} | V 15,14^2,13,12^2,11^2,10^2,9^3,8^4,7^3,6^2,5^3,4^2,3^2,2^2,1 | Lie(G) 15,14^2,13,12^2,11^2,10^2,9^3,8^4,7^3,6^2,5^3,4^2,3^2,2^2,1 | char 0 D7(a2) | table p=31 D7(a2) | agree true | above 31 {}, forced {} | 0.020 s
 ED E8 D8 | [ [9,3^2,1] ] | bad on V {2,3,5,11,13} | bad on Lie(G) {2,3,5,11,13} | denominators {} | V 15,13^2,11^7,9^5,7^5,5^5,3^8,1 | Lie(G) 15,13^2,11^7,9^5,7^5,5^5,3^8,1 | char 0 D5+A2 | table p=31 D5+A2 | agree true | above 31 {}, forced {} | 0.020 s
-ED E8 D8 | [ [9,3,2^2] ] | bad on V {2,3,5,11,13} | bad on Lie(G) {2,3,5,11,13} | denominators {} | V 15,13,12^2,11^4,10^4,9^2,8^2,7^3,6^2,5^2,4^4,3^4,2^2,1^3 | Lie(G) 15,13,12^2,11^4,10^4,9^2,8^2,7^3,6^2,5^2,4^4,3^4,2^2,1^3 | char 0 E7(a4) | table p=31 E7(a4) | agree true | above 31 {}, forced {} | 0.040 s
+ED E8 D8 | [ [9,3,2^2] ] | bad on V {2,3,5,11,13} | bad on Lie(G) {2,3,5,11,13} | denominators {} | V 15,13,12^2,11^4,10^4,9^2,8^2,7^3,6^2,5^2,4^4,3^4,2^2,1^3 | Lie(G) 15,13,12^2,11^4,10^4,9^2,8^2,7^3,6^2,5^2,4^4,3^4,2^2,1^3 | char 0 E7(a4) | table p=31 E7(a4) | agree true | above 31 {}, forced {} | 0.050 s
 ED E8 D8 | [ [9,3,1^4] ] | bad on V {2,3,5,11,13} | bad on Lie(G) {2,3,5,11,13} | denominators {} | V 15,12^4,11^2,10^4,9^5,7^2,6^4,4^4,3^6,1^6 | Lie(G) 15,12^4,11^2,10^4,9^5,7^2,6^4,4^4,3^6,1^6 | char 0 D6(a1) | table p=31 D6(a1) | agree true | above 31 {}, forced {} | 0.010 s
 ED E8 D8 | [ [9,2^2,1^3] ] | bad on V {2,3,5,11,13} | bad on Lie(G) {2,3,5,11,13} | denominators {} | V 15,12^2,11^5,10^4,9^3,8^2,7,6^2,5^4,4^2,3^2,2^6,1^6 | Lie(G) 15,12^2,11^5,10^4,9^3,8^2,7,6^2,5^4,4^2,3^2,2^6,1^6 | char 0 D5+A1 | table p=31 D5+A1 | agree true | above 31 {}, forced {} | 0.010 s
-ED E8 D8 | [ [9,1^7] ] | bad on V {2,3,5,11,13} | bad on Lie(G) {2,3,5,11,13} | denominators {} | V 15,11^9,9^7,7,5^8,3,1^21 | Lie(G) 15,11^9,9^7,7,5^8,3,1^21 | char 0 D5 | table p=31 D5 | agree true | above 31 {}, forced {} | 0.010 s
-ED E8 D8 | [ [8^2]' ] | bad on V {2,3,5,7,11,13} | bad on Lie(G) {2,3,5,7,11,13} | denominators {} | V 16^2,15,13^3,12^2,11,10^2,9^3,8^4,7,6^2,5^3,4^2,3,1^3 | Lie(G) 16^2,15,13^3,12^2,11,10^2,9^3,8^4,7,6^2,5^3,4^2,3,1^3 | char 0 A7 | table p=31 A7 | agree true | above 31 {}, forced {} | 0.030 s
-ED E8 D8 | [ [8^2]'' ] | bad on V {2,3,5,7,11,13} | bad on Lie(G) {2,3,5,7,11,13} | denominators {} | V 17,15,13^6,11^2,9^7,7,5^7,3,1^8 | Lie(G) 17,15,13^6,11^2,9^7,7,5^7,3,1^8 | char 0 E6(a1) | table p=31 E6(a1) | agree true | above 31 {}, forced {} | 0.030 s
+ED E8 D8 | [ [9,1^7] ] | bad on V {2,3,5,11,13} | bad on Lie(G) {2,3,5,11,13} | denominators {} | V 15,11^9,9^7,7,5^8,3,1^21 | Lie(G) 15,11^9,9^7,7,5^8,3,1^21 | char 0 D5 | table p=31 D5 | agree true | above 31 {}, forced {} | 0.020 s
+ED E8 D8 | [ [8^2]' ] | bad on V {2,3,5,7,11,13} | bad on Lie(G) {2,3,5,7,11,13} | denominators {} | V 17,15,13^6,11^2,9^7,7,5^7,3,1^8 | Lie(G) 17,15,13^6,11^2,9^7,7,5^7,3,1^8 | char 0 E6(a1) | table p=31 E6(a1) | agree true | above 31 {}, forced {} | 0.050 s
+ED E8 D8 | [ [8^2]'' ] | bad on V {2,3,5,7,11,13} | bad on Lie(G) {2,3,5,7,11,13} | denominators {} | V 16^2,15,13^3,12^2,11,10^2,9^3,8^4,7,6^2,5^3,4^2,3,1^3 | Lie(G) 16^2,15,13^3,12^2,11,10^2,9^3,8^4,7,6^2,5^3,4^2,3,1^3 | char 0 A7 | table p=31 A7 | agree true | above 31 {}, forced {} | 0.020 s
 ED E8 D8 | [ [7^2,1^2] ] | bad on V {2,3,7,11} | bad on Lie(G) {2,3,7,11} | denominators {} | V 13^3,11^5,9^3,7^13,5^3,3^5,1^6 | Lie(G) 13^3,11^5,9^3,7^13,5^3,3^5,1^6 | char 0 A6 | table p=31 A6 | agree true | above 31 {}, forced {} | 0.020 s
-ED E8 D8 | [ [7,5,3,1] ] | bad on V {2,3,5,7} | bad on Lie(G) {2,3,5,7} | denominators {} | V 11^4,9^6,7^10,5^10,3^10 | Lie(G) 11^4,9^6,7^10,5^10,3^10 | char 0 E8(a7) | table p=31 E8(a7) | agree true | above 31 {}, forced {} | 0.040 s
+ED E8 D8 | [ [7,5,3,1] ] | bad on V {2,3,5,7} | bad on Lie(G) {2,3,5,7} | denominators {} | V 11^4,9^6,7^10,5^10,3^10 | Lie(G) 11^4,9^6,7^10,5^10,3^10 | char 0 E8(a7) | table p=31 E8(a7) | agree true | above 31 {}, forced {} | 0.010 s
 ED E8 D8 | [ [7,5,2^2] ] | bad on V {2,3,5,7} | bad on Lie(G) {2,3,5,7} | denominators {} | V 11^3,10^2,9^3,8^4,7^5,6^6,5^4,4^6,3^6,1^3 | Lie(G) 11^3,10^2,9^3,8^4,7^5,6^6,5^4,4^6,3^6,1^3 | char 0 E7(a5) | table p=31 E7(a5) | agree true | above 31 {}, forced {} | 0.020 s
 ED E8 D8 | [ [7,5,1^4] ] | bad on V {2,3,5,7} | bad on Lie(G) {2,3,5,7} | denominators {} | V 11^2,10^4,9,8^4,7^7,6^4,5^5,4^8,3^3,1^6 | Lie(G) 11^2,10^4,9,8^4,7^7,6^4,5^5,4^8,3^3,1^6 | char 0 D6(a2) | table p=31 D6(a2) | agree true | above 31 {}, forced {} | 0.010 s
-ED E8 D8 | [ [7,4^2,1] ] | bad on V {2,3,5,7} | bad on Lie(G) {2,3,5,7} | denominators {} | V 11^2,10^4,9,8^4,7^7,6^4,5^5,4^8,3^3,1^6 | Lie(G) 11^2,10^4,9,8^4,7^7,6^4,5^5,4^8,3^3,1^6 | char 0 D6(a2) | table p=31 D6(a2) | agree true | above 31 {}, forced {} | 0.020 s
-ED E8 D8 | [ [7,3^3] ] | bad on V {2,3,5,7} | bad on Lie(G) {2,3,5,7} | denominators {} | V 11,10^2,9^3,8^6,7^4,6^6,5^6,4^4,3^7,2^4,1^3 | Lie(G) 11,10^2,9^3,8^6,7^4,6^6,5^6,4^4,3^7,2^4,1^3 | char 0 D5(a1)+A2 | table p=31 D5(a1)+A2 | agree true | above 31 {}, forced {} | 0.020 s
-ED E8 D8 | [ [7,3^2,1^3] ] | bad on V {2,3,7} | bad on Lie(G) {2,3,7} | denominators {} | V 11,9^6,7^14,5^7,3^14,1^8 | Lie(G) 11,9^6,7^14,5^7,3^14,1^8 | char 0 D4+A2 | table p=31 D4+A2 | agree true | above 31 {}, forced {} | 0.010 s
+ED E8 D8 | [ [7,4^2,1] ] | bad on V {2,3,5,7} | bad on Lie(G) {2,3,5,7} | denominators {} | V 11^2,10^4,9,8^4,7^7,6^4,5^5,4^8,3^3,1^6 | Lie(G) 11^2,10^4,9,8^4,7^7,6^4,5^5,4^8,3^3,1^6 | char 0 D6(a2) | table p=31 D6(a2) | agree true | above 31 {}, forced {} | 0.010 s
+ED E8 D8 | [ [7,3^3] ] | bad on V {2,3,5,7} | bad on Lie(G) {2,3,5,7} | denominators {} | V 11,10^2,9^3,8^6,7^4,6^6,5^6,4^4,3^7,2^4,1^3 | Lie(G) 11,10^2,9^3,8^6,7^4,6^6,5^6,4^4,3^7,2^4,1^3 | char 0 D5(a1)+A2 | table p=31 D5(a1)+A2 | agree true | above 31 {}, forced {} | 0.010 s
+ED E8 D8 | [ [7,3^2,1^3] ] | bad on V {2,3,7} | bad on Lie(G) {2,3,7} | denominators {} | V 11,9^6,7^14,5^7,3^14,1^8 | Lie(G) 11,9^6,7^14,5^7,3^14,1^8 | char 0 D4+A2 | table p=31 D4+A2 | agree true | above 31 {}, forced {} | 0.020 s
 ED E8 D8 | [ [7,3,2^2,1^2] ] | bad on V {2,3,7} | bad on Lie(G) {2,3,7} | denominators {} | V 11,9^3,8^6,7^8,6^6,5^3,4^2,3^7,2^10,1^6 | Lie(G) 11,9^3,8^6,7^8,6^6,5^3,4^2,3^7,2^10,1^6 | char 0 D5(a1)+A1 | table p=31 D5(a1)+A1 | agree true | above 31 {}, forced {} | 0.010 s
-ED E8 D8 | [ [7,3,1^6] ] | bad on V {2,3,7} | bad on Lie(G) {2,3,7} | denominators {} | V 11,9,8^8,7^8,6^8,5,3^8,2^8,1^15 | Lie(G) 11,9,8^8,7^8,6^8,5,3^8,2^8,1^15 | char 0 D5(a1) | table p=31 D5(a1) | agree true | above 31 {}, forced {} | 0.010 s
-ED E8 D8 | [ [7,2^4,1] ] | bad on V {2,3,7} | bad on Lie(G) {2,3,7} | denominators {} | V 11,9,8^8,7^8,6^8,5,3^8,2^8,1^15 | Lie(G) 11,9,8^8,7^8,6^8,5,3^8,2^8,1^15 | char 0 D5(a1) | table p=31 D5(a1) | agree true | above 31 {}, forced {} | 0.030 s
+ED E8 D8 | [ [7,3,1^6] ] | bad on V {2,3,7} | bad on Lie(G) {2,3,7} | denominators {} | V 11,9,8^8,7^8,6^8,5,3^8,2^8,1^15 | Lie(G) 11,9,8^8,7^8,6^8,5,3^8,2^8,1^15 | char 0 D5(a1) | table p=31 D5(a1) | agree true | above 31 {}, forced {} | 0.020 s
+ED E8 D8 | [ [7,2^4,1] ] | bad on V {2,3,7} | bad on Lie(G) {2,3,7} | denominators {} | V 11,9,8^8,7^8,6^8,5,3^8,2^8,1^15 | Lie(G) 11,9,8^8,7^8,6^8,5,3^8,2^8,1^15 | char 0 D5(a1) | table p=31 D5(a1) | agree true | above 31 {}, forced {} | 0.010 s
 ED E8 D8 | [ [7,2^2,1^5] ] | bad on V {2,3,7} | bad on Lie(G) {2,3,7} | denominators {} | V 11,8^6,7^14,6^6,3^2,2^14,1^21 | Lie(G) 11,8^6,7^14,6^6,3^2,2^14,1^21 | char 0 D4+A1 | table p=31 D4+A1 | agree true | above 31 {}, forced {} | 0.010 s
 ED E8 D8 | [ [7,1^9] ] | bad on V {2,3,7} | bad on Lie(G) {2,3,7} | denominators {} | V 11,7^26,3,1^52 | Lie(G) 11,7^26,3,1^52 | char 0 D4 | table p=31 D4 | agree true | above 31 {}, forced {} | 0.010 s
 ED E8 D8 | [ [6^2,3,1] ] | bad on V {2,3,5,7} | bad on Lie(G) {2,3,5,7} | denominators {} | V 11^2,10^2,9^4,8^4,7^4,6^6,5^7,4^4,3^4,2^4,1^3 | Lie(G) 11^2,10^2,9^4,8^4,7^4,6^6,5^7,4^4,3^4,2^4,1^3 | char 0 E6(a3)+A1 | table p=31 E6(a3)+A1 | agree true | above 31 {}, forced {} | 0.010 s
-ED E8 D8 | [ [6^2,2^2]' ] | bad on V {2,3,5,7} | bad on Lie(G) {2,3,5,7} | denominators {} | V 11,10^4,9^3,8^2,7^5,6^8,5^7,4^4,3^2,2^4,1^6 | Lie(G) 11,10^4,9^3,8^2,7^5,6^8,5^7,4^4,3^2,2^4,1^6 | char 0 A5+A1 | table p=31 A5+A1 | agree true | above 31 {}, forced {} | 0.010 s
-ED E8 D8 | [ [6^2,2^2]'' ] | bad on V {2,3,5,7} | bad on Lie(G) {2,3,5,7} | denominators {} | V 11^2,9^8,7^8,5^15,3^3,1^14 | Lie(G) 11^2,9^8,7^8,5^15,3^3,1^14 | char 0 E6(a3) | table p=31 E6(a3) | agree true | above 31 {}, forced {} | 0.010 s
-ED E8 D8 | [ [6^2,1^4] ] | bad on V {2,3,5,7} | bad on Lie(G) {2,3,5,7} | denominators {} | V 11,10^2,9^7,7,6^14,5^7,4^2,3,1^17 | Lie(G) 11,10^2,9^7,7,6^14,5^7,4^2,3,1^17 | char 0 A5 | table p=31 A5 | agree true | above 31 {}, forced {} | 0.010 s
-ED E8 D8 | [ [5^3,1] ] | bad on V {2,3,5,7} | bad on Lie(G) {2,3,5,7} | denominators {} | V 10^2,9^3,8^4,7^6,6^6,5^6,4^8,3^6,2^4,1^3 | Lie(G) 10^2,9^3,8^4,7^6,6^6,5^6,4^8,3^6,2^4,1^3 | char 0 A4+A3 | table p=31 A4+A3 | agree true | above 31 {}, forced {} | 0.010 s
+ED E8 D8 | [ [6^2,2^2]' ] | bad on V {2,3,5,7} | bad on Lie(G) {2,3,5,7} | denominators {} | V 11^2,9^8,7^8,5^15,3^3,1^14 | Lie(G) 11^2,9^8,7^8,5^15,3^3,1^14 | char 0 E6(a3) | table p=31 E6(a3) | agree true | above 31 {}, forced {} | 0.010 s
+ED E8 D8 | [ [6^2,2^2]'' ] | bad on V {2,3,5,7} | bad on Lie(G) {2,3,5,7} | denominators {} | V 11,10^4,9^3,8^2,7^5,6^8,5^7,4^4,3^2,2^4,1^6 | Lie(G) 11,10^4,9^3,8^2,7^5,6^8,5^7,4^4,3^2,2^4,1^6 | char 0 A5+A1 | table p=31 A5+A1 | agree true | above 31 {}, forced {} | 0.020 s
+ED E8 D8 | [ [6^2,1^4] ] | bad on V {2,3,5,7} | bad on Lie(G) {2,3,5,7} | denominators {} | V 11,10^2,9^7,7,6^14,5^7,4^2,3,1^17 | Lie(G) 11,10^2,9^7,7,6^14,5^7,4^2,3,1^17 | char 0 A5 | table p=31 A5 | agree true | above 31 {}, forced {} | 0.020 s
+ED E8 D8 | [ [5^3,1] ] | bad on V {2,3,5,7} | bad on Lie(G) {2,3,5,7} | denominators {} | V 10^2,9^3,8^4,7^6,6^6,5^6,4^8,3^6,2^4,1^3 | Lie(G) 10^2,9^3,8^4,7^6,6^6,5^6,4^8,3^6,2^4,1^3 | char 0 A4+A3 | table p=31 A4+A3 | agree true | above 31 {}, forced {} | 0.020 s
 ED E8 D8 | [ [5^2,3^2] ] | bad on V {2,3,5,7} | bad on Lie(G) {2,3,5,7} | denominators {} | V 9^3,7^13,5^14,3^18,1^6 | Lie(G) 9^3,7^13,5^14,3^18,1^6 | char 0 A4+A2 | table p=31 A4+A2 | agree true | above 31 {}, forced {} | 0.010 s
 ED E8 D8 | [ [5^2,3,1^3] ] | bad on V {2,3,5,7} | bad on Lie(G) {2,3,5,7} | denominators {} | V 9,8^4,7^5,6^8,5^9,4^8,3^9,2^8,1^4 | Lie(G) 9,8^4,7^5,6^8,5^9,4^8,3^9,2^8,1^4 | char 0 A4+2A1 | table p=31 A4+2A1 | agree true | above 31 {}, forced {} | 0.010 s
 ED E8 D8 | [ [5^2,2^2,1^2] ] | bad on V {2,3,5,7} | bad on Lie(G) {2,3,5,7} | denominators {} | V 9,8^2,7^7,6^8,5^9,4^8,3^8,2^8,1^9 | Lie(G) 9,8^2,7^7,6^8,5^9,4^8,3^8,2^8,1^9 | char 0 A4+A1 | table p=31 A4+A1 | agree true | above 31 {}, forced {} | 0.010 s
@@ -1162,35 +1163,35 @@ ED E8 D8 | [ [5,3,2^2,1^4] ] | bad on V {2,3,5} | bad on Lie(G) {2,3,5} | denomi
 ED E8 D8 | [ [5,3,1^8] ] | bad on V {2,3,5} | bad on Lie(G) {2,3,5} | denominators {} | V 7^2,5^25,3^27,1^28 | Lie(G) 7^2,5^25,3^27,1^28 | char 0 D4(a1) | table p=31 D4(a1) | agree true | above 31 {}, forced {} | 0.010 s
 ED E8 D8 | [ [5,2^4,1^3] ] | bad on V {2,3,5} | bad on Lie(G) {2,3,5} | denominators {} | V 7,6^6,5^11,4^16,3^15,2^14,1^13 | Lie(G) 7,6^6,5^11,4^16,3^15,2^14,1^13 | char 0 A3+2A1 | table p=31 A3+2A1 | agree true | above 31 {}, forced {} | 0.010 s
 ED E8 D8 | [ [5,2^2,1^7] ] | bad on V {2,5} | bad on Lie(G) {2,5} | denominators {} | V 7,6^2,5^15,4^18,3^10,2^14,1^24 | Lie(G) 7,6^2,5^15,4^18,3^10,2^14,1^24 | char 0 A3+A1 | table p=31 A3+A1 | agree true | above 31 {}, forced {} | 0.010 s
-ED E8 D8 | [ [5,1^11] ] | bad on V {2,5} | bad on Lie(G) {2,5} | denominators {} | V 7,5^11,4^32,3,1^55 | Lie(G) 7,5^11,4^32,3,1^55 | char 0 A3 | table p=31 A3 | agree true | above 31 {}, forced {} | 0.020 s
-ED E8 D8 | [ [4^4]' ] | bad on V {2,5,7} | bad on Lie(G) {2,5,7} | denominators {} | V 8^4,7^6,6^4,5^10,4^16,3^6,2^4,1^10 | Lie(G) 8^4,7^6,6^4,5^10,4^16,3^6,2^4,1^10 | char 0 2A3 | table p=31 2A3 | agree true | above 31 {}, forced {} | 0.020 s
-ED E8 D8 | [ [4^4]'' ] | bad on V {2,5,7} | bad on Lie(G) {2,5,7} | denominators {} | V 9,7^11,5^21,3^11,1^24 | Lie(G) 9,7^11,5^21,3^11,1^24 | char 0 A4 | table p=31 A4 | agree true | above 31 {}, forced {} | 0.010 s
+ED E8 D8 | [ [5,1^11] ] | bad on V {2,5} | bad on Lie(G) {2,5} | denominators {} | V 7,5^11,4^32,3,1^55 | Lie(G) 7,5^11,4^32,3,1^55 | char 0 A3 | table p=31 A3 | agree true | above 31 {}, forced {} | 0.010 s
+ED E8 D8 | [ [4^4]' ] | bad on V {2,5,7} | bad on Lie(G) {2,5,7} | denominators {} | V 9,7^11,5^21,3^11,1^24 | Lie(G) 9,7^11,5^21,3^11,1^24 | char 0 A4 | table p=31 A4 | agree true | above 31 {}, forced {} | 0.010 s
+ED E8 D8 | [ [4^4]'' ] | bad on V {2,5,7} | bad on Lie(G) {2,5,7} | denominators {} | V 8^4,7^6,6^4,5^10,4^16,3^6,2^4,1^10 | Lie(G) 8^4,7^6,6^4,5^10,4^16,3^6,2^4,1^10 | char 0 2A3 | table p=31 2A3 | agree true | above 31 {}, forced {} | 0.010 s
 ED E8 D8 | [ [4^2,3^2,1^2] ] | bad on V {2,3,5} | bad on Lie(G) {2,3,5} | denominators {} | V 7^3,6^8,5^8,4^16,3^16,2^8,1^11 | Lie(G) 7^3,6^8,5^8,4^16,3^16,2^8,1^11 | char 0 A3+A2 | table p=31 A3+A2 | agree true | above 31 {}, forced {} | 0.010 s
-ED E8 D8 | [ [4^2,3,2^2,1] ] | bad on V {2,3,5} | bad on Lie(G) {2,3,5} | denominators {} | V 7^2,6^6,5^13,4^12,3^16,2^14,1^9 | Lie(G) 7^2,6^6,5^13,4^12,3^16,2^14,1^9 | char 0 D4(a1)+A1 | table p=31 D4(a1)+A1 | agree true | above 31 {}, forced {} | 0.010 s
+ED E8 D8 | [ [4^2,3,2^2,1] ] | bad on V {2,3,5} | bad on Lie(G) {2,3,5} | denominators {} | V 7^2,6^6,5^13,4^12,3^16,2^14,1^9 | Lie(G) 7^2,6^6,5^13,4^12,3^16,2^14,1^9 | char 0 D4(a1)+A1 | table p=31 D4(a1)+A1 | agree true | above 31 {}, forced {} | 0.020 s
 ED E8 D8 | [ [4^2,3,1^5] ] | bad on V {2,3,5} | bad on Lie(G) {2,3,5} | denominators {} | V 7,6^6,5^11,4^16,3^15,2^14,1^13 | Lie(G) 7,6^6,5^11,4^16,3^15,2^14,1^13 | char 0 A3+2A1 | table p=31 A3+2A1 | agree true | above 31 {}, forced {} | 0.010 s
-ED E8 D8 | [ [4^2,2^4]' ] | bad on V {2,3,5} | bad on Lie(G) {2,3,5} | denominators {} | V 7,6^6,5^11,4^16,3^15,2^14,1^13 | Lie(G) 7,6^6,5^11,4^16,3^15,2^14,1^13 | char 0 A3+2A1 | table p=31 A3+2A1 | agree true | above 31 {}, forced {} | 0.000 s
-ED E8 D8 | [ [4^2,2^4]'' ] | bad on V {2,3,5} | bad on Lie(G) {2,3,5} | denominators {} | V 7^2,5^25,3^27,1^28 | Lie(G) 7^2,5^25,3^27,1^28 | char 0 D4(a1) | table p=31 D4(a1) | agree true | above 31 {}, forced {} | 0.010 s
-ED E8 D8 | [ [4^2,2^2,1^4] ] | bad on V {2,5} | bad on Lie(G) {2,5} | denominators {} | V 7,6^2,5^15,4^18,3^10,2^14,1^24 | Lie(G) 7,6^2,5^15,4^18,3^10,2^14,1^24 | char 0 A3+A1 | table p=31 A3+A1 | agree true | above 31 {}, forced {} | 0.010 s
+ED E8 D8 | [ [4^2,2^4]' ] | bad on V {2,3,5} | bad on Lie(G) {2,3,5} | denominators {} | V 7^2,5^25,3^27,1^28 | Lie(G) 7^2,5^25,3^27,1^28 | char 0 D4(a1) | table p=31 D4(a1) | agree true | above 31 {}, forced {} | 0.010 s
+ED E8 D8 | [ [4^2,2^4]'' ] | bad on V {2,3,5} | bad on Lie(G) {2,3,5} | denominators {} | V 7,6^6,5^11,4^16,3^15,2^14,1^13 | Lie(G) 7,6^6,5^11,4^16,3^15,2^14,1^13 | char 0 A3+2A1 | table p=31 A3+2A1 | agree true | above 31 {}, forced {} | 0.010 s
+ED E8 D8 | [ [4^2,2^2,1^4] ] | bad on V {2,5} | bad on Lie(G) {2,5} | denominators {} | V 7,6^2,5^15,4^18,3^10,2^14,1^24 | Lie(G) 7,6^2,5^15,4^18,3^10,2^14,1^24 | char 0 A3+A1 | table p=31 A3+A1 | agree true | above 31 {}, forced {} | 0.000 s
 ED E8 D8 | [ [4^2,1^8] ] | bad on V {2,5} | bad on Lie(G) {2,5} | denominators {} | V 7,5^11,4^32,3,1^55 | Lie(G) 7,5^11,4^32,3,1^55 | char 0 A3 | table p=31 A3 | agree true | above 31 {}, forced {} | 0.010 s
 ED E8 D8 | [ [3^5,1] ] | bad on V {2,3,5} | bad on Lie(G) {2,3,5} | denominators {} | V 6^4,5^10,4^16,3^20,2^20,1^10 | Lie(G) 6^4,5^10,4^16,3^20,2^20,1^10 | char 0 2A2+2A1 | table p=31 2A2+2A1 | agree true | above 31 {}, forced {} | 0.010 s
 ED E8 D8 | [ [3^4,2^2] ] | bad on V {2,3,5} | bad on Lie(G) {2,3,5} | denominators {} | V 6^2,5^10,4^16,3^23,2^18,1^17 | Lie(G) 6^2,5^10,4^16,3^23,2^18,1^17 | char 0 2A2+A1 | table p=31 2A2+A1 | agree true | above 31 {}, forced {} | 0.010 s
-ED E8 D8 | [ [3^4,1^4] ] | bad on V {2,3} | bad on Lie(G) {2,3} | denominators {} | V 5^14,3^50,1^28 | Lie(G) 5^14,3^50,1^28 | char 0 2A2 | table p=31 2A2 | agree true | above 31 {}, forced {} | 0.000 s
+ED E8 D8 | [ [3^4,1^4] ] | bad on V {2,3} | bad on Lie(G) {2,3} | denominators {} | V 5^14,3^50,1^28 | Lie(G) 5^14,3^50,1^28 | char 0 2A2 | table p=31 2A2 | agree true | above 31 {}, forced {} | 0.010 s
 ED E8 D8 | [ [3^3,2^2,1^3] ] | bad on V {2,3} | bad on Lie(G) {2,3} | denominators {} | V 5^7,4^14,3^28,2^28,1^17 | Lie(G) 5^7,4^14,3^28,2^28,1^17 | char 0 A2+3A1 | table p=31 A2+3A1 | agree true | above 31 {}, forced {} | 0.010 s
-ED E8 D8 | [ [3^3,1^7] ] | bad on V {2,3} | bad on Lie(G) {2,3} | denominators {} | V 5^3,4^16,3^27,2^32,1^24 | Lie(G) 5^3,4^16,3^27,2^32,1^24 | char 0 A2+2A1 | table p=31 A2+2A1 | agree true | above 31 {}, forced {} | 0.010 s
+ED E8 D8 | [ [3^3,1^7] ] | bad on V {2,3} | bad on Lie(G) {2,3} | denominators {} | V 5^3,4^16,3^27,2^32,1^24 | Lie(G) 5^3,4^16,3^27,2^32,1^24 | char 0 A2+2A1 | table p=31 A2+2A1 | agree true | above 31 {}, forced {} | 0.000 s
 ED E8 D8 | [ [3^2,2^4,1^2] ] | bad on V {2,3} | bad on Lie(G) {2,3} | denominators {} | V 5^3,4^16,3^27,2^32,1^24 | Lie(G) 5^3,4^16,3^27,2^32,1^24 | char 0 A2+2A1 | table p=31 A2+2A1 | agree true | above 31 {}, forced {} | 0.010 s
 ED E8 D8 | [ [3^2,2^2,1^6] ] | bad on V {2,3} | bad on Lie(G) {2,3} | denominators {} | V 5,4^12,3^32,2^32,1^35 | Lie(G) 5,4^12,3^32,2^32,1^35 | char 0 A2+A1 | table p=31 A2+A1 | agree true | above 31 {}, forced {} | 0.010 s
 ED E8 D8 | [ [3^2,1^10] ] | bad on V {2,3} | bad on Lie(G) {2,3} | denominators {} | V 5,3^55,1^78 | Lie(G) 5,3^55,1^78 | char 0 A2 | table p=31 A2 | agree true | above 31 {}, forced {} | 0.000 s
 ED E8 D8 | [ [3,2^6,1] ] | bad on V {2,3} | bad on Lie(G) {2,3} | denominators {} | V 5,4^12,3^32,2^32,1^35 | Lie(G) 5,4^12,3^32,2^32,1^35 | char 0 A2+A1 | table p=31 A2+A1 | agree true | above 31 {}, forced {} | 0.010 s
 ED E8 D8 | [ [3,2^4,1^5] ] | bad on V {2,3} | bad on Lie(G) {2,3} | denominators {} | V 4^8,3^28,2^48,1^36 | Lie(G) 4^8,3^28,2^48,1^36 | char 0 4A1 | table p=31 4A1 | agree true | above 31 {}, forced {} | 0.010 s
-ED E8 D8 | [ [3,2^2,1^9] ] | bad on V {2,3} | bad on Lie(G) {2,3} | denominators {} | V 4^2,3^27,2^52,1^55 | Lie(G) 4^2,3^27,2^52,1^55 | char 0 3A1 | table p=31 3A1 | agree true | above 31 {}, forced {} | 0.010 s
-ED E8 D8 | [ [3,1^13] ] | bad on V {2} | bad on Lie(G) {2} | denominators {} | V 3^14,2^64,1^78 | Lie(G) 3^14,2^64,1^78 | char 0 2A1 | table p=31 2A1 | agree true | above 31 {}, forced {} | 0.020 s
-ED E8 D8 | [ [2^8]' ] | bad on V {2,3} | bad on Lie(G) {2,3} | denominators {} | V 4^8,3^28,2^48,1^36 | Lie(G) 4^8,3^28,2^48,1^36 | char 0 4A1 | table p=31 4A1 | agree true | above 31 {}, forced {} | 0.000 s
-ED E8 D8 | [ [2^8]'' ] | bad on V {2,3} | bad on Lie(G) {2,3} | denominators {} | V 5,3^55,1^78 | Lie(G) 5,3^55,1^78 | char 0 A2 | table p=31 A2 | agree true | above 31 {}, forced {} | 0.010 s
+ED E8 D8 | [ [3,2^2,1^9] ] | bad on V {2,3} | bad on Lie(G) {2,3} | denominators {} | V 4^2,3^27,2^52,1^55 | Lie(G) 4^2,3^27,2^52,1^55 | char 0 3A1 | table p=31 3A1 | agree true | above 31 {}, forced {} | 0.000 s
+ED E8 D8 | [ [3,1^13] ] | bad on V {2} | bad on Lie(G) {2} | denominators {} | V 3^14,2^64,1^78 | Lie(G) 3^14,2^64,1^78 | char 0 2A1 | table p=31 2A1 | agree true | above 31 {}, forced {} | 0.010 s
+ED E8 D8 | [ [2^8]' ] | bad on V {2,3} | bad on Lie(G) {2,3} | denominators {} | V 5,3^55,1^78 | Lie(G) 5,3^55,1^78 | char 0 A2 | table p=31 A2 | agree true | above 31 {}, forced {} | 0.010 s
+ED E8 D8 | [ [2^8]'' ] | bad on V {2,3} | bad on Lie(G) {2,3} | denominators {} | V 4^8,3^28,2^48,1^36 | Lie(G) 4^8,3^28,2^48,1^36 | char 0 4A1 | table p=31 4A1 | agree true | above 31 {}, forced {} | 0.000 s
 ED E8 D8 | [ [2^6,1^4] ] | bad on V {2,3} | bad on Lie(G) {2,3} | denominators {} | V 4^2,3^27,2^52,1^55 | Lie(G) 4^2,3^27,2^52,1^55 | char 0 3A1 | table p=31 3A1 | agree true | above 31 {}, forced {} | 0.010 s
-ED E8 D8 | [ [2^4,1^8] ] | bad on V {2} | bad on Lie(G) {2} | denominators {} | V 3^14,2^64,1^78 | Lie(G) 3^14,2^64,1^78 | char 0 2A1 | table p=31 2A1 | agree true | above 31 {}, forced {} | 0.000 s
-ED E8 D8 | [ [2^2,1^12] ] | bad on V {2} | bad on Lie(G) {2} | denominators {} | V 3,2^56,1^133 | Lie(G) 3,2^56,1^133 | char 0 A1 | table p=31 A1 | agree true | above 31 {}, forced {} | 0.020 s
-SUMMARY E8 D8 | elements 74 | largest bad prime 23 | bad primes {2,3,5,7,11,13,17,19,23} | bad primes above 31: {} | root elements {} | own {2} | labels agree 74 of 74, mismatches [] | 1.340 s
-CASEDONE E8:max:5 in 31.810 s
+ED E8 D8 | [ [2^4,1^8] ] | bad on V {2} | bad on Lie(G) {2} | denominators {} | V 3^14,2^64,1^78 | Lie(G) 3^14,2^64,1^78 | char 0 2A1 | table p=31 2A1 | agree true | above 31 {}, forced {} | 0.010 s
+ED E8 D8 | [ [2^2,1^12] ] | bad on V {2} | bad on Lie(G) {2} | denominators {} | V 3,2^56,1^133 | Lie(G) 3,2^56,1^133 | char 0 A1 | table p=31 A1 | agree true | above 31 {}, forced {} | 0.000 s
+SUMMARY E8 D8 | elements 74 | largest bad prime 23 | bad primes {2,3,5,7,11,13,17,19,23} | bad primes above 31: {} | root elements {} | own {2} | labels agree 74 of 74, mismatches [] | 1.370 s
+CASEDONE E8:max:5 in 28.270 s
 EXIT 0
 
 CASE E8:G2F4

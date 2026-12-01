@@ -636,7 +636,7 @@ elif Substring(CASE, 1, 7) eq "E8:max:" then
                 Append(~cnt, #[ v : v in Q`roots | Rank(Matrix(QQ, bs cat [ v ])) eq 7 ]);
             end for;
             assert Sort(cnt) eq [56, 126];
-            prime1 := cnt[1] eq 56 select 7 else 8;
+            prime1 := cnt[1] eq 56 select 8 else 7;     // Lawther's marks, as in e8-maxrank.m
             DD := NFDSetup(QX, 0, NFInvariantForm(QX), prime1);
             Append(~factors, EDD8Classes0(S0, DD, mp));
         elif f[1][1] eq "E" then
