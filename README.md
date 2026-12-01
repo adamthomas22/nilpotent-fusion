@@ -61,6 +61,7 @@ Running times on one core: $G_2$ and $F_4$ take about two minutes in all, and $E
 - `tables.tex`: the table for each subgroup $M$, in LaTeX. They use the `ftable` environment and the macros `\ftx`, `\ftflush`, `\ftgridbegin` and `\ftgridend` from the paper's preamble. An orbit for exceptional primes is given in brackets after the generic one, as in `\ftx{$E_7(a_5)$}{$A_5A_1$ if $p=3$}`.
 - `compare.tex`: the table in the proof of the corollary on labels, which lists the classes of $M$ whose nilpotent orbit and unipotent class lie in an orbit and a class of $G$ with different labels.
 - `tables.txt`: the tables for the subgroups $M$ in plain text, with the names of the programs. In these, classes of $G$ have Lawther's additive names, `tA1` is $\tilde A_1$, and `0` is the zero orbit of a factor.
+
 ## The other files
 
 - `core.m`: the Chevalley algebra over $\mathbb F_p$ from the integral structure constants, $V_{\min}$ from an admissible lattice, and invariants of nilpotent elements.
