@@ -7,6 +7,7 @@ These Magma programs compute the tables in A. R. Thomas, *Nilpotent orbits in th
 Let $M$ be a reductive maximal connected subgroup of an exceptional group $G$, and let $p$ be a prime.
 - **Nilpotent orbits.** Every nilpotent orbit of $L(M)$ is met by a sum of root elements of a simple factor of $M$ over a linearly independent set of roots. For each such orbit the programs find the orbit of $G$ containing it, and print a line `ROW`.
 - **Unipotent classes.** The programs do the same with products of root group elements, and print a line `UROW`. In `unipotent.out` and `e6-unipotent.out` these lines are also `ROW`.
+- **Large primes and characteristic 0.** `elementary-divisors.m` takes the representatives above in characteristic 0, together with Stewart's representatives of the orbits of $G$. For each one it finds the primes at which its Jordan blocks on $L(G)$ and $V_{\min}$ differ from those in characteristic 0. These are the primes dividing a denominator, or the last nonzero elementary divisor of a power of its integral matrix. For $G_2$ and $A_2$ in $E_6$ the matrices are taken over $\mathbb Z$ by restriction of scalars. It also prints the label of each element in characteristic 0 and the label in the tables at the largest prime computed.
 
 An orbit of $G$ is recognised by the invariants of Korhonen–Stewart–Thomas, Theorem 1.2 and Table 5. They are computed for the representatives of Stewart, arXiv:1508.02918v6, which are in `data.m` and `data-e8.m`. Stewart's tables of Jordan blocks are used only to check the computed blocks.
 
@@ -30,7 +31,17 @@ Run each driver from `magma/` with `magma -b <driver>`. Some drivers read a list
 | `e8-nonmaxrank.m` | $G_2F_4$, $B_2$, $A_1A_2$, $F_4$ ($p=3$) | `NF_CASES=1,2,3,4 NF_PRIMES=2,3,5,...,31` | `e8-nonmaxrank.out` |
 | `maximal-a1.m` | the maximal subgroups $A_1$ | `NF_CASES=1,...,7 NF_PRIMES=7,11,...,67` | `maximal-a1.out` |
 | `gaps-integral.m` | $A_1G_2<F_4$, $A_2G_2<E_6$ | `NF_CASES=1,2` | `gaps-integral.out` |
-| `identify.m` | the checks of Section 3 of the paper | `NF_CASES=1,...,14 NF_PRIMES=all` | `identify.out` |
+| `identify.m` | the identification of the constructed subgroups with $M$ | `NF_CASES=1,...,14 NF_PRIMES=all` | `identify.out` |
+| `elementary-divisors.m` | every $M$ that exists for infinitely many $p$, and Stewart's representatives | `NF_ED_CASE=<case> NF_ED_RESULTS=../output` | `elementary-divisors.out` |
+
+`elementary-divisors.m` runs one case per process.
+- **Cases:**
+  - Stewart's representatives: `ref:G2`, `ref:F4`, `ref:E6`, `ref:E7`, `ref:E8`;
+  - $G_2$ and $F_4$: `G2F4:maxrank`, `G2:A1`, `F4:A1`, `F4:A1G2`;
+  - $E_6$: `E6:maxrank`, `E6:A2G2`, `E6:G2`, `E6:A2`;
+  - $E_7$: `E7:maxrank`, `E7:nonmax:1` to `E7:nonmax:5`, `E7:A1a`, `E7:A1b`;
+  - $E_8$: `E8:max:1` to `E8:max:5`, `E8:G2F4`, `E8:B2`, `E8:A1A2`, `E8:A1a`, `E8:A1b`, `E8:A1c`.
+- **Output:** lines `REF`, `ED`, `SUMMARY` and `ABOVE`. `ABOVE` lists the bad primes above the range computed for the tables. The only ones are 17 and 19, for the regular class of $F_4<E_6$. Its representative is the sum of the simple root elements of $E_6$, which is Stewart's representative of the regular orbit.
 
 The subgroups $A_1G_2<F_4$ and $A_2G_2<E_6$ are computed twice. `run-nonmaxrank.m` and `e6-nilpotent.m` use the fixed points of triality, and `gaps-integral.m` uses the method of Section 3 of the paper. The nilpotent rows agree, and only `gaps-integral.m` gives all their unipotent rows.
 
@@ -42,7 +53,7 @@ The subgroups $A_1G_2<F_4$ and $A_2G_2<E_6$ are computed twice. `run-nonmaxrank.
 
 In `identify.out` the running times at the ends of the lines have been removed.
 
-Running times on one core: $G_2$ and $F_4$ take about two minutes in all, and $E_6$ and $E_7$ a few minutes each. For $E_8$, maximal rank takes about two minutes per prime. `identify.m` takes about ten minutes on 28 cores.
+Running times on one core: $G_2$ and $F_4$ take about two minutes in all, and $E_6$ and $E_7$ a few minutes each. For $E_8$, maximal rank takes about two minutes per prime. `identify.m` takes about ten minutes on 28 cores. For `elementary-divisors.m`, `E8:G2F4` takes about five minutes and every other case under a minute.
 
 ## The other files
 
