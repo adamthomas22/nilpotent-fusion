@@ -58,9 +58,9 @@ Running times on one core: $G_2$ and $F_4$ take about two minutes in all, and $E
 ## Tables
 
 `tables/` holds the tables of the paper, generated from the files in `output/`.
-- `tables.tex`: Tables 4.1–4.28, one for each subgroup $M$, in LaTeX. They use the `ftable` environment and the macro `\tn` from the paper's preamble.
-- `compare.tex`: Table 4.29, which lists the classes of $M$ whose nilpotent orbit and unipotent class lie in an orbit and a class of $G$ with different labels.
-- `tables.txt`: Tables 4.1–4.28 in plain text, with the names of the programs. In these, classes of $G$ have Lawther's additive names, `tA1` is $\tilde A_1$, and `0` is the zero orbit of a factor.
+- `tables.tex`: the table for each subgroup $M$, in LaTeX. They use the `ftable` environment and the macro `\tn` from the paper's preamble.
+- `compare.tex`: the last table of the paper, which lists the classes of $M$ whose nilpotent orbit and unipotent class lie in an orbit and a class of $G$ with different labels.
+- `tables.txt`: the tables for the subgroups $M$ in plain text, with the names of the programs. In these, classes of $G$ have Lawther's additive names, `tA1` is $\tilde A_1$, and `0` is the zero orbit of a factor.
 
 ## The other files
 
