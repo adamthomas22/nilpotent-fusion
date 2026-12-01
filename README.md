@@ -62,6 +62,8 @@ Running times on one core: $G_2$ and $F_4$ take about two minutes in all, and $E
 - `compare.tex`: the table in the proof of the corollary on labels, which lists the classes of $M$ whose nilpotent orbit and unipotent class lie in an orbit and a class of $G$ with different labels.
 - `tables.txt`: the tables for the subgroups $M$ in plain text, with the names of the programs. In these, classes of $G$ have Lawther's additive names, `tA1` is $\tilde A_1$, and `0` is the zero orbit of a factor.
 
+`tools/flatten_arxiv.pl` makes the single-file arXiv source of the paper. It writes the paper's style file into the preamble, pastes `compare.tex` and `tables.tex` in at their `\input` lines, and drops comment lines. Run `perl tools/flatten_arxiv.pl DIR`, where `DIR` holds `nilpotent-fusion.tex`, `compare.tex` and `tables.tex`. The paper's own source is not in this repository.
+
 ## The other files
 
 - `core.m`: the Chevalley algebra over $\mathbb F_p$ from the integral structure constants, $V_{\min}$ from an admissible lattice, and invariants of nilpotent elements.
