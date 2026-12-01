@@ -55,6 +55,13 @@ In `identify.out` the running times at the ends of the lines have been removed.
 
 Running times on one core: $G_2$ and $F_4$ take about two minutes in all, and $E_6$ and $E_7$ a few minutes each. For $E_8$, maximal rank takes about two minutes per prime. `identify.m` takes about ten minutes on 28 cores. For `elementary-divisors.m`, `E8:G2F4` takes about five minutes and every other case under a minute.
 
+## Tables
+
+`tables/` holds the tables of the paper, generated from the files in `output/`.
+- `tables.tex`: Tables 4.1–4.28, one for each subgroup $M$, in LaTeX. They use the `ftable` environment and the macro `\tn` from the paper's preamble.
+- `compare.tex`: Table 4.29, which lists the classes of $M$ whose nilpotent orbit and unipotent class lie in an orbit and a class of $G$ with different labels.
+- `tables.txt`: Tables 4.1–4.28 in plain text, with the names of the programs. In these, classes of $G$ have Lawther's additive names, `tA1` is $\tilde A_1$, and `0` is the zero orbit of a factor.
+
 ## The other files
 
 - `core.m`: the Chevalley algebra over $\mathbb F_p$ from the integral structure constants, $V_{\min}$ from an admissible lattice, and invariants of nilpotent elements.
